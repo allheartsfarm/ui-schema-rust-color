@@ -1,0 +1,30 @@
+[package]
+name = "ui-schema-rust-color-demo"
+version = "0.1.0"
+edition = "2021"
+description = "The demo of the translated react-codemirror crates (not published)"
+license = "MIT"
+repository = "https://github.com/allheartsfarm/ui-schema-rust-color"
+documentation = "https://docs.rs/ui-schema-rust-color-demo"
+readme = "README.md"
+keywords = ["json-schema", "forms", "ui-schema", "egui", "color-picker"]
+categories = ["gui"]
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+ui-schema-rust-runtime = { version = "0.1.3", features = ["material3"] }
+ui-schema-rust = { version = "0.1.3" }
+ui-schema-rust-dictionary = { version = "0.1.3" }
+ui-schema-rust-ds-material = { version = "0.1.3" }
+ui-schema-rust-engine = { version = "0.1.3" }
+ui-schema-rust-json-pointer = { version = "0.1.3" }
+ui-schema-rust-json-schema = { version = "0.1.3" }
+ui-schema-rust-material-color = { path = "../ui-schema-rust-material-color", version = "0.1.0" }
+ui-schema-rust-material-colorful = { path = "../ui-schema-rust-material-colorful", version = "0.1.0" }
+egui = { version = "=0.37.0", default-features = false, features = ["default_fonts"] }
+
+[dev-dependencies]
+eframe = { version = "=0.37.0", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }

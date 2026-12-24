@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ui-schema-rust-material-color",
+    "crates/ui-schema-rust-material-colorful",
+    "crates/ui-schema-rust-color-demo",
+]

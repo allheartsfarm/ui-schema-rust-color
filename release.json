@@ -1,0 +1,34 @@
+{
+  "set": "ui-schema-rust-color",
+  "name": "ui-schema-rust-color",
+  "pin": "b52c862",
+  "base": "ui-schema-rust 0.1.3",
+  "out": "oss/ui-schema-rust-color",
+  "crates": [
+    "ui-schema-rust-material-color",
+    "ui-schema-rust-material-colorful"
+  ],
+  "demo": "ui-schema-rust-color-demo",
+  "built": true,
+  "packageCheck": "matches package.json",
+  "javascriptFiles": 0,
+  "cargoTest": {
+    "lib": {
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    },
+    "screens": {
+      "passed": 1,
+      "failed": 0,
+      "ignored": 0
+    },
+    "doc": {
+      "passed": 0,
+      "failed": 0,
+      "ignored": 0
+    }
+  },
+  "screens": 2,
+  "drawn": true
+}
