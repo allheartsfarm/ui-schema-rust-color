@@ -112,7 +112,7 @@
   "set": "ui-schema-rust-color",
   "name": "ui-schema-rust-color",
   "pin": "b52c862",
-  "base": "ui-schema-rust 0.3.0",
+  "base": "ui-schema-rust 0.3.1",
   "out": "oss/ui-schema-rust-color",
   "crates": [
     "ui-schema-rust-material-color",
