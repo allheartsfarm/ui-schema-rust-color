@@ -1,8 +1,8 @@
 # ui-schema-rust-color
 
-**Early version (0.1.0).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
+**Early version (0.1.1).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
 
-They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.1.3: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
+They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.1.9: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
 
 ## Crates
 
@@ -18,9 +18,9 @@ No JavaScript is left in them: every crate is Rust only.
 
 ```toml
 [dependencies]
-ui-schema-rust-material-color = "0.1.0"
-ui-schema-rust-material-colorful = "0.1.0"
-ui-schema-rust-runtime = { version = "0.1.3", features = ["material3"] }
+ui-schema-rust-material-color = { git = "https://github.com/allheartsfarm/ui-schema-rust-color" }
+ui-schema-rust-material-colorful = { git = "https://github.com/allheartsfarm/ui-schema-rust-color" }
+ui-schema-rust-runtime = { git = "https://github.com/allheartsfarm/ui-schema-rust", rev = "c9a75d7b735d538c258fe01b2825640a93631931", version = "0.1.9", features = ["material3"] }
 ```
 
 The widgets are UI Schema's own (`Color`, `ColorDialog`, `ColorSwatches`, `ColorSketch` and the rest from material-color, `WidgetColorful` from material-colorful), bound as react-color's demo binds them. Run its demo window with:
