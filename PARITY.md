@@ -4,12 +4,12 @@ How close these crates are to react-color at commit `b52c862`, counted by the re
 
 ## Parity per package
 
-Ours of the original's, counted by the release command. Tests: the original's own test cases that run and pass as Rust tests. Exports: each export of the package's source found in the crates. Imports: the crate depends on what its package.json names. Functions: the original's functions with a Rust function. Files: the original's source files, and the Rust modules they are written into today.
+Ours of the original's, counted by the release command. Tests: the original's own test cases that run and pass as Rust tests. Exports: each export of the package's source found in the crates. Imports: the crate depends on what its package.json names. Functions: the original's functions with a Rust function. Files: the original's source files, and the Rust modules they are written into today. Model types: the parameters, results and locals of the package's own functions that the model types (annotations and the TypeScript checker).
 
-| Package | Crate | Tests | Exports | Imports | Functions | Plain Rust types | Typed answers checked | Files |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match, 18 of 18 files | 54 of 54 | 0 of 26 | 0 of 0 | 18 files in 1 module |
-| `@ui-schema/material-colorful` | `ui-schema-rust-material-colorful` | 0 of 0 | 1 of 1 | match, 1 of 1 files | 5 of 5 | 0 of 1 | 0 of 0 | 1 files in 1 module |
+| Package | Crate | Tests | Exports | Imports | Functions | Plain Rust types | Typed answers checked | Model types | Files |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match, 18 of 18 files | 54 of 54 | 0 of 26 | 0 of 0 | 176 of 206 | 18 files in 1 module |
+| `@ui-schema/material-colorful` | `ui-schema-rust-material-colorful` | 0 of 0 | 1 of 1 | match, 1 of 1 files | 5 of 5 | 0 of 1 | 0 of 0 | 25 of 33 | 1 files in 1 module |
 
 ### Exports without plain Rust types, and why
 

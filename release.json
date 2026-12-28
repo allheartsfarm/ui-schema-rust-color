@@ -33,6 +33,10 @@
           "mismatch": []
         }
       },
+      "modelTypes": {
+        "ours": 176,
+        "of": 206
+      },
       "moduleImports": {
         "ours": 18,
         "of": 18,
@@ -83,6 +87,10 @@
           "mismatch": []
         }
       },
+      "modelTypes": {
+        "ours": 25,
+        "of": 33
+      },
       "moduleImports": {
         "ours": 1,
         "of": 1,
@@ -104,7 +112,7 @@
   "set": "ui-schema-rust-color",
   "name": "ui-schema-rust-color",
   "pin": "b52c862",
-  "base": "ui-schema-rust 0.2.0",
+  "base": "ui-schema-rust 0.3.0",
   "out": "oss/ui-schema-rust-color",
   "crates": [
     "ui-schema-rust-material-color",
