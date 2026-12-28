@@ -6,10 +6,15 @@ How close these crates are to react-color at commit `b52c862`, counted by the re
 
 Ours of the original's, counted by the release command. Tests: the original's own test cases that run and pass as Rust tests. Exports: each export of the package's source found in the crates. Imports: the crate depends on what its package.json names. Functions: the original's functions with a Rust function. Files: the original's source files, and the Rust modules they are written into today.
 
-| Package | Crate | Tests | Exports | Imports | Functions | Files |
-| --- | --- | --- | --- | --- | --- | --- |
-| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match | 54 of 54 | 18 files in 1 module |
-| `@ui-schema/material-colorful` | `ui-schema-rust-material-colorful` | 0 of 0 | 1 of 1 | match | 5 of 5 | 1 files in 1 module |
+| Package | Crate | Tests | Exports | Imports | Functions | Plain Rust types | Typed answers checked | Files |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match, 18 of 18 files | 54 of 54 | 0 of 26 | 0 of 0 | 18 files in 1 module |
+| `@ui-schema/material-colorful` | `ui-schema-rust-material-colorful` | 0 of 0 | 1 of 1 | match, 1 of 1 files | 5 of 5 | 0 of 1 | 0 of 0 | 1 files in 1 module |
+
+### Exports without plain Rust types, and why
+
+- `@ui-schema/material-color`: 26 exports are runtime values (V) in Rust; no typed signatures yet
+- `@ui-schema/material-colorful`: 1 exports are runtime values (V) in Rust; no typed signatures yet
 
 The original packages ship no test files of their own, so "Tests" has nothing to count. Their behaviour is held instead by the recorded uses below and by the demo's checks.
 
@@ -20,7 +25,7 @@ The original packages ship no test files of their own, so "Tests" has nothing to
 | `@ui-schema/material-color` | 0 of 26 | 1081 | 1081 (42 functions) | not yet | 0 |
 | `@ui-schema/material-colorful` | 0 of 1 | 48 | 48 (2 functions) | not yet | 0 |
 
-Types: each export's TypeScript signature. In Rust the exports are functions over the runtime's values, so none has a typed signature yet. Recorded uses: the calls recorded while the original's demo and stories ran (the translator's package gate), replayed on the translated JavaScript and the BPMN runtime; replaying them on the Rust crates is not done yet.
+Types: each export's TypeScript signature. In Rust the exports are functions over the runtime's values, so none has a typed signature yet. Recorded uses: the calls recorded while the original's demo and stories ran (the translator's package gate), replayed on the translated JavaScript; replaying them on the Rust crates is not done yet.
 
 ## The demo's checks (`cargo test`)
 

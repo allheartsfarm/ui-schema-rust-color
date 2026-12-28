@@ -25,13 +25,9 @@ pub use ui_schema_rust_material_colorful::model::*;
 pub fn p_ao_screen_host_color_src_index_Screen(bound: &[V], args: &[V]) -> R {
     let v_arg_0 = args.get(0).unwrap_or(&V::Undef);
     let mut v_check_1: V = V::Undef;
-    let mut v_part_2: V = V::Undef;
     let mut v_screen: V = V::Undef;
-    let mut v_part_3: V = V::Undef;
     let mut v_onStore: V = V::Undef;
-    let mut v_part_4: V = V::Undef;
     let mut v_onValidity: V = V::Undef;
-    let mut v_port_5: V = V::Undef;
     let mut v_port_6: V = V::Undef;
     let mut v_done_7: V = V::Undef;
     let mut v_part_8: V = V::Undef;
@@ -41,17 +37,11 @@ pub fn p_ao_screen_host_color_src_index_Screen(bound: &[V], args: &[V]) -> R {
     let mut v_port_11: V = V::Undef;
     let mut v_setStore: V = V::Undef;
     let mut v_port_12: V = V::Undef;
-    let mut v_port_13: V = V::Undef;
     let mut v_schema: V = V::Undef;
-    let mut v_port_14: V = V::Undef;
     let mut v_onChange: V = V::Undef;
-    let mut v_called_15: V = V::Undef;
     let mut v_v: V = V::Undef;
-    let mut v_called_17: V = V::Undef;
     let mut v_t_18: V = V::Undef;
     let mut v_called_16: V = V::Undef;
-    let mut v_called_19: V = V::Undef;
-    let mut v_called_21: V = V::Undef;
     let mut v_t_22: V = V::Undef;
     let mut v_called_20: V = V::Undef;
     let mut v_value_23: V = V::Undef;
@@ -60,74 +50,62 @@ pub fn p_ao_screen_host_color_src_index_Screen(bound: &[V], args: &[V]) -> R {
     let mut v_port_26: V = V::Undef;
     let mut v_port_27: V = V::Undef;
     let mut v_port_28: V = V::Undef;
-    let mut v_port_29: V = V::Undef;
     v_check_1 = destructure(v_arg_0, &crate::lit!("screen"), &V::Null)?;
-    v_part_2 = member(v_arg_0, &crate::lit!("screen"))?;
-    v_screen = v_part_2.clone();
-    v_part_3 = member(v_arg_0, &crate::lit!("onStore"))?;
-    v_onStore = v_part_3.clone();
-    v_part_4 = member(v_arg_0, &crate::lit!("onValidity"))?;
-    v_onValidity = v_part_4.clone();
-    v_port_5 = or_not_iterable(adapters::port("react.useState", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_1, vec![v_screen.clone()], "")], "React.useState"))?;
-    v_port_6 = adapters::port("js.iterator", &[v_port_5.clone()], "")?;
+    v_screen = (member(v_arg_0, &crate::lit!("screen"))?);
+    v_onStore = (member(v_arg_0, &crate::lit!("onStore"))?);
+    v_onValidity = (member(v_arg_0, &crate::lit!("onValidity"))?);
+    v_port_6 = adapters::loop_port("iterator", &[(or_not_iterable(adapters::port("react.useState", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_1, vec![v_screen.clone()], "")], "React.useState"))?)], "")?;
     v_done_7 = V::Bool(false);
     v_part_8 = V::Undef;
     if truthy(&not(&v_done_7)) {
-        v_port_9 = adapters::port("js.next", &[v_port_6.clone()], "")?;
-        if truthy(&member(&v_port_9, &crate::lit!("done"))?) {
+        v_port_9 = adapters::loop_port("next", &[v_port_6.clone()], "")?;
+        if truthy(&member_lit(&v_port_9, "done")?) {
             v_done_7 = V::Bool(true);
         } else {
-            v_part_8 = member(&v_port_9, &crate::lit!("value"))?;
+            v_part_8 = member_lit(&v_port_9, "value")?;
         }
     }
     v_store = v_part_8.clone();
     v_part_10 = V::Undef;
     if truthy(&not(&v_done_7)) {
-        v_port_11 = adapters::port("js.next", &[v_port_6.clone()], "")?;
-        if truthy(&member(&v_port_11, &crate::lit!("done"))?) {
+        v_port_11 = adapters::loop_port("next", &[v_port_6.clone()], "")?;
+        if truthy(&member_lit(&v_port_11, "done")?) {
             v_done_7 = V::Bool(true);
         } else {
-            v_part_10 = member(&v_port_11, &crate::lit!("value"))?;
+            v_part_10 = member_lit(&v_port_11, "value")?;
         }
     }
     v_setStore = v_part_10.clone();
     if truthy(&not(&v_done_7)) {
         v_port_12 = adapters::port("js.iteratorClose", &[v_port_6.clone()], "")?;
     }
-    v_port_13 = adapters::port("react.useMemo", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_2, vec![v_screen.clone()], ""), arr(vec![v_screen.clone()])], "React.useMemo")?;
-    v_schema = v_port_13.clone();
-    v_port_14 = adapters::port("react.useCallback", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_3, vec![v_setStore.clone()], ""), arr(vec![])], "React.useCallback")?;
-    v_onChange = v_port_14.clone();
-    if truthy(&V::Bool(truthy(&v_onStore))) {
-        v_called_15 = method_call(&v_store, &crate::lit!("getValues"), &[], false, false, "store.getValues")?;
-        v_v = v_called_15.clone();
-        if truthy(&V::Bool(truthy(&(if truthy(&V::Bool(truthy(&v_v))) { member(&v_v, &crate::lit!("toJS"))? } else { v_v.clone() })))) {
-            v_called_17 = method_call(&v_v, &crate::lit!("toJS"), &[], false, false, "v.toJS")?;
-            v_t_18 = v_called_17.clone();
+    v_schema = (adapters::port("react.useMemo", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_2, vec![v_screen.clone()], ""), arr(vec![v_screen.clone()])], "React.useMemo")?);
+    v_onChange = (adapters::port("react.useCallback", &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_3, vec![v_setStore.clone()], ""), arr(vec![])], "React.useCallback")?);
+    if (truthy(&v_onStore)) {
+        v_v = (method_call(&v_store, &crate::lit!("getValues"), &[], false, false, "store.getValues")?);
+        if (truthy(&(if (truthy(&v_v)) { member_lit(&v_v, "toJS")? } else { v_v.clone() }))) {
+            v_t_18 = (method_call(&v_v, &crate::lit!("toJS"), &[], false, false, "v.toJS")?);
         } else {
-            v_t_18 = (if truthy(&{ let t = V::Bool(strict_eq(&v_v, &V::Null)); if truthy(&t) { t } else { is_undefined(&v_v) } }) { V::Null } else { v_v.clone() });
+            v_t_18 = (if ((strict_eq(&v_v, &V::Null)) || matches!(v_v, V::Undef)) { V::Null } else { v_v.clone() });
         }
         v_called_16 = call_text(&v_onStore, &[v_t_18.clone()], "onStore")?;
     }
-    if truthy(&V::Bool(truthy(&v_onValidity))) {
-        v_called_19 = method_call(&v_store, &crate::lit!("getValidity"), &[], false, false, "store.getValidity")?;
-        v_v = v_called_19.clone();
-        if truthy(&V::Bool(truthy(&(if truthy(&V::Bool(truthy(&v_v))) { member(&v_v, &crate::lit!("toJS"))? } else { v_v.clone() })))) {
-            v_called_21 = method_call(&v_v, &crate::lit!("toJS"), &[], false, false, "v.toJS")?;
-            v_t_22 = v_called_21.clone();
+    if (truthy(&v_onValidity)) {
+        v_v = (method_call(&v_store, &crate::lit!("getValidity"), &[], false, false, "store.getValidity")?);
+        if (truthy(&(if (truthy(&v_v)) { member_lit(&v_v, "toJS")? } else { v_v.clone() }))) {
+            v_t_22 = (method_call(&v_v, &crate::lit!("toJS"), &[], false, false, "v.toJS")?);
         } else {
-            v_t_22 = (if truthy(&{ let t = V::Bool(strict_eq(&v_v, &V::Null)); if truthy(&t) { t } else { is_undefined(&v_v) } }) { V::Null } else { v_v.clone() });
+            v_t_22 = (if ((strict_eq(&v_v, &V::Null)) || matches!(v_v, V::Undef)) { V::Null } else { v_v.clone() });
         }
         v_called_20 = call_text(&v_onValidity, &[v_t_22.clone()], "onValidity")?;
     }
     v_value_23 = p_ao_screen_host_color_src_index_binding_value(&[], &[])?;
     v_value_24 = p_ao_screen_host_color_src_index_t_value(&[], &[])?;
     v_value_25 = p_ao_screen_host_color_src_index_validate_value(&[], &[])?;
-    v_port_26 = adapters::port("framework.element", &[declared_value(proc_value(p_WidgetEngine_WidgetEngine, vec![], "WidgetEngine"), p_WidgetEngine_WidgetEngine as ProcFn), obj(vec![("isRoot", V::Bool(true)), ("schema", v_schema.clone())])], "")?;
+    v_port_26 = adapters::element(declared_value(proc_value(p_WidgetEngine_WidgetEngine, vec![], "WidgetEngine"), p_WidgetEngine_WidgetEngine as ProcFn), &[("isRoot", V::Bool(true)), ("schema", v_schema.clone())], &[], "")?;
     v_port_27 = adapters::port("framework.element", &[declared_value(proc_value(p_ds_material_src_GridContainer_GridContainer_GridContainer, vec![], "GridContainer"), p_ds_material_src_GridContainer_GridContainer_GridContainer as ProcFn), V::Null, v_port_26.clone()], "")?;
-    v_port_28 = adapters::port("framework.element", &[declared_value(proc_value(p_UIStoreProvider_UIStoreProvider, vec![], "UIStoreProvider"), p_UIStoreProvider_UIStoreProvider as ProcFn), obj(vec![("store", v_store.clone()), ("onChange", v_onChange.clone()), ("showValidity", not(&not(&V::Bool(truthy(&member(&v_screen, &crate::lit!("showValidity"))?)))))]), v_port_27.clone()], "")?;
-    v_port_29 = adapters::port("framework.element", &[declared_value(proc_value(p_UIMeta_UIMetaProvider, vec![], "UIMetaProvider"), p_UIMeta_UIMetaProvider as ProcFn), obj(vec![("binding", v_value_23.clone()), ("t", v_value_24.clone()), ("validate", v_value_25.clone())]), v_port_28.clone()], "")?;
-    return Ok(v_port_29.clone());
+    v_port_28 = adapters::element(declared_value(proc_value(p_UIStoreProvider_UIStoreProvider, vec![], "UIStoreProvider"), p_UIStoreProvider_UIStoreProvider as ProcFn), &[("store", v_store.clone()), ("onChange", v_onChange.clone()), ("showValidity", not(&not(&V::Bool(truthy(&member_lit(&v_screen, "showValidity")?)))))], &[v_port_27.clone()], "")?;
+    return Ok((adapters::element(declared_value(proc_value(p_UIMeta_UIMetaProvider, vec![], "UIMetaProvider"), p_UIMeta_UIMetaProvider as ProcFn), &[("binding", v_value_23.clone()), ("t", v_value_24.clone()), ("validate", v_value_25.clone())], &[v_port_28.clone()], "")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -217,12 +195,8 @@ pub fn p_ao_screen_host_color_src_index___package_material_colorful_value(bound:
 pub fn p_ao_screen_host_color_src_index_Screen_lambda_1(bound: &[V], args: &[V]) -> R {
     let mut v_screen = if bound.is_empty() { arg(args, 0) } else { bound_arg(bound, 0) };
     let mut v_t_1: V = V::Undef;
-    let mut v_r_2: V = V::Undef;
-    let mut v_r_3: V = V::Undef;
-    v_t_1 = member(&v_screen, &crate::lit!("data"))?;
-    v_r_2 = p_createMap_createOrdered(&[], &[(if truthy(&{ let t = V::Bool(strict_eq(&v_t_1, &V::Null)); if truthy(&t) { t } else { is_undefined(&v_t_1) } }) { obj(vec![]) } else { v_t_1.clone() })])?;
-    v_r_3 = p_UIStore_createStore(&[], &[v_r_2.clone()])?;
-    return Ok(v_r_3.clone());
+    v_t_1 = member_lit(&v_screen, "data")?;
+    return Ok((p_UIStore_createStore(&[], &[(p_createMap_createOrdered(&[], &[(if ((strict_eq(&v_t_1, &V::Null)) || matches!(v_t_1, V::Undef)) { obj(vec![]) } else { v_t_1.clone() })])?)])?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -231,9 +205,7 @@ pub fn p_ao_screen_host_color_src_index_Screen_lambda_1(bound: &[V], args: &[V])
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:61#ao_screen_host_color_src_index_Screen_lambda_2
 pub fn p_ao_screen_host_color_src_index_Screen_lambda_2(bound: &[V], args: &[V]) -> R {
     let mut v_screen = if bound.is_empty() { arg(args, 0) } else { bound_arg(bound, 0) };
-    let mut v_r_1: V = V::Undef;
-    v_r_1 = p_createMap_createOrderedMap(&[], &[member(&v_screen, &crate::lit!("schema"))?])?;
-    return Ok(v_r_1.clone());
+    return Ok((p_createMap_createOrderedMap(&[], &[member_lit(&v_screen, "schema")?])?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -241,11 +213,10 @@ pub fn p_ao_screen_host_color_src_index_Screen_lambda_2(bound: &[V], args: &[V])
 /// ao_screen_host_color_src_index_Screen_lambda_3 (packages/ao-screen-host-color/src/index.tsx)
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:62#ao_screen_host_color_src_index_Screen_lambda_3
 pub fn p_ao_screen_host_color_src_index_Screen_lambda_3(bound: &[V], args: &[V]) -> R {
-    let mut v_actions = if bound.is_empty() { arg(args, 0) } else { arg(args, 0) };
+    let ao_undef = V::Undef;
+    let v_actions: &V = (if bound.is_empty() { args.get(0) } else { args.get(0) }).unwrap_or(&ao_undef);
     let mut v_setStore = if bound.is_empty() { arg(args, 1) } else { bound_arg(bound, 0) };
-    let mut v_called_1: V = V::Undef;
-    v_called_1 = call_text(&v_setStore, &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_3_lambda_4, vec![v_actions.clone()], "")], "setStore")?;
-    return Ok(v_called_1.clone());
+    return Ok((call_text(&v_setStore, &[proc_value(p_ao_screen_host_color_src_index_Screen_lambda_3_lambda_4, vec![v_actions.clone()], "")], "setStore")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -271,9 +242,9 @@ pub fn p_ao_screen_host_color_src_index_binding_value(bound: &[V], args: &[V]) -
         v_r_4 = p_SchemaPluginsAdapter_schemaPluginsAdapterBuilder(&[], &[arr(vec![v_value_2.clone(), v_value_3.clone()])])?;
         v_field_5 = arr(vec![declared_value(proc_value(p_DefaultHandler_DefaultHandler, vec![], "DefaultHandler"), p_DefaultHandler_DefaultHandler as ProcFn), v_r_4.clone(), declared_value(proc_value(p_GridItemPlugin_GridItemPlugin, vec![], "GridItemPlugin"), p_GridItemPlugin_GridItemPlugin as ProcFn), declared_value(proc_value(p_ValidityReporter_ValidityReporter, vec![], "ValidityReporter"), p_ValidityReporter_ValidityReporter as ProcFn)]);
         v_value_6 = p_ds_material_src_Binding_WidgetsDefault_WidgetsDefault_widgetsDefault_value(&[], &[])?;
-        v_fields_7 = obj(vec![("Color", declared_value(proc_value(p_Color_Color, vec![], "Color"), p_Color_Color as ProcFn)), ("ColorDialog", declared_value(proc_value(p_Color_ColorDialog, vec![], "ColorDialog"), p_Color_ColorDialog as ProcFn)), ("ColorStatic", declared_value(proc_value(p_Color_ColorStatic, vec![], "ColorStatic"), p_Color_ColorStatic as ProcFn)), ("ColorSwatches", declared_value(proc_value(p_Swatches_ColorSwatches, vec![], "ColorSwatches"), p_Swatches_ColorSwatches as ProcFn)), ("ColorCircle", declared_value(proc_value(p_Circle_ColorCircle, vec![], "ColorCircle"), p_Circle_ColorCircle as ProcFn)), ("ColorCompact", declared_value(proc_value(p_Compact_ColorCompact, vec![], "ColorCompact"), p_Compact_ColorCompact as ProcFn)), ("ColorMaterial", declared_value(proc_value(p_Material_ColorMaterial, vec![], "ColorMaterial"), p_Material_ColorMaterial as ProcFn)), ("ColorTwitter", declared_value(proc_value(p_Twitter_ColorTwitter, vec![], "ColorTwitter"), p_Twitter_ColorTwitter as ProcFn)), ("ColorBlock", declared_value(proc_value(p_Block_ColorBlock, vec![], "ColorBlock"), p_Block_ColorBlock as ProcFn)), ("ColorSlider", declared_value(proc_value(p_Slider_ColorSlider, vec![], "ColorSlider"), p_Slider_ColorSlider as ProcFn)), ("ColorAlpha", declared_value(proc_value(p_Alpha_ColorAlpha, vec![], "ColorAlpha"), p_Alpha_ColorAlpha as ProcFn)), ("ColorHue", declared_value(proc_value(p_Hue_ColorHue, vec![], "ColorHue"), p_Hue_ColorHue as ProcFn)), ("ColorSketch", declared_value(proc_value(p_Sketch_ColorSketch, vec![], "ColorSketch"), p_Sketch_ColorSketch as ProcFn)), ("ColorSliderStatic", declared_value(proc_value(p_Slider_ColorSliderStatic, vec![], "ColorSliderStatic"), p_Slider_ColorSliderStatic as ProcFn)), ("ColorCircleStatic", declared_value(proc_value(p_Circle_ColorCircleStatic, vec![], "ColorCircleStatic"), p_Circle_ColorCircleStatic as ProcFn))]);
-        v_field_8 = merge_maps(&arr(vec![v_value_6.clone(), v_fields_7.clone(), obj(vec![("ColorTwitterStatic", declared_value(proc_value(p_Twitter_ColorTwitterStatic, vec![], "ColorTwitterStatic"), p_Twitter_ColorTwitterStatic as ProcFn)), ("ColorSketchStatic", declared_value(proc_value(p_Sketch_ColorSketchStatic, vec![], "ColorSketchStatic"), p_Sketch_ColorSketchStatic as ProcFn)), ("ColorSketchDialog", declared_value(proc_value(p_Sketch_ColorSketchDialog, vec![], "ColorSketchDialog"), p_Sketch_ColorSketchDialog as ProcFn)), ("Colorful", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulHex, vec![], "ColorfulHex"), p_ao_screen_host_color_src_index_ColorfulHex as ProcFn)), ("ColorfulHsla", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulHslaBase, vec![], "ColorfulHslaBase"), p_ao_screen_host_color_src_index_ColorfulHslaBase as ProcFn)), ("ColorfulRgba", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulRgbaBase, vec![], "ColorfulRgbaBase"), p_ao_screen_host_color_src_index_ColorfulRgbaBase as ProcFn))])]))?;
-        let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_binding_value"), merge_maps(&arr(vec![v_value_1.clone(), obj(vec![("widgetPlugins", v_field_5.clone()), ("widgets", v_field_8.clone()), ("matchWidget", declared_value(proc_value(p_matchWidget_matchWidget, vec![], "matchWidget"), p_matchWidget_matchWidget as ProcFn))])]))?).map(|_| V::Null)?;
+        v_fields_7 = obj_lit(vec![("Color", declared_value(proc_value(p_Color_Color, vec![], "Color"), p_Color_Color as ProcFn)), ("ColorDialog", declared_value(proc_value(p_Color_ColorDialog, vec![], "ColorDialog"), p_Color_ColorDialog as ProcFn)), ("ColorStatic", declared_value(proc_value(p_Color_ColorStatic, vec![], "ColorStatic"), p_Color_ColorStatic as ProcFn)), ("ColorSwatches", declared_value(proc_value(p_Swatches_ColorSwatches, vec![], "ColorSwatches"), p_Swatches_ColorSwatches as ProcFn)), ("ColorCircle", declared_value(proc_value(p_Circle_ColorCircle, vec![], "ColorCircle"), p_Circle_ColorCircle as ProcFn)), ("ColorCompact", declared_value(proc_value(p_Compact_ColorCompact, vec![], "ColorCompact"), p_Compact_ColorCompact as ProcFn)), ("ColorMaterial", declared_value(proc_value(p_Material_ColorMaterial, vec![], "ColorMaterial"), p_Material_ColorMaterial as ProcFn)), ("ColorTwitter", declared_value(proc_value(p_Twitter_ColorTwitter, vec![], "ColorTwitter"), p_Twitter_ColorTwitter as ProcFn)), ("ColorBlock", declared_value(proc_value(p_Block_ColorBlock, vec![], "ColorBlock"), p_Block_ColorBlock as ProcFn)), ("ColorSlider", declared_value(proc_value(p_Slider_ColorSlider, vec![], "ColorSlider"), p_Slider_ColorSlider as ProcFn)), ("ColorAlpha", declared_value(proc_value(p_Alpha_ColorAlpha, vec![], "ColorAlpha"), p_Alpha_ColorAlpha as ProcFn)), ("ColorHue", declared_value(proc_value(p_Hue_ColorHue, vec![], "ColorHue"), p_Hue_ColorHue as ProcFn)), ("ColorSketch", declared_value(proc_value(p_Sketch_ColorSketch, vec![], "ColorSketch"), p_Sketch_ColorSketch as ProcFn)), ("ColorSliderStatic", declared_value(proc_value(p_Slider_ColorSliderStatic, vec![], "ColorSliderStatic"), p_Slider_ColorSliderStatic as ProcFn)), ("ColorCircleStatic", declared_value(proc_value(p_Circle_ColorCircleStatic, vec![], "ColorCircleStatic"), p_Circle_ColorCircleStatic as ProcFn))]);
+        v_field_8 = merge_then(&[v_value_6.clone(), v_fields_7.clone()], vec![("ColorTwitterStatic", declared_value(proc_value(p_Twitter_ColorTwitterStatic, vec![], "ColorTwitterStatic"), p_Twitter_ColorTwitterStatic as ProcFn)), ("ColorSketchStatic", declared_value(proc_value(p_Sketch_ColorSketchStatic, vec![], "ColorSketchStatic"), p_Sketch_ColorSketchStatic as ProcFn)), ("ColorSketchDialog", declared_value(proc_value(p_Sketch_ColorSketchDialog, vec![], "ColorSketchDialog"), p_Sketch_ColorSketchDialog as ProcFn)), ("Colorful", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulHex, vec![], "ColorfulHex"), p_ao_screen_host_color_src_index_ColorfulHex as ProcFn)), ("ColorfulHsla", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulHslaBase, vec![], "ColorfulHslaBase"), p_ao_screen_host_color_src_index_ColorfulHslaBase as ProcFn)), ("ColorfulRgba", declared_value(proc_value(p_ao_screen_host_color_src_index_ColorfulRgbaBase, vec![], "ColorfulRgbaBase"), p_ao_screen_host_color_src_index_ColorfulRgbaBase as ProcFn))])?;
+        let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_binding_value"), merge_then(&[v_value_1.clone()], vec![("widgetPlugins", v_field_5.clone()), ("widgets", v_field_8.clone()), ("matchWidget", declared_value(proc_value(p_matchWidget_matchWidget, vec![], "matchWidget"), p_matchWidget_matchWidget as ProcFn))])?).map(|_| V::Null)?;
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_binding_value"))?);
     }
     #[allow(unreachable_code)]
@@ -283,14 +254,12 @@ pub fn p_ao_screen_host_color_src_index_binding_value(bound: &[V], args: &[V]) -
 /// t (made once)
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:57#t (made once)
 pub fn p_ao_screen_host_color_src_index_t_value(bound: &[V], args: &[V]) -> R {
-    let mut v_value_1: V = V::Undef;
     let mut v_r_2: V = V::Undef;
     let mut v_app = app_state();
     if truthy(&has_own(&v_app, &crate::lit!("ao_screen_host_color_src_index_t_value"))?) {
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_t_value"))?);
     } else {
-        v_value_1 = p_ao_screen_host_color_src_index_dicEN_value(&[], &[])?;
-        v_r_2 = p_makeTranslator_makeTranslator(&[], &[v_value_1.clone(), crate::lit!("en")])?;
+        v_r_2 = p_makeTranslator_makeTranslator(&[], &[(p_ao_screen_host_color_src_index_dicEN_value(&[], &[])?), crate::lit!("en")])?;
         let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_t_value"), v_r_2.clone()).map(|_| V::Null)?;
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_t_value"))?);
     }
@@ -301,15 +270,13 @@ pub fn p_ao_screen_host_color_src_index_t_value(bound: &[V], args: &[V]) -> R {
 /// validate (made once)
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:55#validate (made once)
 pub fn p_ao_screen_host_color_src_index_validate_value(bound: &[V], args: &[V]) -> R {
-    let mut v_value_1: V = V::Undef;
     let mut v_r_2: V = V::Undef;
     let mut v_app = app_state();
     if truthy(&has_own(&v_app, &crate::lit!("ao_screen_host_color_src_index_validate_value"))?) {
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_validate_value"))?);
     } else {
-        v_value_1 = p_StandardValidators_standardValidators_value(&[], &[])?;
-        v_r_2 = p_Validator_Validator(&[], &[v_value_1.clone()])?;
-        let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_validate_value"), member(&v_r_2, &crate::lit!("validate"))?).map(|_| V::Null)?;
+        v_r_2 = p_Validator_Validator(&[], &[(p_StandardValidators_standardValidators_value(&[], &[])?)])?;
+        let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_validate_value"), member_lit(&v_r_2, "validate")?).map(|_| V::Null)?;
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_validate_value"))?);
     }
     #[allow(unreachable_code)]
@@ -319,15 +286,10 @@ pub fn p_ao_screen_host_color_src_index_validate_value(bound: &[V], args: &[V]) 
 /// ao_screen_host_color_src_index_Screen_lambda_3_lambda_4 (packages/ao-screen-host-color/src/index.tsx)
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:62#ao_screen_host_color_src_index_Screen_lambda_3_lambda_4
 pub fn p_ao_screen_host_color_src_index_Screen_lambda_3_lambda_4(bound: &[V], args: &[V]) -> R {
-    let mut v_prev = if bound.is_empty() { arg(args, 0) } else { arg(args, 0) };
+    let ao_undef = V::Undef;
+    let v_prev: &V = (if bound.is_empty() { args.get(0) } else { args.get(0) }).unwrap_or(&ao_undef);
     let mut v_actions = if bound.is_empty() { arg(args, 1) } else { bound_arg(bound, 0) };
-    let mut v_fn_1: V = V::Undef;
-    let mut v_called_2: V = V::Undef;
-    let mut v_called_3: V = V::Undef;
-    v_fn_1 = p_storeUpdater_storeUpdater_value(&[], &[])?;
-    v_called_2 = call_text(&v_fn_1, &[v_actions.clone()], "fn_1")?;
-    v_called_3 = call_text(&v_called_2, &[v_prev.clone()], "called_2")?;
-    return Ok(v_called_3.clone());
+    return Ok((call_text(&(call_text(&(p_storeUpdater_storeUpdater_value(&[], &[])?), &[v_actions.clone()], "fn_1")?), &[v_prev.clone()], "called_2")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -337,10 +299,8 @@ pub fn p_ao_screen_host_color_src_index_Screen_lambda_3_lambda_4(bound: &[V], ar
 pub fn p_ao_screen_host_color_src_index_ColorfulHex(bound: &[V], args: &[V]) -> R {
     let v_props = args.get(0).unwrap_or(&V::Undef);
     let mut v_port_1: V = V::Undef;
-    let mut v_port_2: V = V::Undef;
     v_port_1 = adapters::port("react-colorful.value.HexColorPicker", &[], "")?;
-    v_port_2 = adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_maps(&arr(vec![obj(vec![("ColorfulPicker", v_port_1.clone())]), (*v_props).clone()]))?], "")?;
-    return Ok(v_port_2.clone());
+    return Ok((adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_list(&[obj_lit(vec![("ColorfulPicker", v_port_1.clone())]), (*v_props).clone()])?], "")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -350,10 +310,8 @@ pub fn p_ao_screen_host_color_src_index_ColorfulHex(bound: &[V], args: &[V]) -> 
 pub fn p_ao_screen_host_color_src_index_ColorfulHslaBase(bound: &[V], args: &[V]) -> R {
     let v_props = args.get(0).unwrap_or(&V::Undef);
     let mut v_port_1: V = V::Undef;
-    let mut v_port_2: V = V::Undef;
     v_port_1 = adapters::port("react-colorful.value.HslaColorPicker", &[], "")?;
-    v_port_2 = adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_maps(&arr(vec![obj(vec![("ColorfulPicker", v_port_1.clone())]), (*v_props).clone()]))?], "")?;
-    return Ok(v_port_2.clone());
+    return Ok((adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_list(&[obj_lit(vec![("ColorfulPicker", v_port_1.clone())]), (*v_props).clone()])?], "")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -362,21 +320,13 @@ pub fn p_ao_screen_host_color_src_index_ColorfulHslaBase(bound: &[V], args: &[V]
 /// @origin @ui-schema/ao-screen-host-color@0.0.0/index.tsx:41#ColorfulRgbaBase
 pub fn p_ao_screen_host_color_src_index_ColorfulRgbaBase(bound: &[V], args: &[V]) -> R {
     let v_props = args.get(0).unwrap_or(&V::Undef);
-    let mut v_called_1: V = V::Undef;
-    let mut v_port_2: V = V::Undef;
     let mut v_t_4: V = V::Undef;
-    let mut v_port_3: V = V::Undef;
-    let mut v_port_5: V = V::Undef;
-    v_called_1 = method_call(&member(v_props, &crate::lit!("schema"))?, &crate::lit!("get"), &[crate::lit!("type")], false, false, "props.schema.get")?;
-    if truthy(&V::Bool(strict_eq(&v_called_1, &crate::lit!("string")))) {
-        v_port_2 = adapters::port("react-colorful.value.RgbaStringColorPicker", &[], "")?;
-        v_t_4 = v_port_2.clone();
+    if (strict_eq(&(method_call(&member(v_props, &crate::lit!("schema"))?, &crate::lit!("get"), &[crate::lit!("type")], false, false, "props.schema.get")?), &crate::lit!("string"))) {
+        v_t_4 = (adapters::port("react-colorful.value.RgbaStringColorPicker", &[], "")?);
     } else {
-        v_port_3 = adapters::port("react-colorful.value.RgbaColorPicker", &[], "")?;
-        v_t_4 = v_port_3.clone();
+        v_t_4 = (adapters::port("react-colorful.value.RgbaColorPicker", &[], "")?);
     }
-    v_port_5 = adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_maps(&arr(vec![obj(vec![("ColorfulPicker", v_t_4.clone())]), (*v_props).clone()]))?], "")?;
-    return Ok(v_port_5.clone());
+    return Ok((adapters::port("framework.element", &[declared_value(proc_value(p_WidgetColorful_WidgetColorful, vec![], "WidgetColorful"), p_WidgetColorful_WidgetColorful as ProcFn), merge_list(&[obj_lit(vec![("ColorfulPicker", v_t_4.clone())]), (*v_props).clone()])?], "")?));
     #[allow(unreachable_code)]
     Ok(V::Undef)
 }
@@ -395,7 +345,7 @@ pub fn p_ao_screen_host_color_src_index_dicEN_value(bound: &[V], args: &[V]) -> 
         v_value_1 = p_en_errors_errors_value(&[], &[])?;
         v_value_2 = p_en_labels_labels_value(&[], &[])?;
         v_value_3 = p_en_formats_formats_value(&[], &[])?;
-        v_r_4 = p_createMap_createMap(&[], &[obj(vec![("error", v_value_1.clone()), ("labels", merge_maps(&arr(vec![v_value_2.clone()]))?), ("formats", merge_maps(&arr(vec![v_value_3.clone()]))?)])])?;
+        v_r_4 = p_createMap_createMap(&[], &[obj_lit(vec![("error", v_value_1.clone()), ("labels", merge_list(&[v_value_2.clone()])?), ("formats", merge_list(&[v_value_3.clone()])?)])])?;
         let _ = put(&v_app, &crate::lit!("ao_screen_host_color_src_index_dicEN_value"), v_r_4.clone()).map(|_| V::Null)?;
         return Ok(property(&v_app, &crate::lit!("ao_screen_host_color_src_index_dicEN_value"))?);
     }

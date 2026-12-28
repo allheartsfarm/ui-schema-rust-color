@@ -21,14 +21,27 @@
         "ours": 54,
         "of": 54
       },
-      "files": {
-        "of": 18,
-        "modules": 1
-      },
       "types": {
         "ours": 0,
         "of": 26,
-        "note": "exports are runtime values (V) in Rust; no typed signatures yet"
+        "note": "exports are runtime values (V) in Rust; no typed signatures yet",
+        "why": {
+          "exports are runtime values (V) in Rust; no typed signatures yet": 26
+        },
+        "answers": {
+          "checked": 0,
+          "mismatch": []
+        }
+      },
+      "moduleImports": {
+        "ours": 18,
+        "of": 18,
+        "extra": [],
+        "notCalled": 16
+      },
+      "files": {
+        "of": 18,
+        "modules": 1
       },
       "recorded": {
         "of": 1081,
@@ -58,14 +71,27 @@
         "ours": 5,
         "of": 5
       },
-      "files": {
-        "of": 1,
-        "modules": 1
-      },
       "types": {
         "ours": 0,
         "of": 1,
-        "note": "exports are runtime values (V) in Rust; no typed signatures yet"
+        "note": "exports are runtime values (V) in Rust; no typed signatures yet",
+        "why": {
+          "exports are runtime values (V) in Rust; no typed signatures yet": 1
+        },
+        "answers": {
+          "checked": 0,
+          "mismatch": []
+        }
+      },
+      "moduleImports": {
+        "ours": 1,
+        "of": 1,
+        "extra": [],
+        "notCalled": 5
+      },
+      "files": {
+        "of": 1,
+        "modules": 1
       },
       "recorded": {
         "of": 48,
@@ -78,7 +104,7 @@
   "set": "ui-schema-rust-color",
   "name": "ui-schema-rust-color",
   "pin": "b52c862",
-  "base": "ui-schema-rust 0.1.10",
+  "base": "ui-schema-rust 0.2.0",
   "out": "oss/ui-schema-rust-color",
   "crates": [
     "ui-schema-rust-material-color",
