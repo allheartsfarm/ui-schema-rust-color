@@ -31,10 +31,13 @@ pub use support::{Error, Key, Result, Value};
 pub mod __translated {
     pub use ui_schema_rust_runtime::support::__translated::*;
     pub fn call_process(id: &str, args: &[crate::rt::V]) -> crate::rt::R { crate::register(); ui_schema_rust_runtime::support::__translated::call_process(id, args) }
+    pub fn export_value(id: &str, name: &str) -> crate::rt::R { crate::register(); ui_schema_rust_runtime::support::__translated::export_value(id, name) }
+    pub fn class_value(id: &str) -> crate::rt::R { crate::register(); ui_schema_rust_runtime::support::__translated::class_value(id) }
+    pub fn class_new(id: &str, args: &[crate::rt::V]) -> crate::rt::R { crate::register(); ui_schema_rust_runtime::support::__translated::class_new(id, args) }
 }
 
 mod form;
-pub use form::Form;
+pub use form::{FieldError, Form};
 
 /// Joins this crate's model (after its dependencies') to the runtime's registry; the typed calls do it themselves.
 pub fn register() {
@@ -48,5 +51,5 @@ pub fn register() {
     ui_schema_rust_json_schema::register();
     ui_schema_rust_material_color::register();
     ui_schema_rust_material_colorful::register();
-    ui_schema_rust_runtime::model::register(ui_schema_rust_runtime::model::Model { name: "@ui-schema/ao-screen-host-color", process: model::process, class: model::class, live_objects: model::LIVE_OBJECTS, init_library: model::init_library, init_module: model::init_module });
+    ui_schema_rust_runtime::model::register(ui_schema_rust_runtime::model::Model { name: "@ui-schema/ao-screen-host-color", process: model::process, class: model::class, react_error_handler: model::react_error_handler, live_objects: model::LIVE_OBJECTS, init_library: model::init_library, init_module: model::init_module });
 }

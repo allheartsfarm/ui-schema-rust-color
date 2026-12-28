@@ -13,7 +13,7 @@ pub use ui_schema_rust::model::*;
 /// WidgetColorful (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:29#WidgetColorful
 pub fn p_WidgetColorful_WidgetColorful(bound: &[V], args: &[V]) -> R {
-    let mut v_arg_0 = arg(args, 0);
+    let v_arg_0 = args.get(0).unwrap_or(&V::Undef);
     let mut v_check_1: V = V::Undef;
     let mut v_part_2: V = V::Undef;
     let mut v_storeKeys: V = V::Undef;
@@ -87,24 +87,24 @@ pub fn p_WidgetColorful_WidgetColorful(bound: &[V], args: &[V]) -> R {
     let mut v_t_54: V = V::Undef;
     let mut v_port_55: V = V::Undef;
     let mut v_port_56: V = V::Undef;
-    v_check_1 = destructure(&v_arg_0, &crate::lit!("storeKeys"), &V::Null)?;
-    v_part_2 = member(&v_arg_0, &crate::lit!("storeKeys"))?;
+    v_check_1 = destructure(v_arg_0, &crate::lit!("storeKeys"), &V::Null)?;
+    v_part_2 = member(v_arg_0, &crate::lit!("storeKeys"))?;
     v_storeKeys = v_part_2.clone();
-    v_part_3 = member(&v_arg_0, &crate::lit!("schema"))?;
+    v_part_3 = member(v_arg_0, &crate::lit!("schema"))?;
     v_schema = v_part_3.clone();
-    v_part_4 = member(&v_arg_0, &crate::lit!("value"))?;
+    v_part_4 = member(v_arg_0, &crate::lit!("value"))?;
     v_value = v_part_4.clone();
-    v_part_5 = member(&v_arg_0, &crate::lit!("onChange"))?;
+    v_part_5 = member(v_arg_0, &crate::lit!("onChange"))?;
     v_onChange = v_part_5.clone();
-    v_part_6 = member(&v_arg_0, &crate::lit!("showValidity"))?;
+    v_part_6 = member(v_arg_0, &crate::lit!("showValidity"))?;
     v_showValidity = v_part_6.clone();
-    v_part_7 = member(&v_arg_0, &crate::lit!("valid"))?;
+    v_part_7 = member(v_arg_0, &crate::lit!("valid"))?;
     v_valid = v_part_7.clone();
-    v_part_8 = member(&v_arg_0, &crate::lit!("errors"))?;
+    v_part_8 = member(v_arg_0, &crate::lit!("errors"))?;
     v_errors = v_part_8.clone();
-    v_part_9 = member(&v_arg_0, &crate::lit!("required"))?;
+    v_part_9 = member(v_arg_0, &crate::lit!("required"))?;
     v_required = v_part_9.clone();
-    v_part_10 = member(&v_arg_0, &crate::lit!("ColorfulPicker"))?;
+    v_part_10 = member(v_arg_0, &crate::lit!("ColorfulPicker"))?;
     v_ColorfulPicker = v_part_10.clone();
     v_port_11 = adapters::port("react.useCallback", &[proc_value(p_WidgetColorful_WidgetColorful_lambda_16, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()], ""), arr(vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()])], "React.useCallback")?;
     v_handleOnChange = v_port_11.clone();
@@ -327,7 +327,7 @@ pub fn p_WidgetColorful_WidgetColorful_lambda_17(bound: &[V], args: &[V]) -> R {
 /// getColorString (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:143#getColorString
 pub fn p_WidgetColorful_getColorString(bound: &[V], args: &[V]) -> R {
-    let mut v_value = arg(args, 0);
+    let v_value = args.get(0).unwrap_or(&V::Undef);
     let mut v_port_1: V = V::Undef;
     let mut v_port_2: V = V::Undef;
     let mut v_t_4: V = V::Undef;
@@ -347,45 +347,45 @@ pub fn p_WidgetColorful_getColorString(bound: &[V], args: &[V]) -> R {
     let mut v_port_17: V = V::Undef;
     let mut v_port_18: V = V::Undef;
     let mut v_port_19: V = V::Undef;
-    if truthy(&V::Bool(strict_eq(&type_of(&v_value), &crate::lit!("string")))) {
-        return Ok(v_value.clone());
+    if truthy(&V::Bool(strict_eq(&type_of(v_value), &crate::lit!("string")))) {
+        return Ok((*v_value).clone());
     } else {
-        v_port_1 = adapters::port("immutable.Map.isMap", &[v_value.clone()], "Map.isMap")?;
+        v_port_1 = adapters::port("immutable.Map.isMap", &[(*v_value).clone()], "Map.isMap")?;
         if truthy(&V::Bool(truthy(&v_port_1))) {
-            v_port_2 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("r")], "value.has")?;
+            v_port_2 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("r")], "value.has")?;
             v_t_4 = v_port_2.clone();
             if truthy(&V::Bool(truthy(&v_t_4))) {
-                v_port_3 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("g")], "value.has")?;
+                v_port_3 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("g")], "value.has")?;
                 v_t_4 = v_port_3.clone();
             }
             v_t_6 = v_t_4.clone();
             if truthy(&V::Bool(truthy(&v_t_6))) {
-                v_port_5 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("b")], "value.has")?;
+                v_port_5 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("b")], "value.has")?;
                 v_t_6 = v_port_5.clone();
             }
             if truthy(&V::Bool(truthy(&v_t_6))) {
-                v_port_7 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("r")], "value.get")?;
-                v_port_8 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("g")], "value.get")?;
-                v_port_9 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("b")], "value.get")?;
-                v_port_10 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("a"), n(1.0_f64)], "value.get")?;
+                v_port_7 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("r")], "value.get")?;
+                v_port_8 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("g")], "value.get")?;
+                v_port_9 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("b")], "value.get")?;
+                v_port_10 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("a"), n(1.0_f64)], "value.get")?;
                 return Ok(add(&add(&add(&add(&add(&add(&add(&add(&crate::lit!("rgb("), &string_of(&v_port_7)?)?, &crate::lit!(", "))?, &string_of(&v_port_8)?)?, &crate::lit!(", "))?, &string_of(&v_port_9)?)?, &crate::lit!(", "))?, &string_of(&v_port_10)?)?, &crate::lit!(")"))?);
             } else {
-                v_port_11 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("h")], "value.has")?;
+                v_port_11 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("h")], "value.has")?;
                 v_t_13 = v_port_11.clone();
                 if truthy(&V::Bool(truthy(&v_t_13))) {
-                    v_port_12 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("s")], "value.has")?;
+                    v_port_12 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("s")], "value.has")?;
                     v_t_13 = v_port_12.clone();
                 }
                 v_t_15 = v_t_13.clone();
                 if truthy(&V::Bool(truthy(&v_t_15))) {
-                    v_port_14 = adapters::port("immutable.has", &[v_value.clone(), crate::lit!("l")], "value.has")?;
+                    v_port_14 = adapters::port("immutable.has", &[(*v_value).clone(), crate::lit!("l")], "value.has")?;
                     v_t_15 = v_port_14.clone();
                 }
                 if truthy(&V::Bool(truthy(&v_t_15))) {
-                    v_port_16 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("h")], "value.get")?;
-                    v_port_17 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("s")], "value.get")?;
-                    v_port_18 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("l")], "value.get")?;
-                    v_port_19 = adapters::port("immutable.get", &[v_value.clone(), crate::lit!("a"), n(1.0_f64)], "value.get")?;
+                    v_port_16 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("h")], "value.get")?;
+                    v_port_17 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("s")], "value.get")?;
+                    v_port_18 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("l")], "value.get")?;
+                    v_port_19 = adapters::port("immutable.get", &[(*v_value).clone(), crate::lit!("a"), n(1.0_f64)], "value.get")?;
                     return Ok(add(&add(&add(&add(&add(&add(&add(&add(&crate::lit!("hsl("), &string_of(&v_port_16)?)?, &crate::lit!(", "))?, &string_of(&v_port_17)?)?, &crate::lit!("%, "))?, &string_of(&v_port_18)?)?, &crate::lit!("%, "))?, &string_of(&v_port_19)?)?, &crate::lit!(")"))?);
                 }
             }
@@ -399,10 +399,10 @@ pub fn p_WidgetColorful_getColorString(bound: &[V], args: &[V]) -> R {
 /// WidgetColorful_WidgetColorful_lambda_18 (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:130#WidgetColorful_WidgetColorful_lambda_18
 pub fn p_WidgetColorful_WidgetColorful_lambda_18(bound: &[V], args: &[V]) -> R {
-    let mut v_val = arg(args, 0);
-    let mut v_k = arg(args, 1);
+    let v_val = args.get(0).unwrap_or(&V::Undef);
+    let v_k = args.get(1).unwrap_or(&V::Undef);
     let mut v_port_1: V = V::Undef;
-    v_port_1 = adapters::port("framework.element", &[crate::lit!("span"), obj(vec![("key", v_k.clone())]), v_k.clone(), crate::lit!(": "), v_val.clone(), crate::lit!(" ")], "")?;
+    v_port_1 = adapters::port("framework.element", &[crate::lit!("span"), obj(vec![("key", (*v_k).clone())]), (*v_k).clone(), crate::lit!(": "), (*v_val).clone(), crate::lit!(" ")], "")?;
     return Ok(v_port_1.clone());
     #[allow(unreachable_code)]
     Ok(V::Undef)
@@ -421,6 +421,14 @@ pub fn process(id: &str) -> Option<(ProcFn, &'static [&'static str])> {
 }
 
 
+
+/// the error boundary handler (static getDerivedStateFromError) of a React class component, by its model id
+pub fn react_error_handler(id: &str) -> Option<ProcFn> {
+    match id {
+
+        _ => None,
+    }
+}
 
 /// the library's module top levels (biz:init: a mixin onto a class's prototype, caches), run once, in module order,
 /// whether class instances and prototypes cross the bridge live

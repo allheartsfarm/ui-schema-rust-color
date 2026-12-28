@@ -1,8 +1,8 @@
 # ui-schema-rust-color
 
-**Early version (0.1.1).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
+**Early version (0.1.2).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
 
-They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.1.9: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
+They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.1.10: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
 
 ## Crates
 
@@ -18,9 +18,9 @@ No JavaScript is left in them: every crate is Rust only.
 
 ```toml
 [dependencies]
-ui-schema-rust-material-color = { git = "https://github.com/allheartsfarm/ui-schema-rust-color" }
-ui-schema-rust-material-colorful = { git = "https://github.com/allheartsfarm/ui-schema-rust-color" }
-ui-schema-rust-runtime = { git = "https://github.com/allheartsfarm/ui-schema-rust", rev = "c9a75d7b735d538c258fe01b2825640a93631931", version = "0.1.9", features = ["material3"] }
+ui-schema-rust-material-color = "0.1.2"
+ui-schema-rust-material-colorful = "0.1.2"
+ui-schema-rust-runtime = { version = "0.1.10", features = ["material3"] }
 ```
 
 The widgets are UI Schema's own (`Color`, `ColorDialog`, `ColorSwatches`, `ColorSketch` and the rest from material-color, `WidgetColorful` from material-colorful), bound as react-color's demo binds them. Run its demo window with:
@@ -31,7 +31,7 @@ cargo run --release -p ui-schema-rust-color-demo --example demo
 
 ## What is proven
 
-`cargo test --workspace`: lib 0/0, screens 1/1, doc 0/0. The demo's 2 screens draw headlessly, three frames each, with their editors.
+`cargo test --workspace`: lib 0/0, screens 2/2, doc 0/0. The demo's 2 screens draw headlessly, three frames each, with their editors.
 
 The colour logic underneath (tinycolor 1.6, react-color 2.19's pickers and react-colorful 5.6, answered in the base's runtime) is held to the original JavaScript libraries by the translator's own check (convert/test/rust-ui-color.test.mjs): 20 recorded cases across the react-color and react-colorful pickers (typing, swatches, saturation, hue and alpha areas, keyboard moves), each frame's text compared exactly with the originals in a browser DOM, 0 differences.
 

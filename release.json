@@ -1,8 +1,84 @@
 {
+  "parity": [
+    {
+      "package": "@ui-schema/material-color",
+      "crate": "ui-schema-rust-material-color",
+      "tests": {
+        "ours": 0,
+        "of": 0,
+        "note": "the original package has no test files"
+      },
+      "exports": {
+        "ours": 26,
+        "of": 26,
+        "missing": []
+      },
+      "imports": {
+        "ours": 1,
+        "of": 1
+      },
+      "functions": {
+        "ours": 54,
+        "of": 54
+      },
+      "files": {
+        "of": 18,
+        "modules": 1
+      },
+      "types": {
+        "ours": 0,
+        "of": 26,
+        "note": "exports are runtime values (V) in Rust; no typed signatures yet"
+      },
+      "recorded": {
+        "of": 1081,
+        "js": 1081,
+        "rows": 42,
+        "rust": null
+      }
+    },
+    {
+      "package": "@ui-schema/material-colorful",
+      "crate": "ui-schema-rust-material-colorful",
+      "tests": {
+        "ours": 0,
+        "of": 0,
+        "note": "the original package has no test files"
+      },
+      "exports": {
+        "ours": 1,
+        "of": 1,
+        "missing": []
+      },
+      "imports": {
+        "ours": 1,
+        "of": 1
+      },
+      "functions": {
+        "ours": 5,
+        "of": 5
+      },
+      "files": {
+        "of": 1,
+        "modules": 1
+      },
+      "types": {
+        "ours": 0,
+        "of": 1,
+        "note": "exports are runtime values (V) in Rust; no typed signatures yet"
+      },
+      "recorded": {
+        "of": 48,
+        "js": 48,
+        "rows": 2,
+        "rust": null
+      }
+    }
+  ],
   "set": "ui-schema-rust-color",
   "name": "ui-schema-rust-color",
   "pin": "b52c862",
-  "base": "ui-schema-rust 0.1.9",
+  "base": "ui-schema-rust 0.1.10",
   "out": "oss/ui-schema-rust-color",
   "crates": [
     "ui-schema-rust-material-color",
@@ -19,7 +95,7 @@
       "ignored": 0
     },
     "screens": {
-      "passed": 1,
+      "passed": 2,
       "failed": 0,
       "ignored": 0
     },
@@ -30,22 +106,5 @@
     }
   },
   "screens": 2,
-  "drawn": true,
-  "baseRevision": "c9a75d7b735d538c258fe01b2825640a93631931",
-  "version": "0.1.1",
-  "writerRevision": "d740a04b11d80bc41390b19c40f806a5432a3a7a",
-  "translation": [
-    {
-      "id": "material-color",
-      "processes": 54,
-      "reader": 0,
-      "writer": 0
-    },
-    {
-      "id": "material-colorful",
-      "processes": 5,
-      "reader": 0,
-      "writer": 0
-    }
-  ]
+  "drawn": true
 }
