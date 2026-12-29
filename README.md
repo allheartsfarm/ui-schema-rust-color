@@ -1,8 +1,8 @@
 # ui-schema-rust-color
 
-**Early version (0.4.0).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
+**Early version (0.4.1).** an unofficial Rust translation of UI Schema's colour picker widgets: bemit's [react-color](https://github.com/ui-schema/react-color) packages (commit `b52c862`) translated to Rust by a pipeline (source -> BPMN step models -> Rust), not by hand, and drawn with [egui](https://github.com/emilk/egui). This is **not** an official UI Schema release and is not endorsed by its author.
 
-They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.4.0: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
+They build on [ui-schema-rust](https://github.com/allheartsfarm/ui-schema-rust) 0.4.1: the translated UI Schema engine and Material widgets, and the runtime the translated code runs on.
 
 ## Crates
 
@@ -18,9 +18,9 @@ No JavaScript is left in them: every crate is Rust only.
 
 ```toml
 [dependencies]
-ui-schema-rust-material-color = "0.4.0"
-ui-schema-rust-material-colorful = "0.4.0"
-ui-schema-rust-runtime = { version = "0.4.0", features = ["material3"] }
+ui-schema-rust-material-color = "0.4.1"
+ui-schema-rust-material-colorful = "0.4.1"
+ui-schema-rust-runtime = { version = "0.4.1", features = ["material3"] }
 ```
 
 The widgets are UI Schema's own (`Color`, `ColorDialog`, `ColorSwatches`, `ColorSketch` and the rest from material-color, `WidgetColorful` from material-colorful), bound as react-color's demo binds them. Run its demo window with:
