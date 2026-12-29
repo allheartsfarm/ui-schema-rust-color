@@ -9,6 +9,7 @@ use ui_schema_rust_color_demo::{Form, Value};
 
 mod screens;
 
+
 struct Demo { picked: usize, form: Option<Form>, error: Option<String> }
 
 impl Demo {

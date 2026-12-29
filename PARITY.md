@@ -8,7 +8,7 @@ Ours of the original's, counted by the release command. Tests: the original's ow
 
 | Package | Crate | Tests | Exports | Imports | Functions | Plain Rust types | Typed answers checked | Model types | Files |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match, 18 of 18 files | 54 of 54 | 0 of 26 | 0 of 0 | 176 of 206 | 18 files in 1 module |
+| `@ui-schema/material-color` | `ui-schema-rust-material-color` | 0 of 0 | 26 of 26 | match, 18 of 18 files | 54 of 54 | 0 of 26 | 0 of 0 | 162 of 197 | 18 files in 1 module |
 | `@ui-schema/material-colorful` | `ui-schema-rust-material-colorful` | 0 of 0 | 1 of 1 | match, 1 of 1 files | 5 of 5 | 0 of 1 | 0 of 0 | 25 of 33 | 1 files in 1 module |
 
 ### Exports without plain Rust types, and why

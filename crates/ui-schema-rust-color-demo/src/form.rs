@@ -11,13 +11,19 @@ use std::rc::Rc;
 
 /// One form: a JSON Schema (and optional starting data), drawn each frame with [`Form::show`].
 ///
-/// The form keeps its state (what was typed, validity) between frames, as a mounted React tree does. Only one form is
-/// mounted at a time on a thread; dropping a form unmounts it.
+/// The form keeps its state (what was typed, validity) between frames, as a mounted React tree does. Several forms can
+/// be shown at once, each with its own state (as several React roots); dropping a form unmounts it alone.
 pub struct Form {
     root: V,
     values: Rc<RefCell<Value>>,
     validity: Rc<RefCell<Value>>,
+    // room kept above the form for its first field's raised label, decided on its first draw (see show)
+    label_room: Option<f32>,
 }
+
+/// how far an outlined field's raised label reaches above the field's box (Material's notched label: 12px text
+/// centred on the outline, so half its 16px line)
+const RAISED_LABEL: f32 = 8.0;
 
 impl Form {
     /// A form for `schema` (a JSON Schema as a [`Value`], for example from [`Value::from_json`]).
@@ -28,7 +34,17 @@ impl Form {
         if let Some(d) = data { screen.push(("data", d.0.clone())); }
         Form::from_screen(&Value(rt::obj(screen)))
     }
-    /// A form from a screen value `{schema, data?, showValidity?, look?}` (the shape of the demo's screen files); `look: "bootstrap"` draws it with ds-bootstrap's binding and Bootstrap's look, Material UI's otherwise.
+    /// A form like [`Form::with`] that also validates with `validators`, after the standard set: UI Schema's optional
+    /// validators (such as `ui_schema_rust_json_schema::email_validator()?`, which checks `format: "email"`) and the
+    /// app's own, each a validator value as UI Schema's `Validator([...])` takes it. Format checks are off unless one
+    /// is passed here, as in the original.
+    /// Each validator is a [`Value`] or a typed one, such as the `EmailValidator` that `email_validator()` gives.
+    pub fn with_validators<T: crate::support::IntoJs + Clone>(schema: &Value, data: Option<&Value>, show_validity: bool, validators: &[T]) -> Result<Form> {
+        let mut screen = vec![("schema", schema.0.clone()), ("showValidity", V::Bool(show_validity)), ("validators", rt::arr(validators.iter().map(|v| v.clone().into_js()).collect()))];
+        if let Some(d) = data { screen.push(("data", d.0.clone())); }
+        Form::from_screen(&Value(rt::obj(screen)))
+    }
+    /// A form from a screen value `{schema, data?, showValidity?, look?, validators?}` (the shape of the demo's screen files); `look: "bootstrap"` draws it with ds-bootstrap's binding and Bootstrap's look, Material UI's otherwise.
     pub fn from_screen(screen: &Value) -> Result<Form> {
         let values = Rc::new(RefCell::new(Value::null()));
         let seen = values.clone();
@@ -39,10 +55,16 @@ impl Form {
         let props = rt::obj(vec![("screen", screen.0.clone()), ("onStore", on_store), ("onValidity", on_validity)]);
         let component = rt::export_value(crate::model::p_ao_screen_host_color_src_index_Screen, "Screen", "ao_screen_host_color_src_index_Screen");
         let root = crate::support::run(|| adapters::react::element(&[component, props]))?.0;
-        Ok(Form { root, values, validity })
+        Ok(Form { root, values, validity, label_room: None })
     }
     /// Draws the form into `ui` (call once per frame).
+    ///
+    /// A form drawn at the very top of something that clips (a panel, a scroll area, a window) starts as far down as
+    /// its first field's raised label needs, so the label is never cut; with room above it the form starts where it
+    /// is put. The room is decided on the first draw and kept, so scrolling never moves the form.
     pub fn show(&mut self, ui: &mut egui::Ui) -> Result<()> {
+        let room = *self.label_room.get_or_insert_with(|| (RAISED_LABEL - (ui.cursor().min.y - ui.clip_rect().min.y).max(0.0)).max(0.0));
+        if room > 0.0 { ui.add_space(room); }
         let root = self.root.clone();
         crate::support::run(move || adapters::egui::draw(ui, &root).map(|_| V::Undef)).map(|_| ())
     }
@@ -112,7 +134,7 @@ fn collect_errors(node: &V, path: &mut Vec<Key>, out: &mut Vec<FieldError>) {
 
 impl Drop for Form {
     fn drop(&mut self) {
-        let _ = adapters::react::unmount().map_err(|e| Error::from_v(e));
-        adapters::dnd::reset();
+        // this form's tree alone: other forms drawn on the thread stay mounted (unmount_root resets its drag state too)
+        let _ = adapters::react::unmount_root(adapters::react::root_key(&self.root)).map_err(|e| Error::from_v(e));
     }
 }
