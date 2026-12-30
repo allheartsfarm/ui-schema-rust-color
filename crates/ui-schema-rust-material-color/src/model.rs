@@ -3,7 +3,7 @@
 #![allow(unused_mut, unused_variables, unused_assignments, unreachable_code, non_snake_case, dead_code, unused_parens, unused_braces)]
 //! @name= "@ui-schema/ao-screen-host-color"
 //! @language= "typescript"
-//! @package= {"name":"@ui-schema/ao-screen-host-color","version":"0.0.0","licence":"MIT","notice":"MIT: see LICENSE in the original","source":"packages/ao-screen-host-color/src","manifest":{"main":"./index.cjs","module":"./esm/index.js","dependencies":{"@ui-schema/ao-screen-host":"*","@ui-schema/ao-screen-host-cm":"*","@ui-schema/ao-test-helpers":"*","@ui-schema/demo-server":"*","@ui-schema/demo-web":"*","@ui-schema/dictionary":"*","@ui-schema/docs":"*","@ui-schema/ds-bootstrap":"*","@ui-schema/ds-material":"*","@ui-schema/json-pointer":"*","@ui-schema/json-schema":"*","@ui-schema/kit-codemirror":"*","@ui-schema/kit-dnd":"*","@ui-schema/material-code":"*","@ui-schema/material-color":"*","@ui-schema/material-colorful":"*","@ui-schema/material-dnd":"*","@ui-schema/material-pickers":"*","@ui-schema/pro":"*","@ui-schema/react":"*","@ui-schema/ui-schema":"*"},"peerDependencies":{"react":"*"},"license":"MIT"}}
+//! @package= {"name":"@ui-schema/ao-screen-host-color","version":"0.0.0","licence":"MIT","notice":"MIT: see LICENSE in the original","source":"packages/ao-screen-host-color/src","manifest":{"main":"./index.cjs","module":"./esm/index.js","dependencies":{"@ui-schema/ao-screen-host":"*","@ui-schema/ao-screen-host-cm":"*","@ui-schema/ao-test-helpers":"*","@ui-schema/demo-server":"*","@ui-schema/demo-web":"*","@ui-schema/dictionary":"*","@ui-schema/docs":"*","@ui-schema/ds-bootstrap":"*","@ui-schema/ds-material":"*","@ui-schema/json-pointer":"*","@ui-schema/json-schema":"*","@ui-schema/kit-codemirror":"*","@ui-schema/kit-dnd":"*","@ui-schema/material-code":"*","@ui-schema/material-color":"*","@ui-schema/material-colorful":"*","@ui-schema/material-dnd":"*","@ui-schema/material-pickers":"*","@ui-schema/pro":"*","@ui-schema/react":"*","@ui-schema/ui-schema":"*"},"peerDependencies":{"react":"*"},"license":"MIT"},"notices":{"LICENSE":"MIT License\n\nCopyright (c) 2025 Michael Becker <michael@bemit.codes> (https://bemit.codes)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"}}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Alpha/index.ts","names":"*"}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Base/index.ts","names":"*"}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Block/index.ts","names":"*"}
@@ -382,9 +382,9 @@
 //! @loads {"module":"packages/json-pointer/src/walkPointer/walkPointer.ts","from":"packages/json-pointer/src/pointerToKeySeq/index.ts"}
 //! @loads {"module":"packages/ui-schema/src/SchemaResource/walkBranch.ts","from":"packages/ui-schema/src/SchemaResource/Canonical.ts"}
 //! @loads {"module":"packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts","from":"packages/json-pointer/src/unescapePointer/index.ts"}
-//! @exports {"name":"Screen","module":"packages/ao-screen-host-color/src/index.tsx","process":"ao_screen_host_color_src_index_Screen","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:59#Screen","types":"export declare function Screen({ screen, onStore, onValidity }: {\n    onStore: any;\n    onValidity: any;\n    screen: any;\n}): import(\"react/jsx-runtime\").JSX.Element;"}
-//! @exports {"name":"__package_material_color","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_color_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:92#__package_material_color","types":"export declare const __package_material_color: any[];"}
-//! @exports {"name":"__package_material_colorful","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_colorful_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:94#__package_material_colorful","types":"export declare const __package_material_colorful: any[];"}
+//! @exports {"name":"Screen","module":"packages/ao-screen-host-color/src/index.tsx","process":"ao_screen_host_color_src_index_Screen","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:59#Screen","types":"export declare function Screen({ screen, onStore, onValidity, onStoreRaw, onValidityRaw }: {\n    onStore: any;\n    onStoreRaw: any;\n    onValidity: any;\n    onValidityRaw: any;\n    screen: any;\n}): import(\"react/jsx-runtime\").JSX.Element;"}
+//! @exports {"name":"__package_material_color","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_color_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:96#__package_material_color","types":"export declare const __package_material_color: any[];"}
+//! @exports {"name":"__package_material_colorful","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_colorful_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:98#__package_material_colorful","types":"export declare const __package_material_colorful: any[];"}
 //! @classes {"id":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary","name":"WidgetEngineErrorBoundary","module":"packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx","extends":"react.Component","init":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_init","params":[],"methods":{"componentDidCatch":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_componentDidCatch","render":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_render"},"statics":{"getDerivedStateFromError":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_static_getDerivedStateFromError"}}
 //! @classes {"id":"ErrorNoWidgetMatches_ErrorNoWidgetMatches","name":"ErrorNoWidgetMatches","module":"packages/ui-schema/src/matchWidget/ErrorNoWidgetMatches.ts","extends":"js.Error","super":"ErrorNoWidgetMatches_ErrorNoWidgetMatches_super","init":"ErrorNoWidgetMatches_ErrorNoWidgetMatches_init","params":["scope","widgetId"],"methods":{}}
 //! @classes {"id":"ValidatorOutput_ValidatorOutput","name":"ValidatorOutput","module":"packages/ui-schema/src/ValidatorOutput/ValidatorOutput.ts","init":"ValidatorOutput_ValidatorOutput_init","params":[],"methods":{"addError":"ValidatorOutput_ValidatorOutput_addError"}}
@@ -394,7 +394,7 @@
 //! @ports {"id":"js.iteratorClose","kind":"call","out":"unknown","sites":["packages/ao-screen-host-color/src/index.tsx:60","packages/material-color/src/Base/ColorBase/ColorBase.tsx:63","packages/material-color/src/Base/ColorBase/ColorBase.tsx:64","packages/react/src/ValidityReporter/ValidityReporter.tsx:6","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:44","packages/json-schema/src/Validator/Validator.ts:234","packages/ui-schema/src/SchemaResource/walkBranch.ts:103","packages/ui-schema/src/SchemaResource/walkBranch.ts:118","packages/ui-schema/src/SchemaResource/walkBranch.ts:147","packages/ui-schema/src/SchemaResource/walkBranch.ts:163","packages/ui-schema/src/SchemaResource/walkBranch.ts:180","packages/ui-schema/src/SchemaResource/walkBranch.ts:208","packages/ui-schema/src/SchemaResource/walkBranch.ts:226"]}
 //! @ports {"id":"react.useMemo","kind":"call","out":"unknown","sites":["packages/ao-screen-host-color/src/index.tsx:61","packages/react/src/UIMeta/UIMeta.tsx:65","packages/react/src/UIStore/UIStoreProvider.tsx:36","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:79","packages/react/src/WidgetEngine/NextPlugin.tsx:47","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:58","packages/react/src/UIStore/UIStoreProvider.tsx:23","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:19","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:59","packages/ds-material/src/Widgets/TextField/TextField.tsx:164","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:30"]}
 //! @ports {"id":"react.useCallback","kind":"call","out":"function","sites":["packages/ao-screen-host-color/src/index.tsx:62","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:36"]}
-//! @ports {"id":"framework.element","kind":"call","out":"host","sites":["packages/ao-screen-host-color/src/index.tsx:68","packages/ao-screen-host-color/src/index.tsx:67","packages/ao-screen-host-color/src/index.tsx:66","packages/react/src/UIMeta/UIMeta.tsx:76","packages/react/src/UIStore/UIStoreProvider.tsx:40","packages/react/src/UIStore/UIStoreProvider.tsx:39","packages/react/src/UIStore/UIStoreProvider.tsx:37","packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/react/src/WidgetEngine/WidgetEngine.tsx:142","packages/react/src/WidgetEngine/WidgetEngine.tsx:169","packages/react/src/WidgetEngine/WidgetEngine.tsx:181","packages/material-color/src/Alpha/Alpha.tsx:17","packages/material-color/src/Base/ColorBase/ColorBase.tsx:69","packages/material-color/src/Base/ColorBase/ColorBase.tsx:68","packages/material-color/src/Base/ColorBase/ColorBase.tsx:79","packages/material-color/src/Base/ColorBase/ColorBase.tsx:81","packages/material-color/src/Base/ColorBase/ColorBase.tsx:99","packages/material-color/src/Base/ColorBase/ColorBase.tsx:95","packages/material-color/src/Base/ColorBase/ColorBase.tsx:136","packages/material-color/src/Base/ColorBase/ColorBase.tsx:78","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:26","packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx:22","packages/material-color/src/Block/Block.tsx:25","packages/material-color/src/Circle/Circle.tsx:35","packages/material-color/src/Circle/Circle.tsx:62","packages/material-color/src/Color/Color.tsx:11","packages/material-color/src/Color/Color.tsx:35","packages/material-color/src/Color/Color.tsx:49","packages/material-color/src/Compact/Compact.tsx:17","packages/material-color/src/Hue/Hue.tsx:18","packages/material-color/src/Material/Material.tsx:11","packages/material-color/src/Sketch/Sketch.tsx:29","packages/material-color/src/Sketch/Sketch.tsx:52","packages/material-color/src/Sketch/Sketch.tsx:78","packages/material-color/src/Slider/Slider.tsx:19","packages/material-color/src/Slider/Slider.tsx:34","packages/material-color/src/Swatches/Swatches.tsx:19","packages/material-color/src/Twitter/Twitter.tsx:44","packages/material-color/src/Twitter/Twitter.tsx:72","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:92","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:91","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:102","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:96","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:126","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:111","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:128","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:110","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:136","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:89","packages/react/src/DefaultHandler/DefaultHandler.tsx:55","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:65","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:68","packages/react/src/ValidityReporter/ValidityReporter.tsx:49","packages/ao-screen-host-color/src/index.tsx:39","packages/ao-screen-host-color/src/index.tsx:40","packages/ao-screen-host-color/src/index.tsx:41","packages/react/src/UIStore/UIStoreProvider.tsx:24","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:21","packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx:27","packages/material-color/src/Alpha/Alpha.tsx:11","packages/material-color/src/Alpha/Alpha.tsx:10","packages/material-color/src/Alpha/Alpha.tsx:9","packages/material-color/src/Base/ColorBase/ColorBase.tsx:47","packages/material-color/src/Base/ColorBase/ColorBase.tsx:46","packages/material-color/src/Base/ColorBase/ColorBase.tsx:36","packages/ds-material/src/Widgets/TextField/TextField.tsx:74","packages/ds-material/src/Widgets/TextField/TextField.tsx:73","packages/ds-material/src/Widgets/TextField/TextField.tsx:82","packages/ds-material/src/Widgets/TextField/TextField.tsx:83","packages/ds-material/src/Widgets/TextField/TextField.tsx:81","packages/ds-material/src/Widgets/TextField/TextField.tsx:139","packages/ds-material/src/Widgets/TextField/TextField.tsx:80","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:21","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:17","packages/material-color/src/Hue/Hue.tsx:9","packages/react/src/TranslateTitle/TranslateTitle.tsx:18","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:131","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:41","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:106","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:116","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:9","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:10","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:11","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:12","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:8","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:86","packages/react/src/NoWidget/NoWidget.tsx:4","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:21","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:32","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:80","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:68","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:82","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:65","packages/ds-material/src/Widgets/TextField/TextField.tsx:174","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:39","packages/react/src/WidgetEngine/NextPlugin.tsx:113","packages/react/src/Translate/Translate.tsx:30","packages/react/src/Translate/Translate.tsx:38","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:46","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:26","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:28","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:27","packages/react/src/WidgetEngine/NextPlugin.tsx:77","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:26","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:42"]}
+//! @ports {"id":"framework.element","kind":"call","out":"host","sites":["packages/ao-screen-host-color/src/index.tsx:72","packages/ao-screen-host-color/src/index.tsx:71","packages/ao-screen-host-color/src/index.tsx:70","packages/react/src/UIMeta/UIMeta.tsx:76","packages/react/src/UIStore/UIStoreProvider.tsx:40","packages/react/src/UIStore/UIStoreProvider.tsx:39","packages/react/src/UIStore/UIStoreProvider.tsx:37","packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/react/src/WidgetEngine/WidgetEngine.tsx:142","packages/react/src/WidgetEngine/WidgetEngine.tsx:169","packages/react/src/WidgetEngine/WidgetEngine.tsx:181","packages/material-color/src/Alpha/Alpha.tsx:17","packages/material-color/src/Base/ColorBase/ColorBase.tsx:69","packages/material-color/src/Base/ColorBase/ColorBase.tsx:68","packages/material-color/src/Base/ColorBase/ColorBase.tsx:79","packages/material-color/src/Base/ColorBase/ColorBase.tsx:81","packages/material-color/src/Base/ColorBase/ColorBase.tsx:99","packages/material-color/src/Base/ColorBase/ColorBase.tsx:95","packages/material-color/src/Base/ColorBase/ColorBase.tsx:136","packages/material-color/src/Base/ColorBase/ColorBase.tsx:78","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:26","packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx:22","packages/material-color/src/Block/Block.tsx:25","packages/material-color/src/Circle/Circle.tsx:35","packages/material-color/src/Circle/Circle.tsx:62","packages/material-color/src/Color/Color.tsx:11","packages/material-color/src/Color/Color.tsx:35","packages/material-color/src/Color/Color.tsx:49","packages/material-color/src/Compact/Compact.tsx:17","packages/material-color/src/Hue/Hue.tsx:18","packages/material-color/src/Material/Material.tsx:11","packages/material-color/src/Sketch/Sketch.tsx:29","packages/material-color/src/Sketch/Sketch.tsx:52","packages/material-color/src/Sketch/Sketch.tsx:78","packages/material-color/src/Slider/Slider.tsx:19","packages/material-color/src/Slider/Slider.tsx:34","packages/material-color/src/Swatches/Swatches.tsx:19","packages/material-color/src/Twitter/Twitter.tsx:44","packages/material-color/src/Twitter/Twitter.tsx:72","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:92","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:91","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:102","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:96","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:126","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:111","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:128","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:110","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:136","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:89","packages/react/src/DefaultHandler/DefaultHandler.tsx:55","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:65","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:68","packages/react/src/ValidityReporter/ValidityReporter.tsx:49","packages/ao-screen-host-color/src/index.tsx:39","packages/ao-screen-host-color/src/index.tsx:40","packages/ao-screen-host-color/src/index.tsx:41","packages/react/src/UIStore/UIStoreProvider.tsx:24","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:21","packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx:27","packages/material-color/src/Alpha/Alpha.tsx:11","packages/material-color/src/Alpha/Alpha.tsx:10","packages/material-color/src/Alpha/Alpha.tsx:9","packages/material-color/src/Base/ColorBase/ColorBase.tsx:47","packages/material-color/src/Base/ColorBase/ColorBase.tsx:46","packages/material-color/src/Base/ColorBase/ColorBase.tsx:36","packages/ds-material/src/Widgets/TextField/TextField.tsx:74","packages/ds-material/src/Widgets/TextField/TextField.tsx:73","packages/ds-material/src/Widgets/TextField/TextField.tsx:82","packages/ds-material/src/Widgets/TextField/TextField.tsx:83","packages/ds-material/src/Widgets/TextField/TextField.tsx:81","packages/ds-material/src/Widgets/TextField/TextField.tsx:139","packages/ds-material/src/Widgets/TextField/TextField.tsx:80","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:21","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:17","packages/material-color/src/Hue/Hue.tsx:9","packages/react/src/TranslateTitle/TranslateTitle.tsx:18","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:131","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:41","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:106","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:116","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:9","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:10","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:11","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:12","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:8","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:86","packages/react/src/NoWidget/NoWidget.tsx:4","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:21","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:32","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:80","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:68","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:82","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:65","packages/ds-material/src/Widgets/TextField/TextField.tsx:174","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:39","packages/react/src/WidgetEngine/NextPlugin.tsx:113","packages/react/src/Translate/Translate.tsx:30","packages/react/src/Translate/Translate.tsx:38","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:46","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:26","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:28","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:27","packages/react/src/WidgetEngine/NextPlugin.tsx:77","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:26","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:42"]}
 //! @ports {"id":"js.objectRest","kind":"call","out":"unknown","sites":["packages/react/src/UIMeta/UIMeta.tsx:53","packages/react/src/UIStore/UIStoreProvider.tsx:33","packages/ds-material/src/GridContainer/GridContainer.tsx:12","packages/react/src/WidgetEngine/WidgetEngine.tsx:94","packages/react/src/WidgetEngine/WidgetEngine.tsx:105","packages/material-color/src/Base/ColorBase/ColorBase.tsx:59","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:25","packages/material-color/src/Block/Block.tsx:7","packages/material-color/src/Circle/Circle.tsx:29","packages/material-color/src/Circle/Circle.tsx:56","packages/react/src/UIStore/UIStoreProvider.tsx:20","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:37","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:9","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:17"]}
 //! @ports {"id":"@mui/material/Grid.value.Grid","kind":"value","out":"function","sites":["packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41"]}
 //! @ports {"id":"immutable.List","kind":"call","out":"host","sites":["packages/react/src/WidgetEngine/WidgetEngine.tsx:112","packages/react/src/WidgetEngine/WidgetEngine.tsx:117","packages/ui-schema/src/createMap/createMap.ts:69","packages/react/src/TranslateTitle/TranslateTitle.tsx:21","packages/json-schema/src/Validators/TypeValidator/TypeValidator.ts:52","packages/json-schema/src/Validators/ValueValidator/valueValidatorConst.ts:10","packages/json-schema/src/Validators/ValueValidator/valueValidatorEnum.ts:9","packages/json-schema/src/Validators/ValueValidator/valueValidatorEnum.ts:14","packages/react/src/storeUpdater/storeUpdater.ts:83","packages/react/src/storeUpdater/storeUpdater.ts:96","packages/react/src/storeUpdater/storeUpdater.ts:102","packages/react/src/storeUpdater/storeUpdater.ts:134","packages/react/src/storeUpdater/storeUpdater.ts:156","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:109","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:247","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:265","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:309","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:310","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:314","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:326","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:327","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:331","packages/react/src/UIStore/UIStore.ts:164","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:51","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:25","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:20","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:23","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:37","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:42","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:240","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:280","packages/react/src/storeScopeUpdater/scopeUpdaterValues.ts:17","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:40","packages/react/src/storeUpdater/storeUpdater.ts:121","packages/react/src/storeUpdater/storeUpdater.ts:140","packages/react/src/storeUpdater/storeUpdater.ts:164","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:15","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:13","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:202","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:222","packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts:12","packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts:19"]}
@@ -655,7 +655,7 @@
 //! @types {"module":"packages/ui-schema/src/SchemaResource/walkBranch.ts","text":"import { List, Map as ImmutableMap } from 'immutable'\nimport { makeCanonical, resolveCanonicalId } from './Canonical.js'\nimport { BranchType, SchemaBranchType } from './SchemaResource.js'\nexport type LocationPath = (string | number)[]\nexport type InstanceLocationPathSegment =\n    { type: 'patternProperty', key: string } |\n    // { type: 'patternProperty', key: RegExp } |\n    { type: 'property', key: string } |\n    { type: 'prefixItem', key: number } |\n    { type: 'item' }\nexport declare function walkBranch(branch: any, context: {\n    dialect?: string;\n    retrievalUri?: string;\n    resources?: any;\n}, { onSchema, onRef, }: {\n    onSchema: (branch: SchemaBranchType) => void;\n    onRef: (canonicalRef: string) => void;\n}): BranchType;","abstract":{"LocationPath":{"kind":"list","element":{"kind":"union","members":[{"kind":"text"},{"kind":"number"}]},"name":"LocationPath","module":"packages/ui-schema/src/SchemaResource/walkBranch.ts"},"InstanceLocationPathSegment":{"kind":"union","members":[{"kind":"union","members":[{"kind":"union","members":[{"kind":"record","source":"{ type: 'patternProperty', key: string }","fields":{"type":{"kind":"literal","value":"patternProperty","optional":false,"readonly":false},"key":{"kind":"text","optional":false,"readonly":false}}},{"kind":"record","source":"{ type: 'property', key: string }","fields":{"type":{"kind":"literal","value":"property","optional":false,"readonly":false},"key":{"kind":"text","optional":false,"readonly":false}}}]},{"kind":"record","source":"{ type: 'prefixItem', key: number }","fields":{"type":{"kind":"literal","value":"prefixItem","optional":false,"readonly":false},"key":{"kind":"number","optional":false,"readonly":false}}}]},{"kind":"record","source":"{ type: 'item' }","fields":{"type":{"kind":"literal","value":"item","optional":false,"readonly":false}}}],"name":"InstanceLocationPathSegment","module":"packages/ui-schema/src/SchemaResource/walkBranch.ts"}}}
 //! @types {"module":"packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts","text":"import { List } from 'immutable'\nimport { unescapePointer } from '@ui-schema/json-pointer/unescapePointer'\nexport declare const pointerToKeySeq: (pointer: string) => List<string | number>;"}
 //! @types {"module":"packages/json-pointer/src/unescapePointer/unescapePointer.ts","text":"export declare const unescapePointer: (pointer: string) => string;"}
-//! @effects= {"version":1,"over":"394:aaa7a4f76a916ba7","world":""}
+//! @effects= {"version":1,"over":"394:f2d898edc7c4bdb9","layer":"proven","world":""}
 use crate::rt::*;
 use crate::adapters;
 #[allow(unused_imports)]
@@ -665,65 +665,49 @@ pub use ui_schema_rust_engine::model::*;
 #[allow(unused_imports)]
 pub use ui_schema_rust::model::*;
 
-// typed record R_AlphaColorAlpha_ColorPickerErrorContext {
-/// the library's own record AlphaColorAlpha_ColorPickerErrorContext (typed regions): declared keys as fields, the rest in extra
+// typed record R_AlphaColorAlpha_ColorPickerScopesType {
+/// the library's own record AlphaColorAlpha_ColorPickerScopesType (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
 // C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
 // read as another of the same shape) reads the fields where the callee wrote them
 #[repr(C)]
-pub struct R_AlphaColorAlpha_ColorPickerErrorContext {
+pub struct R_AlphaColorAlpha_ColorPickerScopesType {
     pub f_ColorPicker: Option<V>,
-    pub f_error: Option<V>,
-    pub f_context: Option<V>,
-    pub f_widgetName: Option<V>,
-    pub f_schemaType: Option<V>,
-    pub f_widgets: Option<V>,
-    pub f_Next: Option<V>,
-    pub f_keywordLocation: Option<V>,
-    pub f_instanceLocation: Option<V>,
+    pub f_scopes: Option<V>,
+    pub f_type: Option<V>,
+    pub f_data: Option<V>,
+    pub f_storeKeys: Option<V>,
+    pub f_schema: Option<V>,
+    pub f_required: Option<V>,
     pub f_styles: Option<V>,
     pub f_ColorfulPicker: Option<V>,
-    pub f_width: Option<V>,
-    pub f_value: Option<V>,
-    pub f_setCustomError: Option<V>,
-    pub f_valid: Option<V>,
-    pub f_showValidity: Option<V>,
-    pub f_pickerProps: Option<V>,
     pub extra: Vec<(std::rc::Rc<str>, V)>,
-    /// the keys in the order they were set: a declared key by its place (below 17), an extra key by 17 + its place
+    /// the keys in the order they were set: a declared key by its place (below 9), an extra key by 9 + its place
     pub order: std::rc::Rc<[u16]>,
     /// the plain object this record answers as, made the first time something general asks for it (a record is never
     /// changed after it is made and its identity is never seen, so one object serves every asker)
     pub view: std::cell::OnceCell<V>,
 }
-impl Default for R_AlphaColorAlpha_ColorPickerErrorContext {
+impl Default for R_AlphaColorAlpha_ColorPickerScopesType {
     // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_AlphaColorAlpha_ColorPickerErrorContext { f_ColorPicker: None, f_error: None, f_context: None, f_widgetName: None, f_schemaType: None, f_widgets: None, f_Next: None, f_keywordLocation: None, f_instanceLocation: None, f_styles: None, f_ColorfulPicker: None, f_width: None, f_value: None, f_setCustomError: None, f_valid: None, f_showValidity: None, f_pickerProps: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+    fn default() -> Self { R_AlphaColorAlpha_ColorPickerScopesType { f_ColorPicker: None, f_scopes: None, f_type: None, f_data: None, f_storeKeys: None, f_schema: None, f_required: None, f_styles: None, f_ColorfulPicker: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
 }
-impl R_AlphaColorAlpha_ColorPickerErrorContext {
-    pub const KEYS: [&'static str; 17] = ["ColorPicker", "error", "context", "widgetName", "schemaType", "widgets", "Next", "keywordLocation", "instanceLocation", "styles", "ColorfulPicker", "width", "value", "setCustomError", "valid", "showValidity", "pickerProps"];
+impl R_AlphaColorAlpha_ColorPickerScopesType {
+    pub const KEYS: [&'static str; 9] = ["ColorPicker", "scopes", "type", "data", "storeKeys", "schema", "required", "styles", "ColorfulPicker"];
     /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
     /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
     pub const LENDS: bool = true;
     fn field_v(&self, i: usize) -> Option<V> {
         match i {
             0 => self.f_ColorPicker.as_ref().map(|x| (*x).clone()),
-            1 => self.f_error.as_ref().map(|x| (*x).clone()),
-            2 => self.f_context.as_ref().map(|x| (*x).clone()),
-            3 => self.f_widgetName.as_ref().map(|x| (*x).clone()),
-            4 => self.f_schemaType.as_ref().map(|x| (*x).clone()),
-            5 => self.f_widgets.as_ref().map(|x| (*x).clone()),
-            6 => self.f_Next.as_ref().map(|x| (*x).clone()),
-            7 => self.f_keywordLocation.as_ref().map(|x| (*x).clone()),
-            8 => self.f_instanceLocation.as_ref().map(|x| (*x).clone()),
-            9 => self.f_styles.as_ref().map(|x| (*x).clone()),
-            10 => self.f_ColorfulPicker.as_ref().map(|x| (*x).clone()),
-            11 => self.f_width.as_ref().map(|x| (*x).clone()),
-            12 => self.f_value.as_ref().map(|x| (*x).clone()),
-            13 => self.f_setCustomError.as_ref().map(|x| (*x).clone()),
-            14 => self.f_valid.as_ref().map(|x| (*x).clone()),
-            15 => self.f_showValidity.as_ref().map(|x| (*x).clone()),
-            16 => self.f_pickerProps.as_ref().map(|x| (*x).clone()),
+            1 => self.f_scopes.as_ref().map(|x| (*x).clone()),
+            2 => self.f_type.as_ref().map(|x| (*x).clone()),
+            3 => self.f_data.as_ref().map(|x| (*x).clone()),
+            4 => self.f_storeKeys.as_ref().map(|x| (*x).clone()),
+            5 => self.f_schema.as_ref().map(|x| (*x).clone()),
+            6 => self.f_required.as_ref().map(|x| (*x).clone()),
+            7 => self.f_styles.as_ref().map(|x| (*x).clone()),
+            8 => self.f_ColorfulPicker.as_ref().map(|x| (*x).clone()),
             _ => None,
         }
     }
@@ -735,45 +719,29 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
     /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
     pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
         if let Some(x) = &self.f_ColorPicker { each("ColorPicker", x); }
-        if let Some(x) = &self.f_error { each("error", x); }
-        if let Some(x) = &self.f_context { each("context", x); }
-        if let Some(x) = &self.f_widgetName { each("widgetName", x); }
-        if let Some(x) = &self.f_schemaType { each("schemaType", x); }
-        if let Some(x) = &self.f_widgets { each("widgets", x); }
-        if let Some(x) = &self.f_Next { each("Next", x); }
-        if let Some(x) = &self.f_keywordLocation { each("keywordLocation", x); }
-        if let Some(x) = &self.f_instanceLocation { each("instanceLocation", x); }
+        if let Some(x) = &self.f_scopes { each("scopes", x); }
+        if let Some(x) = &self.f_type { each("type", x); }
+        if let Some(x) = &self.f_data { each("data", x); }
+        if let Some(x) = &self.f_storeKeys { each("storeKeys", x); }
+        if let Some(x) = &self.f_schema { each("schema", x); }
+        if let Some(x) = &self.f_required { each("required", x); }
         if let Some(x) = &self.f_styles { each("styles", x); }
         if let Some(x) = &self.f_ColorfulPicker { each("ColorfulPicker", x); }
-        if let Some(x) = &self.f_width { each("width", x); }
-        if let Some(x) = &self.f_value { each("value", x); }
-        if let Some(x) = &self.f_setCustomError { each("setCustomError", x); }
-        if let Some(x) = &self.f_valid { each("valid", x); }
-        if let Some(x) = &self.f_showValidity { each("showValidity", x); }
-        if let Some(x) = &self.f_pickerProps { each("pickerProps", x); }
         for (k, x) in &self.extra { each(k, x); }
     }
     /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
     /// `top`), nested records copied the same way; None when a value isn't copied
     pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
-        Some(std::rc::Rc::new(R_AlphaColorAlpha_ColorPickerErrorContext {
+        Some(std::rc::Rc::new(R_AlphaColorAlpha_ColorPickerScopesType {
             f_ColorPicker: match &self.f_ColorPicker { Some(x) => Some(each(if top { Some("ColorPicker") } else { None }, x)?), None => None },
-            f_error: match &self.f_error { Some(x) => Some(each(if top { Some("error") } else { None }, x)?), None => None },
-            f_context: match &self.f_context { Some(x) => Some(each(if top { Some("context") } else { None }, x)?), None => None },
-            f_widgetName: match &self.f_widgetName { Some(x) => Some(each(if top { Some("widgetName") } else { None }, x)?), None => None },
-            f_schemaType: match &self.f_schemaType { Some(x) => Some(each(if top { Some("schemaType") } else { None }, x)?), None => None },
-            f_widgets: match &self.f_widgets { Some(x) => Some(each(if top { Some("widgets") } else { None }, x)?), None => None },
-            f_Next: match &self.f_Next { Some(x) => Some(each(if top { Some("Next") } else { None }, x)?), None => None },
-            f_keywordLocation: match &self.f_keywordLocation { Some(x) => Some(each(if top { Some("keywordLocation") } else { None }, x)?), None => None },
-            f_instanceLocation: match &self.f_instanceLocation { Some(x) => Some(each(if top { Some("instanceLocation") } else { None }, x)?), None => None },
+            f_scopes: match &self.f_scopes { Some(x) => Some(each(if top { Some("scopes") } else { None }, x)?), None => None },
+            f_type: match &self.f_type { Some(x) => Some(each(if top { Some("type") } else { None }, x)?), None => None },
+            f_data: match &self.f_data { Some(x) => Some(each(if top { Some("data") } else { None }, x)?), None => None },
+            f_storeKeys: match &self.f_storeKeys { Some(x) => Some(each(if top { Some("storeKeys") } else { None }, x)?), None => None },
+            f_schema: match &self.f_schema { Some(x) => Some(each(if top { Some("schema") } else { None }, x)?), None => None },
+            f_required: match &self.f_required { Some(x) => Some(each(if top { Some("required") } else { None }, x)?), None => None },
             f_styles: match &self.f_styles { Some(x) => Some(each(if top { Some("styles") } else { None }, x)?), None => None },
             f_ColorfulPicker: match &self.f_ColorfulPicker { Some(x) => Some(each(if top { Some("ColorfulPicker") } else { None }, x)?), None => None },
-            f_width: match &self.f_width { Some(x) => Some(each(if top { Some("width") } else { None }, x)?), None => None },
-            f_value: match &self.f_value { Some(x) => Some(each(if top { Some("value") } else { None }, x)?), None => None },
-            f_setCustomError: match &self.f_setCustomError { Some(x) => Some(each(if top { Some("setCustomError") } else { None }, x)?), None => None },
-            f_valid: match &self.f_valid { Some(x) => Some(each(if top { Some("valid") } else { None }, x)?), None => None },
-            f_showValidity: match &self.f_showValidity { Some(x) => Some(each(if top { Some("showValidity") } else { None }, x)?), None => None },
-            f_pickerProps: match &self.f_pickerProps { Some(x) => Some(each(if top { Some("pickerProps") } else { None }, x)?), None => None },
             extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
             order: self.order.clone(),
             view: Default::default(),
@@ -783,7 +751,7 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
     pub fn set_extra(&mut self, k: &str, v: V) {
         if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
         self.extra.push((crate::rt::key_text(k), v));
-        self.order = crate::rt::order_add(&self.order, &[(17 + self.extra.len() - 1) as u16]);
+        self.order = crate::rt::order_add(&self.order, &[(9 + self.extra.len() - 1) as u16]);
     }
     /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
     /// its identity is never seen)
@@ -811,8 +779,8 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
         let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
         for &c in self.order.iter() {
             let c = c as usize;
-            if c < 17 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
-            else if let Some((k, v)) = self.extra.get(c - 17) { kv.push((k.clone(), v.clone())); }
+            if c < 9 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
+            else if let Some((k, v)) = self.extra.get(c - 9) { kv.push((k.clone(), v.clone())); }
         }
         crate::rt::obj_of(kv)
     }
@@ -833,22 +801,14 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
             for (&c, x) in codes.iter().zip(&o.vals) {
                 match c {
                     0 => { r.f_ColorPicker = Some(x.clone()); }
-                    1 => { r.f_error = Some(x.clone()); }
-                    2 => { r.f_context = Some(x.clone()); }
-                    3 => { r.f_widgetName = Some(x.clone()); }
-                    4 => { r.f_schemaType = Some(x.clone()); }
-                    5 => { r.f_widgets = Some(x.clone()); }
-                    6 => { r.f_Next = Some(x.clone()); }
-                    7 => { r.f_keywordLocation = Some(x.clone()); }
-                    8 => { r.f_instanceLocation = Some(x.clone()); }
-                    9 => { r.f_styles = Some(x.clone()); }
-                    10 => { r.f_ColorfulPicker = Some(x.clone()); }
-                    11 => { r.f_width = Some(x.clone()); }
-                    12 => { r.f_value = Some(x.clone()); }
-                    13 => { r.f_setCustomError = Some(x.clone()); }
-                    14 => { r.f_valid = Some(x.clone()); }
-                    15 => { r.f_showValidity = Some(x.clone()); }
-                    16 => { r.f_pickerProps = Some(x.clone()); }
+                    1 => { r.f_scopes = Some(x.clone()); }
+                    2 => { r.f_type = Some(x.clone()); }
+                    3 => { r.f_data = Some(x.clone()); }
+                    4 => { r.f_storeKeys = Some(x.clone()); }
+                    5 => { r.f_schema = Some(x.clone()); }
+                    6 => { r.f_required = Some(x.clone()); }
+                    7 => { r.f_styles = Some(x.clone()); }
+                    8 => { r.f_ColorfulPicker = Some(x.clone()); }
                     _ => {}
                 }
             }
@@ -861,23 +821,15 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
         for (k, x) in o.keys.iter().zip(&o.vals) {
             match Self::KEYS.iter().position(|y| *y == &**k) {
                 Some(0) => { r.f_ColorPicker = Some(x.clone()); order.push(0); }
-                Some(1) => { r.f_error = Some(x.clone()); order.push(1); }
-                Some(2) => { r.f_context = Some(x.clone()); order.push(2); }
-                Some(3) => { r.f_widgetName = Some(x.clone()); order.push(3); }
-                Some(4) => { r.f_schemaType = Some(x.clone()); order.push(4); }
-                Some(5) => { r.f_widgets = Some(x.clone()); order.push(5); }
-                Some(6) => { r.f_Next = Some(x.clone()); order.push(6); }
-                Some(7) => { r.f_keywordLocation = Some(x.clone()); order.push(7); }
-                Some(8) => { r.f_instanceLocation = Some(x.clone()); order.push(8); }
-                Some(9) => { r.f_styles = Some(x.clone()); order.push(9); }
-                Some(10) => { r.f_ColorfulPicker = Some(x.clone()); order.push(10); }
-                Some(11) => { r.f_width = Some(x.clone()); order.push(11); }
-                Some(12) => { r.f_value = Some(x.clone()); order.push(12); }
-                Some(13) => { r.f_setCustomError = Some(x.clone()); order.push(13); }
-                Some(14) => { r.f_valid = Some(x.clone()); order.push(14); }
-                Some(15) => { r.f_showValidity = Some(x.clone()); order.push(15); }
-                Some(16) => { r.f_pickerProps = Some(x.clone()); order.push(16); }
-                _ => { r.extra.push((k.clone(), x.clone())); order.push((17 + r.extra.len() - 1) as u16); }
+                Some(1) => { r.f_scopes = Some(x.clone()); order.push(1); }
+                Some(2) => { r.f_type = Some(x.clone()); order.push(2); }
+                Some(3) => { r.f_data = Some(x.clone()); order.push(3); }
+                Some(4) => { r.f_storeKeys = Some(x.clone()); order.push(4); }
+                Some(5) => { r.f_schema = Some(x.clone()); order.push(5); }
+                Some(6) => { r.f_required = Some(x.clone()); order.push(6); }
+                Some(7) => { r.f_styles = Some(x.clone()); order.push(7); }
+                Some(8) => { r.f_ColorfulPicker = Some(x.clone()); order.push(8); }
+                _ => { r.extra.push((k.clone(), x.clone())); order.push((9 + r.extra.len() - 1) as u16); }
             }
         }
         r.order = crate::rt::order_shared(order);
@@ -888,28 +840,20 @@ impl R_AlphaColorAlpha_ColorPickerErrorContext {
 }
 /// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
 /// keys): its fields in the order the view lists them
-impl crate::rt::ReuseArg for R_AlphaColorAlpha_ColorPickerErrorContext {
+impl crate::rt::ReuseArg for R_AlphaColorAlpha_ColorPickerScopesType {
     fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
         for &c in self.order.iter() {
             let ok = match c as usize {
                 0 => match &self.f_ColorPicker { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
-                1 => match &self.f_error { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
-                2 => match &self.f_context { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
-                3 => match &self.f_widgetName { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[3]), x.into()), None => true },
-                4 => match &self.f_schemaType { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[4]), x.into()), None => true },
-                5 => match &self.f_widgets { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[5]), x.into()), None => true },
-                6 => match &self.f_Next { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[6]), x.into()), None => true },
-                7 => match &self.f_keywordLocation { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[7]), x.into()), None => true },
-                8 => match &self.f_instanceLocation { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[8]), x.into()), None => true },
-                9 => match &self.f_styles { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[9]), x.into()), None => true },
-                10 => match &self.f_ColorfulPicker { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[10]), x.into()), None => true },
-                11 => match &self.f_width { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[11]), x.into()), None => true },
-                12 => match &self.f_value { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[12]), x.into()), None => true },
-                13 => match &self.f_setCustomError { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[13]), x.into()), None => true },
-                14 => match &self.f_valid { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[14]), x.into()), None => true },
-                15 => match &self.f_showValidity { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[15]), x.into()), None => true },
-                16 => match &self.f_pickerProps { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[16]), x.into()), None => true },
-                c => match self.extra.get(c - 17) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
+                1 => match &self.f_scopes { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
+                2 => match &self.f_type { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
+                3 => match &self.f_data { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[3]), x.into()), None => true },
+                4 => match &self.f_storeKeys { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[4]), x.into()), None => true },
+                5 => match &self.f_schema { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[5]), x.into()), None => true },
+                6 => match &self.f_required { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[6]), x.into()), None => true },
+                7 => match &self.f_styles { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[7]), x.into()), None => true },
+                8 => match &self.f_ColorfulPicker { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[8]), x.into()), None => true },
+                c => match self.extra.get(c - 9) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
             };
             if !ok { return false; }
         }
@@ -917,7 +861,7 @@ impl crate::rt::ReuseArg for R_AlphaColorAlpha_ColorPickerErrorContext {
     }
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
-// typed record R_AlphaColorAlpha_ColorPickerErrorContext }
+// typed record R_AlphaColorAlpha_ColorPickerScopesType }
 // typed record R_BlockColorBlock_BackgroundMarginTopBoxShadow {
 /// the library's own record BlockColorBlock_BackgroundMarginTopBoxShadow (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
@@ -2118,10 +2062,8 @@ pub struct R_Circlestyles_CardPickerTriangle {
     pub f_body: Option<V>,
     pub f_material: Option<V>,
     pub f_wrap: Option<V>,
-    pub f_compact: Option<V>,
-    pub f_overflow: Option<V>,
     pub extra: Vec<(std::rc::Rc<str>, V)>,
-    /// the keys in the order they were set: a declared key by its place (below 11), an extra key by 11 + its place
+    /// the keys in the order they were set: a declared key by its place (below 9), an extra key by 9 + its place
     pub order: std::rc::Rc<[u16]>,
     /// the plain object this record answers as, made the first time something general asks for it (a record is never
     /// changed after it is made and its identity is never seen, so one object serves every asker)
@@ -2129,10 +2071,10 @@ pub struct R_Circlestyles_CardPickerTriangle {
 }
 impl Default for R_Circlestyles_CardPickerTriangle {
     // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_Circlestyles_CardPickerTriangle { f_card: None, f_picker: None, f_triangle: None, f_hash: None, f_input: None, f_alpha: None, f_body: None, f_material: None, f_wrap: None, f_compact: None, f_overflow: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+    fn default() -> Self { R_Circlestyles_CardPickerTriangle { f_card: None, f_picker: None, f_triangle: None, f_hash: None, f_input: None, f_alpha: None, f_body: None, f_material: None, f_wrap: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
 }
 impl R_Circlestyles_CardPickerTriangle {
-    pub const KEYS: [&'static str; 11] = ["card", "picker", "triangle", "hash", "input", "alpha", "body", "material", "wrap", "compact", "overflow"];
+    pub const KEYS: [&'static str; 9] = ["card", "picker", "triangle", "hash", "input", "alpha", "body", "material", "wrap"];
     /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
     /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
     pub const LENDS: bool = true;
@@ -2147,8 +2089,6 @@ impl R_Circlestyles_CardPickerTriangle {
             6 => self.f_body.as_ref().map(|x| (*x).clone()),
             7 => self.f_material.as_ref().map(|x| (*x).clone()),
             8 => self.f_wrap.as_ref().map(|x| (*x).clone()),
-            9 => self.f_compact.as_ref().map(|x| (*x).clone()),
-            10 => self.f_overflow.as_ref().map(|x| (*x).clone()),
             _ => None,
         }
     }
@@ -2168,8 +2108,6 @@ impl R_Circlestyles_CardPickerTriangle {
         if let Some(x) = &self.f_body { each("body", x); }
         if let Some(x) = &self.f_material { each("material", x); }
         if let Some(x) = &self.f_wrap { each("wrap", x); }
-        if let Some(x) = &self.f_compact { each("compact", x); }
-        if let Some(x) = &self.f_overflow { each("overflow", x); }
         for (k, x) in &self.extra { each(k, x); }
     }
     /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
@@ -2185,8 +2123,6 @@ impl R_Circlestyles_CardPickerTriangle {
             f_body: match &self.f_body { Some(x) => Some(each(if top { Some("body") } else { None }, x)?), None => None },
             f_material: match &self.f_material { Some(x) => Some(each(if top { Some("material") } else { None }, x)?), None => None },
             f_wrap: match &self.f_wrap { Some(x) => Some(each(if top { Some("wrap") } else { None }, x)?), None => None },
-            f_compact: match &self.f_compact { Some(x) => Some(each(if top { Some("compact") } else { None }, x)?), None => None },
-            f_overflow: match &self.f_overflow { Some(x) => Some(each(if top { Some("overflow") } else { None }, x)?), None => None },
             extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
             order: self.order.clone(),
             view: Default::default(),
@@ -2196,7 +2132,7 @@ impl R_Circlestyles_CardPickerTriangle {
     pub fn set_extra(&mut self, k: &str, v: V) {
         if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
         self.extra.push((crate::rt::key_text(k), v));
-        self.order = crate::rt::order_add(&self.order, &[(11 + self.extra.len() - 1) as u16]);
+        self.order = crate::rt::order_add(&self.order, &[(9 + self.extra.len() - 1) as u16]);
     }
     /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
     /// its identity is never seen)
@@ -2224,8 +2160,8 @@ impl R_Circlestyles_CardPickerTriangle {
         let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
         for &c in self.order.iter() {
             let c = c as usize;
-            if c < 11 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
-            else if let Some((k, v)) = self.extra.get(c - 11) { kv.push((k.clone(), v.clone())); }
+            if c < 9 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
+            else if let Some((k, v)) = self.extra.get(c - 9) { kv.push((k.clone(), v.clone())); }
         }
         crate::rt::obj_of(kv)
     }
@@ -2254,8 +2190,6 @@ impl R_Circlestyles_CardPickerTriangle {
                     6 => { r.f_body = Some(x.clone()); }
                     7 => { r.f_material = Some(x.clone()); }
                     8 => { r.f_wrap = Some(x.clone()); }
-                    9 => { r.f_compact = Some(x.clone()); }
-                    10 => { r.f_overflow = Some(x.clone()); }
                     _ => {}
                 }
             }
@@ -2276,9 +2210,7 @@ impl R_Circlestyles_CardPickerTriangle {
                 Some(6) => { r.f_body = Some(x.clone()); order.push(6); }
                 Some(7) => { r.f_material = Some(x.clone()); order.push(7); }
                 Some(8) => { r.f_wrap = Some(x.clone()); order.push(8); }
-                Some(9) => { r.f_compact = Some(x.clone()); order.push(9); }
-                Some(10) => { r.f_overflow = Some(x.clone()); order.push(10); }
-                _ => { r.extra.push((k.clone(), x.clone())); order.push((11 + r.extra.len() - 1) as u16); }
+                _ => { r.extra.push((k.clone(), x.clone())); order.push((9 + r.extra.len() - 1) as u16); }
             }
         }
         r.order = crate::rt::order_shared(order);
@@ -2302,9 +2234,7 @@ impl crate::rt::ReuseArg for R_Circlestyles_CardPickerTriangle {
                 6 => match &self.f_body { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[6]), x.into()), None => true },
                 7 => match &self.f_material { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[7]), x.into()), None => true },
                 8 => match &self.f_wrap { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[8]), x.into()), None => true },
-                9 => match &self.f_compact { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[9]), x.into()), None => true },
-                10 => match &self.f_overflow { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[10]), x.into()), None => true },
-                c => match self.extra.get(c - 11) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
+                c => match self.extra.get(c - 9) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
             };
             if !ok { return false; }
         }
@@ -2665,190 +2595,14 @@ impl crate::rt::ReuseArg for R_ColorBaseColorBase_StartAdornment {
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
 // typed record R_ColorBaseColorBase_StartAdornment }
-// typed record R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-/// the library's own record ColorStaticBaseColorStaticBase_ScopesTypeData (typed regions): declared keys as fields, the rest in extra
+// typed record R_CompactColorCompact_Default {
+/// the library's own record CompactColorCompact_Default (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
 // C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
 // read as another of the same shape) reads the fields where the callee wrote them
 #[repr(C)]
-pub struct R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-    pub f_scopes: Option<V>,
-    pub f_type: Option<V>,
-    pub f_data: Option<V>,
-    pub f_storeKeys: Option<V>,
-    pub f_schema: Option<V>,
-    pub f_required: Option<V>,
-    pub extra: Vec<(std::rc::Rc<str>, V)>,
-    /// the keys in the order they were set: a declared key by its place (below 6), an extra key by 6 + its place
-    pub order: std::rc::Rc<[u16]>,
-    /// the plain object this record answers as, made the first time something general asks for it (a record is never
-    /// changed after it is made and its identity is never seen, so one object serves every asker)
-    pub view: std::cell::OnceCell<V>,
-}
-impl Default for R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-    // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_ColorStaticBaseColorStaticBase_ScopesTypeData { f_scopes: None, f_type: None, f_data: None, f_storeKeys: None, f_schema: None, f_required: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
-}
-impl R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-    pub const KEYS: [&'static str; 6] = ["scopes", "type", "data", "storeKeys", "schema", "required"];
-    /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
-    /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
-    pub const LENDS: bool = true;
-    fn field_v(&self, i: usize) -> Option<V> {
-        match i {
-            0 => self.f_scopes.as_ref().map(|x| (*x).clone()),
-            1 => self.f_type.as_ref().map(|x| (*x).clone()),
-            2 => self.f_data.as_ref().map(|x| (*x).clone()),
-            3 => self.f_storeKeys.as_ref().map(|x| (*x).clone()),
-            4 => self.f_schema.as_ref().map(|x| (*x).clone()),
-            5 => self.f_required.as_ref().map(|x| (*x).clone()),
-            _ => None,
-        }
-    }
-    /// a key read by its text (a key the code computes, or one the types don't declare)
-    pub fn get_dyn(&self, k: &str) -> V {
-        if let Some(i) = Self::KEYS.iter().position(|x| *x == k) { return self.field_v(i).unwrap_or(V::Undef); }
-        self.extra.iter().find(|(x, _)| &**x == k).map_or(V::Undef, |(_, v)| v.clone())
-    }
-    /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
-    pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
-        if let Some(x) = &self.f_scopes { each("scopes", x); }
-        if let Some(x) = &self.f_type { each("type", x); }
-        if let Some(x) = &self.f_data { each("data", x); }
-        if let Some(x) = &self.f_storeKeys { each("storeKeys", x); }
-        if let Some(x) = &self.f_schema { each("schema", x); }
-        if let Some(x) = &self.f_required { each("required", x); }
-        for (k, x) in &self.extra { each(k, x); }
-    }
-    /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
-    /// `top`), nested records copied the same way; None when a value isn't copied
-    pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
-        Some(std::rc::Rc::new(R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-            f_scopes: match &self.f_scopes { Some(x) => Some(each(if top { Some("scopes") } else { None }, x)?), None => None },
-            f_type: match &self.f_type { Some(x) => Some(each(if top { Some("type") } else { None }, x)?), None => None },
-            f_data: match &self.f_data { Some(x) => Some(each(if top { Some("data") } else { None }, x)?), None => None },
-            f_storeKeys: match &self.f_storeKeys { Some(x) => Some(each(if top { Some("storeKeys") } else { None }, x)?), None => None },
-            f_schema: match &self.f_schema { Some(x) => Some(each(if top { Some("schema") } else { None }, x)?), None => None },
-            f_required: match &self.f_required { Some(x) => Some(each(if top { Some("required") } else { None }, x)?), None => None },
-            extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
-            order: self.order.clone(),
-            view: Default::default(),
-        }))
-    }
-    pub const WAYS: crate::rt::RecordWays<Self> = crate::rt::RecordWays { lists: |r, e| r.reuse_lists(e), fresh: |r, e| r.reuse_fresh(true, e) };
-    pub fn set_extra(&mut self, k: &str, v: V) {
-        if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
-        self.extra.push((crate::rt::key_text(k), v));
-        self.order = crate::rt::order_add(&self.order, &[(6 + self.extra.len() - 1) as u16]);
-    }
-    /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
-    /// its identity is never seen)
-    pub fn to_v(self: &std::rc::Rc<Self>) -> V {
-        if let Some(v) = self.view.get() { return v.clone(); }
-        let v = self.view.get_or_init(|| self.make_view()).clone();
-        crate::rt::view_back_put(&v, self.clone());
-        v
-    }
-    pub fn make_view(&self) -> V {
-        // the keys of one order are one shared list (objects of one shape share their keys, as the runtime's spreads do)
-        if self.extra.is_empty() {
-            thread_local! { static K: std::cell::RefCell<Option<(std::rc::Rc<[u16]>, Vec<u16>, std::rc::Rc<Vec<std::rc::Rc<str>>>)>> = std::cell::RefCell::new(None); }
-            let mut vals: Vec<V> = Vec::with_capacity(self.order.len()); let mut have: Vec<u16> = Vec::with_capacity(self.order.len());
-            for &c in self.order.iter() { if let Some(v) = self.field_v(c as usize) { vals.push(v); have.push(c); } }
-            let keys = K.with(|k| {
-                let mut k = k.borrow_mut();
-                if let Some((o, h, ks)) = &*k { if std::rc::Rc::ptr_eq(o, &self.order) && *h == have { return ks.clone(); } }
-                let ks: std::rc::Rc<Vec<std::rc::Rc<str>>> = std::rc::Rc::new(have.iter().map(|&c| crate::rt::lit_key(Self::KEYS[c as usize])).collect());
-                *k = Some((self.order.clone(), have.clone(), ks.clone()));
-                ks
-            });
-            return crate::rt::obj_shared(&keys, vals);
-        }
-        let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
-        for &c in self.order.iter() {
-            let c = c as usize;
-            if c < 6 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
-            else if let Some((k, v)) = self.extra.get(c - 6) { kv.push((k.clone(), v.clone())); }
-        }
-        crate::rt::obj_of(kv)
-    }
-    /// a plain object read as this record: None for anything else (a class instance, an object with accessors or a
-    /// prototype, a declared key holding a value of another kind), which takes the general path
-    pub fn from_v(v: &V) -> Option<std::rc::Rc<Self>> {
-        // a view this record (or one like it) made, read back: the record itself
-        if let Some(r) = crate::rt::view_back_get::<Self>(v) { return Some(r); }
-        let V::Obj(o) = v else { return None };
-        let o = o.try_borrow().ok()?;
-        if o.class.is_some() || o.proto.is_some() || o.pobj.is_some() || !o.getters.is_empty() || o.class_of.is_some() || o.proto_of.is_some() { return None; }
-        let mut r = Self::default();
-        // one key list read before: its field codes and order are kept (objects of one shape share their key list)
-        thread_local! { static LAST: std::cell::RefCell<Vec<Option<(std::rc::Rc<Vec<std::rc::Rc<str>>>, std::rc::Rc<[u16]>, std::rc::Rc<[u16]>)>>> = std::cell::RefCell::new(vec![None; 64]); }
-        let slot = |kr: &std::rc::Rc<Vec<std::rc::Rc<str>>>| (std::rc::Rc::as_ptr(kr) as usize >> 4) & 63;
-        let known = o.keys.rc().and_then(|kr| LAST.with(|l| l.borrow()[slot(kr)].as_ref().filter(|(k, _, _)| std::rc::Rc::ptr_eq(k, kr)).map(|(_, c, ord)| (c.clone(), ord.clone()))));
-        if let Some((codes, ord)) = known {
-            for (&c, x) in codes.iter().zip(&o.vals) {
-                match c {
-                    0 => { r.f_scopes = Some(x.clone()); }
-                    1 => { r.f_type = Some(x.clone()); }
-                    2 => { r.f_data = Some(x.clone()); }
-                    3 => { r.f_storeKeys = Some(x.clone()); }
-                    4 => { r.f_schema = Some(x.clone()); }
-                    5 => { r.f_required = Some(x.clone()); }
-                    _ => {}
-                }
-            }
-            r.order = ord;
-            let _ = r.view.set(v.clone());
-            let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone());
-            return Some(r);
-        }
-        let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
-        for (k, x) in o.keys.iter().zip(&o.vals) {
-            match Self::KEYS.iter().position(|y| *y == &**k) {
-                Some(0) => { r.f_scopes = Some(x.clone()); order.push(0); }
-                Some(1) => { r.f_type = Some(x.clone()); order.push(1); }
-                Some(2) => { r.f_data = Some(x.clone()); order.push(2); }
-                Some(3) => { r.f_storeKeys = Some(x.clone()); order.push(3); }
-                Some(4) => { r.f_schema = Some(x.clone()); order.push(4); }
-                Some(5) => { r.f_required = Some(x.clone()); order.push(5); }
-                _ => { r.extra.push((k.clone(), x.clone())); order.push((6 + r.extra.len() - 1) as u16); }
-            }
-        }
-        r.order = crate::rt::order_shared(order);
-        let _ = r.view.set(v.clone());
-        if r.extra.is_empty() { if let Some(kr) = o.keys.rc() { LAST.with(|l| l.borrow_mut()[slot(kr)] = Some((kr.clone(), o.keys.iter().map(|k| Self::KEYS.iter().position(|y| *y == &**k).unwrap_or(0) as u16).collect(), r.order.clone()))); } }
-        { let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone()); Some(r) }
-    }
-}
-/// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
-/// keys): its fields in the order the view lists them
-impl crate::rt::ReuseArg for R_ColorStaticBaseColorStaticBase_ScopesTypeData {
-    fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
-        for &c in self.order.iter() {
-            let ok = match c as usize {
-                0 => match &self.f_scopes { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
-                1 => match &self.f_type { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
-                2 => match &self.f_data { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
-                3 => match &self.f_storeKeys { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[3]), x.into()), None => true },
-                4 => match &self.f_schema { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[4]), x.into()), None => true },
-                5 => match &self.f_required { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[5]), x.into()), None => true },
-                c => match self.extra.get(c - 6) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
-            };
-            if !ok { return false; }
-        }
-        true
-    }
-    fn member(&self, key: &str) -> V { self.get_dyn(key) }
-}
-// typed record R_ColorStaticBaseColorStaticBase_ScopesTypeData }
-// typed record R_CompactColorCompact_Triangle {
-/// the library's own record CompactColorCompact_Triangle (typed regions): declared keys as fields, the rest in extra
-#[derive(Clone)]
-// C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
-// read as another of the same shape) reads the fields where the callee wrote them
-#[repr(C)]
-pub struct R_CompactColorCompact_Triangle {
-    pub f_triangle: Option<V>,
+pub struct R_CompactColorCompact_Default {
+    pub f_default: Option<V>,
     pub extra: Vec<(std::rc::Rc<str>, V)>,
     /// the keys in the order they were set: a declared key by its place (below 1), an extra key by 1 + its place
     pub order: std::rc::Rc<[u16]>,
@@ -2856,18 +2610,18 @@ pub struct R_CompactColorCompact_Triangle {
     /// changed after it is made and its identity is never seen, so one object serves every asker)
     pub view: std::cell::OnceCell<V>,
 }
-impl Default for R_CompactColorCompact_Triangle {
+impl Default for R_CompactColorCompact_Default {
     // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_CompactColorCompact_Triangle { f_triangle: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+    fn default() -> Self { R_CompactColorCompact_Default { f_default: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
 }
-impl R_CompactColorCompact_Triangle {
-    pub const KEYS: [&'static str; 1] = ["triangle"];
+impl R_CompactColorCompact_Default {
+    pub const KEYS: [&'static str; 1] = ["default"];
     /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
     /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
     pub const LENDS: bool = true;
     fn field_v(&self, i: usize) -> Option<V> {
         match i {
-            0 => self.f_triangle.as_ref().map(|x| (*x).clone()),
+            0 => self.f_default.as_ref().map(|x| (*x).clone()),
             _ => None,
         }
     }
@@ -2878,14 +2632,14 @@ impl R_CompactColorCompact_Triangle {
     }
     /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
     pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
-        if let Some(x) = &self.f_triangle { each("triangle", x); }
+        if let Some(x) = &self.f_default { each("default", x); }
         for (k, x) in &self.extra { each(k, x); }
     }
     /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
     /// `top`), nested records copied the same way; None when a value isn't copied
     pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
-        Some(std::rc::Rc::new(R_CompactColorCompact_Triangle {
-            f_triangle: match &self.f_triangle { Some(x) => Some(each(if top { Some("triangle") } else { None }, x)?), None => None },
+        Some(std::rc::Rc::new(R_CompactColorCompact_Default {
+            f_default: match &self.f_default { Some(x) => Some(each(if top { Some("default") } else { None }, x)?), None => None },
             extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
             order: self.order.clone(),
             view: Default::default(),
@@ -2944,7 +2698,7 @@ impl R_CompactColorCompact_Triangle {
         if let Some((codes, ord)) = known {
             for (&c, x) in codes.iter().zip(&o.vals) {
                 match c {
-                    0 => { r.f_triangle = Some(x.clone()); }
+                    0 => { r.f_default = Some(x.clone()); }
                     _ => {}
                 }
             }
@@ -2956,7 +2710,7 @@ impl R_CompactColorCompact_Triangle {
         let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
         for (k, x) in o.keys.iter().zip(&o.vals) {
             match Self::KEYS.iter().position(|y| *y == &**k) {
-                Some(0) => { r.f_triangle = Some(x.clone()); order.push(0); }
+                Some(0) => { r.f_default = Some(x.clone()); order.push(0); }
                 _ => { r.extra.push((k.clone(), x.clone())); order.push((1 + r.extra.len() - 1) as u16); }
             }
         }
@@ -2968,11 +2722,11 @@ impl R_CompactColorCompact_Triangle {
 }
 /// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
 /// keys): its fields in the order the view lists them
-impl crate::rt::ReuseArg for R_CompactColorCompact_Triangle {
+impl crate::rt::ReuseArg for R_CompactColorCompact_Default {
     fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
         for &c in self.order.iter() {
             let ok = match c as usize {
-                0 => match &self.f_triangle { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
+                0 => match &self.f_default { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
                 c => match self.extra.get(c - 1) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
             };
             if !ok { return false; }
@@ -2981,7 +2735,7 @@ impl crate::rt::ReuseArg for R_CompactColorCompact_Triangle {
     }
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
-// typed record R_CompactColorCompact_Triangle }
+// typed record R_CompactColorCompact_Default }
 // typed record R_SliderColorSlider_BackgroundBoxShadowWidth {
 /// the library's own record SliderColorSlider_BackgroundBoxShadowWidth (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
@@ -3144,6 +2898,147 @@ impl crate::rt::ReuseArg for R_SliderColorSlider_BackgroundBoxShadowWidth {
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
 // typed record R_SliderColorSlider_BackgroundBoxShadowWidth }
+// typed record R_SwatchesColorSwatches_Default {
+/// the library's own record SwatchesColorSwatches_Default (typed regions): declared keys as fields, the rest in extra
+#[derive(Clone)]
+// C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
+// read as another of the same shape) reads the fields where the callee wrote them
+#[repr(C)]
+pub struct R_SwatchesColorSwatches_Default {
+    pub f_default: Option<V>,
+    pub extra: Vec<(std::rc::Rc<str>, V)>,
+    /// the keys in the order they were set: a declared key by its place (below 1), an extra key by 1 + its place
+    pub order: std::rc::Rc<[u16]>,
+    /// the plain object this record answers as, made the first time something general asks for it (a record is never
+    /// changed after it is made and its identity is never seen, so one object serves every asker)
+    pub view: std::cell::OnceCell<V>,
+}
+impl Default for R_SwatchesColorSwatches_Default {
+    // (the empty key order is one shared list: a record made empty allocates nothing for it)
+    fn default() -> Self { R_SwatchesColorSwatches_Default { f_default: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+}
+impl R_SwatchesColorSwatches_Default {
+    pub const KEYS: [&'static str; 1] = ["default"];
+    /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
+    /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
+    pub const LENDS: bool = true;
+    fn field_v(&self, i: usize) -> Option<V> {
+        match i {
+            0 => self.f_default.as_ref().map(|x| (*x).clone()),
+            _ => None,
+        }
+    }
+    /// a key read by its text (a key the code computes, or one the types don't declare)
+    pub fn get_dyn(&self, k: &str) -> V {
+        if let Some(i) = Self::KEYS.iter().position(|x| *x == k) { return self.field_v(i).unwrap_or(V::Undef); }
+        self.extra.iter().find(|(x, _)| &**x == k).map_or(V::Undef, |(_, v)| v.clone())
+    }
+    /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
+    pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
+        if let Some(x) = &self.f_default { each("default", x); }
+        for (k, x) in &self.extra { each(k, x); }
+    }
+    /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
+    /// `top`), nested records copied the same way; None when a value isn't copied
+    pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
+        Some(std::rc::Rc::new(R_SwatchesColorSwatches_Default {
+            f_default: match &self.f_default { Some(x) => Some(each(if top { Some("default") } else { None }, x)?), None => None },
+            extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
+            order: self.order.clone(),
+            view: Default::default(),
+        }))
+    }
+    pub const WAYS: crate::rt::RecordWays<Self> = crate::rt::RecordWays { lists: |r, e| r.reuse_lists(e), fresh: |r, e| r.reuse_fresh(true, e) };
+    pub fn set_extra(&mut self, k: &str, v: V) {
+        if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
+        self.extra.push((crate::rt::key_text(k), v));
+        self.order = crate::rt::order_add(&self.order, &[(1 + self.extra.len() - 1) as u16]);
+    }
+    /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
+    /// its identity is never seen)
+    pub fn to_v(self: &std::rc::Rc<Self>) -> V {
+        if let Some(v) = self.view.get() { return v.clone(); }
+        let v = self.view.get_or_init(|| self.make_view()).clone();
+        crate::rt::view_back_put(&v, self.clone());
+        v
+    }
+    pub fn make_view(&self) -> V {
+        // the keys of one order are one shared list (objects of one shape share their keys, as the runtime's spreads do)
+        if self.extra.is_empty() {
+            thread_local! { static K: std::cell::RefCell<Option<(std::rc::Rc<[u16]>, Vec<u16>, std::rc::Rc<Vec<std::rc::Rc<str>>>)>> = std::cell::RefCell::new(None); }
+            let mut vals: Vec<V> = Vec::with_capacity(self.order.len()); let mut have: Vec<u16> = Vec::with_capacity(self.order.len());
+            for &c in self.order.iter() { if let Some(v) = self.field_v(c as usize) { vals.push(v); have.push(c); } }
+            let keys = K.with(|k| {
+                let mut k = k.borrow_mut();
+                if let Some((o, h, ks)) = &*k { if std::rc::Rc::ptr_eq(o, &self.order) && *h == have { return ks.clone(); } }
+                let ks: std::rc::Rc<Vec<std::rc::Rc<str>>> = std::rc::Rc::new(have.iter().map(|&c| crate::rt::lit_key(Self::KEYS[c as usize])).collect());
+                *k = Some((self.order.clone(), have.clone(), ks.clone()));
+                ks
+            });
+            return crate::rt::obj_shared(&keys, vals);
+        }
+        let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
+        for &c in self.order.iter() {
+            let c = c as usize;
+            if c < 1 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
+            else if let Some((k, v)) = self.extra.get(c - 1) { kv.push((k.clone(), v.clone())); }
+        }
+        crate::rt::obj_of(kv)
+    }
+    /// a plain object read as this record: None for anything else (a class instance, an object with accessors or a
+    /// prototype, a declared key holding a value of another kind), which takes the general path
+    pub fn from_v(v: &V) -> Option<std::rc::Rc<Self>> {
+        // a view this record (or one like it) made, read back: the record itself
+        if let Some(r) = crate::rt::view_back_get::<Self>(v) { return Some(r); }
+        let V::Obj(o) = v else { return None };
+        let o = o.try_borrow().ok()?;
+        if o.class.is_some() || o.proto.is_some() || o.pobj.is_some() || !o.getters.is_empty() || o.class_of.is_some() || o.proto_of.is_some() { return None; }
+        let mut r = Self::default();
+        // one key list read before: its field codes and order are kept (objects of one shape share their key list)
+        thread_local! { static LAST: std::cell::RefCell<Vec<Option<(std::rc::Rc<Vec<std::rc::Rc<str>>>, std::rc::Rc<[u16]>, std::rc::Rc<[u16]>)>>> = std::cell::RefCell::new(vec![None; 64]); }
+        let slot = |kr: &std::rc::Rc<Vec<std::rc::Rc<str>>>| (std::rc::Rc::as_ptr(kr) as usize >> 4) & 63;
+        let known = o.keys.rc().and_then(|kr| LAST.with(|l| l.borrow()[slot(kr)].as_ref().filter(|(k, _, _)| std::rc::Rc::ptr_eq(k, kr)).map(|(_, c, ord)| (c.clone(), ord.clone()))));
+        if let Some((codes, ord)) = known {
+            for (&c, x) in codes.iter().zip(&o.vals) {
+                match c {
+                    0 => { r.f_default = Some(x.clone()); }
+                    _ => {}
+                }
+            }
+            r.order = ord;
+            let _ = r.view.set(v.clone());
+            let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone());
+            return Some(r);
+        }
+        let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
+        for (k, x) in o.keys.iter().zip(&o.vals) {
+            match Self::KEYS.iter().position(|y| *y == &**k) {
+                Some(0) => { r.f_default = Some(x.clone()); order.push(0); }
+                _ => { r.extra.push((k.clone(), x.clone())); order.push((1 + r.extra.len() - 1) as u16); }
+            }
+        }
+        r.order = crate::rt::order_shared(order);
+        let _ = r.view.set(v.clone());
+        if r.extra.is_empty() { if let Some(kr) = o.keys.rc() { LAST.with(|l| l.borrow_mut()[slot(kr)] = Some((kr.clone(), o.keys.iter().map(|k| Self::KEYS.iter().position(|y| *y == &**k).unwrap_or(0) as u16).collect(), r.order.clone()))); } }
+        { let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone()); Some(r) }
+    }
+}
+/// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
+/// keys): its fields in the order the view lists them
+impl crate::rt::ReuseArg for R_SwatchesColorSwatches_Default {
+    fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
+        for &c in self.order.iter() {
+            let ok = match c as usize {
+                0 => match &self.f_default { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
+                c => match self.extra.get(c - 1) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
+            };
+            if !ok { return false; }
+        }
+        true
+    }
+    fn member(&self, key: &str) -> V { self.get_dyn(key) }
+}
+// typed record R_SwatchesColorSwatches_Default }
 // typed record R_TwitterColorTwitter_PaletteValue {
 /// the library's own record TwitterColorTwitter_PaletteValue (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
@@ -3440,16 +3335,157 @@ impl crate::rt::ReuseArg for R_TwitterColorTwitterStatic_PaletteValue {
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
 // typed record R_TwitterColorTwitterStatic_PaletteValue }
-// typed record R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
-/// the library's own record styleWrapperstyleWrapper_BoxShadowWidthBackground (typed regions): declared keys as fields, the rest in extra
+// typed record R_TwitterColorTwitterStatic_Triangle {
+/// the library's own record TwitterColorTwitterStatic_Triangle (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
 // C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
 // read as another of the same shape) reads the fields where the callee wrote them
 #[repr(C)]
-pub struct R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
+pub struct R_TwitterColorTwitterStatic_Triangle {
+    pub f_triangle: Option<V>,
+    pub extra: Vec<(std::rc::Rc<str>, V)>,
+    /// the keys in the order they were set: a declared key by its place (below 1), an extra key by 1 + its place
+    pub order: std::rc::Rc<[u16]>,
+    /// the plain object this record answers as, made the first time something general asks for it (a record is never
+    /// changed after it is made and its identity is never seen, so one object serves every asker)
+    pub view: std::cell::OnceCell<V>,
+}
+impl Default for R_TwitterColorTwitterStatic_Triangle {
+    // (the empty key order is one shared list: a record made empty allocates nothing for it)
+    fn default() -> Self { R_TwitterColorTwitterStatic_Triangle { f_triangle: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+}
+impl R_TwitterColorTwitterStatic_Triangle {
+    pub const KEYS: [&'static str; 1] = ["triangle"];
+    /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
+    /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
+    pub const LENDS: bool = true;
+    fn field_v(&self, i: usize) -> Option<V> {
+        match i {
+            0 => self.f_triangle.as_ref().map(|x| (*x).clone()),
+            _ => None,
+        }
+    }
+    /// a key read by its text (a key the code computes, or one the types don't declare)
+    pub fn get_dyn(&self, k: &str) -> V {
+        if let Some(i) = Self::KEYS.iter().position(|x| *x == k) { return self.field_v(i).unwrap_or(V::Undef); }
+        self.extra.iter().find(|(x, _)| &**x == k).map_or(V::Undef, |(_, v)| v.clone())
+    }
+    /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
+    pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
+        if let Some(x) = &self.f_triangle { each("triangle", x); }
+        for (k, x) in &self.extra { each(k, x); }
+    }
+    /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
+    /// `top`), nested records copied the same way; None when a value isn't copied
+    pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
+        Some(std::rc::Rc::new(R_TwitterColorTwitterStatic_Triangle {
+            f_triangle: match &self.f_triangle { Some(x) => Some(each(if top { Some("triangle") } else { None }, x)?), None => None },
+            extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
+            order: self.order.clone(),
+            view: Default::default(),
+        }))
+    }
+    pub const WAYS: crate::rt::RecordWays<Self> = crate::rt::RecordWays { lists: |r, e| r.reuse_lists(e), fresh: |r, e| r.reuse_fresh(true, e) };
+    pub fn set_extra(&mut self, k: &str, v: V) {
+        if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
+        self.extra.push((crate::rt::key_text(k), v));
+        self.order = crate::rt::order_add(&self.order, &[(1 + self.extra.len() - 1) as u16]);
+    }
+    /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
+    /// its identity is never seen)
+    pub fn to_v(self: &std::rc::Rc<Self>) -> V {
+        if let Some(v) = self.view.get() { return v.clone(); }
+        let v = self.view.get_or_init(|| self.make_view()).clone();
+        crate::rt::view_back_put(&v, self.clone());
+        v
+    }
+    pub fn make_view(&self) -> V {
+        // the keys of one order are one shared list (objects of one shape share their keys, as the runtime's spreads do)
+        if self.extra.is_empty() {
+            thread_local! { static K: std::cell::RefCell<Option<(std::rc::Rc<[u16]>, Vec<u16>, std::rc::Rc<Vec<std::rc::Rc<str>>>)>> = std::cell::RefCell::new(None); }
+            let mut vals: Vec<V> = Vec::with_capacity(self.order.len()); let mut have: Vec<u16> = Vec::with_capacity(self.order.len());
+            for &c in self.order.iter() { if let Some(v) = self.field_v(c as usize) { vals.push(v); have.push(c); } }
+            let keys = K.with(|k| {
+                let mut k = k.borrow_mut();
+                if let Some((o, h, ks)) = &*k { if std::rc::Rc::ptr_eq(o, &self.order) && *h == have { return ks.clone(); } }
+                let ks: std::rc::Rc<Vec<std::rc::Rc<str>>> = std::rc::Rc::new(have.iter().map(|&c| crate::rt::lit_key(Self::KEYS[c as usize])).collect());
+                *k = Some((self.order.clone(), have.clone(), ks.clone()));
+                ks
+            });
+            return crate::rt::obj_shared(&keys, vals);
+        }
+        let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
+        for &c in self.order.iter() {
+            let c = c as usize;
+            if c < 1 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
+            else if let Some((k, v)) = self.extra.get(c - 1) { kv.push((k.clone(), v.clone())); }
+        }
+        crate::rt::obj_of(kv)
+    }
+    /// a plain object read as this record: None for anything else (a class instance, an object with accessors or a
+    /// prototype, a declared key holding a value of another kind), which takes the general path
+    pub fn from_v(v: &V) -> Option<std::rc::Rc<Self>> {
+        // a view this record (or one like it) made, read back: the record itself
+        if let Some(r) = crate::rt::view_back_get::<Self>(v) { return Some(r); }
+        let V::Obj(o) = v else { return None };
+        let o = o.try_borrow().ok()?;
+        if o.class.is_some() || o.proto.is_some() || o.pobj.is_some() || !o.getters.is_empty() || o.class_of.is_some() || o.proto_of.is_some() { return None; }
+        let mut r = Self::default();
+        // one key list read before: its field codes and order are kept (objects of one shape share their key list)
+        thread_local! { static LAST: std::cell::RefCell<Vec<Option<(std::rc::Rc<Vec<std::rc::Rc<str>>>, std::rc::Rc<[u16]>, std::rc::Rc<[u16]>)>>> = std::cell::RefCell::new(vec![None; 64]); }
+        let slot = |kr: &std::rc::Rc<Vec<std::rc::Rc<str>>>| (std::rc::Rc::as_ptr(kr) as usize >> 4) & 63;
+        let known = o.keys.rc().and_then(|kr| LAST.with(|l| l.borrow()[slot(kr)].as_ref().filter(|(k, _, _)| std::rc::Rc::ptr_eq(k, kr)).map(|(_, c, ord)| (c.clone(), ord.clone()))));
+        if let Some((codes, ord)) = known {
+            for (&c, x) in codes.iter().zip(&o.vals) {
+                match c {
+                    0 => { r.f_triangle = Some(x.clone()); }
+                    _ => {}
+                }
+            }
+            r.order = ord;
+            let _ = r.view.set(v.clone());
+            let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone());
+            return Some(r);
+        }
+        let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
+        for (k, x) in o.keys.iter().zip(&o.vals) {
+            match Self::KEYS.iter().position(|y| *y == &**k) {
+                Some(0) => { r.f_triangle = Some(x.clone()); order.push(0); }
+                _ => { r.extra.push((k.clone(), x.clone())); order.push((1 + r.extra.len() - 1) as u16); }
+            }
+        }
+        r.order = crate::rt::order_shared(order);
+        let _ = r.view.set(v.clone());
+        if r.extra.is_empty() { if let Some(kr) = o.keys.rc() { LAST.with(|l| l.borrow_mut()[slot(kr)] = Some((kr.clone(), o.keys.iter().map(|k| Self::KEYS.iter().position(|y| *y == &**k).unwrap_or(0) as u16).collect(), r.order.clone()))); } }
+        { let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone()); Some(r) }
+    }
+}
+/// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
+/// keys): its fields in the order the view lists them
+impl crate::rt::ReuseArg for R_TwitterColorTwitterStatic_Triangle {
+    fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
+        for &c in self.order.iter() {
+            let ok = match c as usize {
+                0 => match &self.f_triangle { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
+                c => match self.extra.get(c - 1) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
+            };
+            if !ok { return false; }
+        }
+        true
+    }
+    fn member(&self, key: &str) -> V { self.get_dyn(key) }
+}
+// typed record R_TwitterColorTwitterStatic_Triangle }
+// typed record R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
+/// the library's own record styleWrapperstyleWrapper_BackgroundBoxShadowWidth (typed regions): declared keys as fields, the rest in extra
+#[derive(Clone)]
+// C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
+// read as another of the same shape) reads the fields where the callee wrote them
+#[repr(C)]
+pub struct R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
+    pub f_background: Option<V>,
     pub f_boxShadow: Option<V>,
     pub f_width: Option<V>,
-    pub f_background: Option<V>,
     pub f_padding: Option<V>,
     pub extra: Vec<(std::rc::Rc<str>, V)>,
     /// the keys in the order they were set: a declared key by its place (below 4), an extra key by 4 + its place
@@ -3458,20 +3494,20 @@ pub struct R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
     /// changed after it is made and its identity is never seen, so one object serves every asker)
     pub view: std::cell::OnceCell<V>,
 }
-impl Default for R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
+impl Default for R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
     // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_styleWrapperstyleWrapper_BoxShadowWidthBackground { f_boxShadow: None, f_width: None, f_background: None, f_padding: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+    fn default() -> Self { R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth { f_background: None, f_boxShadow: None, f_width: None, f_padding: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
 }
-impl R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
-    pub const KEYS: [&'static str; 4] = ["boxShadow", "width", "background", "padding"];
+impl R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
+    pub const KEYS: [&'static str; 4] = ["background", "boxShadow", "width", "padding"];
     /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
     /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
     pub const LENDS: bool = true;
     fn field_v(&self, i: usize) -> Option<V> {
         match i {
-            0 => self.f_boxShadow.as_ref().map(|x| (*x).clone()),
-            1 => self.f_width.as_ref().map(|x| (*x).clone()),
-            2 => self.f_background.as_ref().map(|x| (*x).clone()),
+            0 => self.f_background.as_ref().map(|x| (*x).clone()),
+            1 => self.f_boxShadow.as_ref().map(|x| (*x).clone()),
+            2 => self.f_width.as_ref().map(|x| (*x).clone()),
             3 => self.f_padding.as_ref().map(|x| (*x).clone()),
             _ => None,
         }
@@ -3483,19 +3519,19 @@ impl R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
     }
     /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
     pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
+        if let Some(x) = &self.f_background { each("background", x); }
         if let Some(x) = &self.f_boxShadow { each("boxShadow", x); }
         if let Some(x) = &self.f_width { each("width", x); }
-        if let Some(x) = &self.f_background { each("background", x); }
         if let Some(x) = &self.f_padding { each("padding", x); }
         for (k, x) in &self.extra { each(k, x); }
     }
     /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
     /// `top`), nested records copied the same way; None when a value isn't copied
     pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
-        Some(std::rc::Rc::new(R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
+        Some(std::rc::Rc::new(R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
+            f_background: match &self.f_background { Some(x) => Some(each(if top { Some("background") } else { None }, x)?), None => None },
             f_boxShadow: match &self.f_boxShadow { Some(x) => Some(each(if top { Some("boxShadow") } else { None }, x)?), None => None },
             f_width: match &self.f_width { Some(x) => Some(each(if top { Some("width") } else { None }, x)?), None => None },
-            f_background: match &self.f_background { Some(x) => Some(each(if top { Some("background") } else { None }, x)?), None => None },
             f_padding: match &self.f_padding { Some(x) => Some(each(if top { Some("padding") } else { None }, x)?), None => None },
             extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
             order: self.order.clone(),
@@ -3555,9 +3591,9 @@ impl R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
         if let Some((codes, ord)) = known {
             for (&c, x) in codes.iter().zip(&o.vals) {
                 match c {
-                    0 => { r.f_boxShadow = Some(x.clone()); }
-                    1 => { r.f_width = Some(x.clone()); }
-                    2 => { r.f_background = Some(x.clone()); }
+                    0 => { r.f_background = Some(x.clone()); }
+                    1 => { r.f_boxShadow = Some(x.clone()); }
+                    2 => { r.f_width = Some(x.clone()); }
                     3 => { r.f_padding = Some(x.clone()); }
                     _ => {}
                 }
@@ -3570,9 +3606,9 @@ impl R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
         let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
         for (k, x) in o.keys.iter().zip(&o.vals) {
             match Self::KEYS.iter().position(|y| *y == &**k) {
-                Some(0) => { r.f_boxShadow = Some(x.clone()); order.push(0); }
-                Some(1) => { r.f_width = Some(x.clone()); order.push(1); }
-                Some(2) => { r.f_background = Some(x.clone()); order.push(2); }
+                Some(0) => { r.f_background = Some(x.clone()); order.push(0); }
+                Some(1) => { r.f_boxShadow = Some(x.clone()); order.push(1); }
+                Some(2) => { r.f_width = Some(x.clone()); order.push(2); }
                 Some(3) => { r.f_padding = Some(x.clone()); order.push(3); }
                 _ => { r.extra.push((k.clone(), x.clone())); order.push((4 + r.extra.len() - 1) as u16); }
             }
@@ -3585,13 +3621,13 @@ impl R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
 }
 /// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
 /// keys): its fields in the order the view lists them
-impl crate::rt::ReuseArg for R_styleWrapperstyleWrapper_BoxShadowWidthBackground {
+impl crate::rt::ReuseArg for R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth {
     fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
         for &c in self.order.iter() {
             let ok = match c as usize {
-                0 => match &self.f_boxShadow { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
-                1 => match &self.f_width { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
-                2 => match &self.f_background { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
+                0 => match &self.f_background { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
+                1 => match &self.f_boxShadow { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
+                2 => match &self.f_width { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
                 3 => match &self.f_padding { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[3]), x.into()), None => true },
                 c => match self.extra.get(c - 4) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
             };
@@ -3601,17 +3637,15 @@ impl crate::rt::ReuseArg for R_styleWrapperstyleWrapper_BoxShadowWidthBackground
     }
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
-// typed record R_styleWrapperstyleWrapper_BoxShadowWidthBackground }
+// typed record R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth }
 
-/// typed entry of Alpha_ColorAlpha (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Alpha_ColorAlpha (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Alpha_ColorAlpha(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Alpha_ColorAlpha(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Alpha_ColorAlpha(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Alpha_WrappedAlphaPicker, vec![], "WrappedAlphaPicker"), 2322239162, t_Alpha_WrappedAlphaPicker as usize), p_Alpha_WrappedAlphaPicker as ProcFn))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Alpha_WrappedAlphaPicker, vec![], "WrappedAlphaPicker"), 2209869151, t_Alpha_WrappedAlphaPicker as usize), p_Alpha_WrappedAlphaPicker as ProcFn))])?], "")?));
 }
 /// ColorAlpha (packages/material-color/src/Alpha/Alpha.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Alpha/Alpha.tsx:16#ColorAlpha
@@ -3620,15 +3654,13 @@ pub fn t_Alpha_ColorAlpha(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Color
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":594,"acts":true,"from":{"port_1":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Alpha_ColorAlpha(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Alpha_ColorAlpha(bound, &a_0);
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Alpha_WrappedAlphaPicker, vec![], "WrappedAlphaPicker"), 2322239162, t_Alpha_WrappedAlphaPicker as usize), p_Alpha_WrappedAlphaPicker as ProcFn))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Alpha_WrappedAlphaPicker, vec![], "WrappedAlphaPicker"), 2209869151, t_Alpha_WrappedAlphaPicker as usize), p_Alpha_WrappedAlphaPicker as ProcFn))])?], "")?));
 }
 
 /// typed entry of ColorBase_ColorBase (&V) -> R (typed regions)
@@ -3744,15 +3776,15 @@ pub fn t_ColorBase_ColorBase(bound: &[V], a_0: &V) -> R {
     if (truthy(&*v_t_33)) {
         crate::rt::put_v(&mut *v_port_34, adapters::port("@mui/material/InputAdornment.value.InputAdornment", &[], "")?);
         crate::rt::put_v(&mut *v_port_36, adapters::element((adapters::port("@mui/icons-material/Palette.value.Palette", &[], "")?), &[("style", obj_lit(vec![("fill", v_stringValue.clone())]))], &[], "")?);
-        t_t_38 = Some({ let s0 = (adapters::element(v_port_34.clone(), &[("position", crate::lit!("start")), ("style", obj_lit(vec![("cursor", crate::lit!("pointer"))]))], &[v_port_36.clone()], "")?); let mut r: R_ColorBaseColorBase_StartAdornment = R_ColorBaseColorBase_StartAdornment { f_startAdornment: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+        t_t_38 = Some({ let s0 = (adapters::element(v_port_34.clone(), &[("position", crate::lit!("start")), ("style", obj_lit(vec![("cursor", crate::lit!("pointer"))]))], &[v_port_36.clone()], "")?); let mut r: R_ColorBaseColorBase_StartAdornment = R_ColorBaseColorBase_StartAdornment { f_startAdornment: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     } else {
-        t_t_38 = Some({ let mut r: R_ColorBaseColorBase_StartAdornment = R_ColorBaseColorBase_StartAdornment { f_startAdornment: None, ..Default::default() }; std::rc::Rc::new(r) });
+        t_t_38 = Some({ let mut r: R_ColorBaseColorBase_StartAdornment = R_ColorBaseColorBase_StartAdornment { f_startAdornment: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() }; std::rc::Rc::new(r) });
     }
     t_InputProps = t_t_38.clone(); *g_InputProps = g_t_38.clone();
     let mut v_styles = crate::rt::Lv::of(v_customStyles.clone());
-    let mut v_format = crate::rt::Lv::of((method_call(&*v_schema, &crate::lit!("get"), &[crate::lit!("format")], false, false, "schema.get")?));
+    let mut v_format = crate::rt::Lv::of((adapters::written_key(false, &*v_schema, crate::slot!("format"), &crate::lit!("format"), "schema.get")?));
     let mut v_PickerWrapper = crate::rt::Lv::of((if (truthy(&*v_PickerContainer)) { v_PickerContainer.clone() } else { declared_value(crate::rt::with_typed(proc_value(p_ColorBase_PickerPosition, vec![], "PickerPosition"), 2209869151, t_ColorBase_PickerPosition as usize), p_ColorBase_PickerPosition as ProcFn) }));
-    let mut v_port_40 = crate::rt::Lv::of(concept_value(adapters::group(&[])) /* node.group */?);
+    let mut v_port_40 = crate::rt::Lv::of(adapters::group(&[]) /* node.group */?);
     if (truthy(&*v_hasFocus)) {
         crate::rt::put_v(&mut *v_t_42, (adapters::element(declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorCloser, vec![], "ColorCloser"), 2209869151, t_ColorBase_ColorCloser as usize), p_ColorBase_ColorCloser as ProcFn), &[("setHasFocus", v_setHasFocus.clone())], &[], "")?));
     } else {
@@ -3763,7 +3795,7 @@ pub fn t_ColorBase_ColorBase(bound: &[V], a_0: &V) -> R {
         crate::rt::put_v(&mut *v_called_44, method_call(&*v_schema, &crate::lit!("getIn"), &[arr(vec![crate::lit!("view"), crate::lit!("alpha")])], false, false, "schema.getIn")?);
         crate::rt::put_v(&mut *v_prop_45, proc_value(p_ColorBase_ColorBase_lambda_8, vec![v_setInputType.clone(), v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""));
         crate::rt::put_v(&mut *v_prop_46, proc_value(p_ColorBase_ColorBase_lambda_9, vec![v_inputType.clone(), v_setInputType.clone(), v_refocus.clone(), v_inputRef.clone()], ""));
-        crate::rt::put_v(&mut *v_port_47, adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (truthy(&*v_stringValue)) { v_stringValue.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_44, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("hex"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("rgb"))) } }), ("onChange", v_prop_45.clone()), ("onChangeComplete", v_prop_46.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?);
+        crate::rt::put_v(&mut *v_port_47, adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (truthy(&*v_stringValue)) { v_stringValue.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_44, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "hex")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "rgb")) } }), ("onChange", v_prop_45.clone()), ("onChangeComplete", v_prop_46.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?);
         crate::rt::put_v(&mut *v_t_49, (adapters::element(v_PickerWrapper.clone(), &[("setFocus", v_setHasFocus.clone()), ("hasFocus", v_hasFocus.clone())], &[v_port_47.clone()], "")?));
     } else {
         crate::rt::put_v(&mut *v_t_49, V::Null);
@@ -3774,8 +3806,6 @@ pub fn t_ColorBase_ColorBase(bound: &[V], a_0: &V) -> R {
         crate::rt::put_v(&mut *v_t_51, V::Null);
     }
     return Ok((adapters::port("framework.element", &[v_port_40.clone(), V::Null, v_t_42.clone(), v_port_43.clone(), v_t_49.clone(), v_t_51.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorBase (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:52#ColorBase
@@ -3784,7 +3814,7 @@ pub fn t_ColorBase_ColorBase(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)","calls outside code (react.useState)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1)","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorCloser","ds_material_src_Widgets_TextField_TextField_StringRenderer"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":593,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"storeKeys":["arg_0"],"part_3":["arg_0"],"schema":["arg_0"],"part_4":["arg_0"],"value":["arg_0"],"part_5":["arg_0"],"onChange":["arg_0"],"part_6":["arg_0"],"required":["arg_0"],"part_7":["arg_0"],"PickerContainer":["arg_0"],"part_8":["arg_0"],"ColorPicker":["arg_0"],"part_9":["arg_0"],"customStyles":["arg_0"],"part_10":["arg_0"],"refocus":["arg_0"],"part_11":["arg_0"],"forceIcon":["arg_0"],"part_12":["arg_0"],"pickerProps":["arg_0"],"port_13":["*","arg_0"],"props":["*","arg_0"],"port_14":["*"],"inputRef":["*"],"port_15":["*"],"port_16":["*"],"done_17":["*"],"part_18":["*"],"port_19":["*"],"hasFocus":["*"],"part_20":["*"],"port_21":["*"],"setHasFocus":["*"],"port_22":["*"],"port_23":["*"],"port_24":["*"],"done_25":["*"],"part_26":["*"],"port_27":["*"],"inputType":["*"],"part_28":["*"],"port_29":["*"],"setInputType":["*"],"port_30":["*"],"stringValue":["arg_0"],"t_31":["*","arg_0"],"t_33":["*","arg_0"],"called_32":["*","arg_0"],"port_34":["*","arg_0"],"port_35":["*","arg_0"],"port_36":["*","arg_0"],"port_37":["*","arg_0"],"t_38":["*","arg_0"],"InputProps":["*","arg_0"],"styles":["arg_0"],"called_39":["*","arg_0"],"format":["*","arg_0"],"PickerWrapper":["arg_0"],"port_40":[],"port_41":["*"],"t_42":["*"],"port_43":["*","arg_0"],"called_44":["*","arg_0"],"prop_45":["*","arg_0"],"prop_46":["*","arg_0"],"port_47":["*","arg_0"],"port_48":["*","arg_0"],"t_49":["*","arg_0"],"port_50":["*"],"t_51":["*"],"port_52":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorBase_ColorBase(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorBase_ColorBase(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -3901,9 +3931,9 @@ pub fn p_ColorBase_ColorBase(bound: &[V], args: &[V]) -> R {
     }
     let mut v_InputProps = crate::rt::Lv::of(v_t_38.clone());
     let mut v_styles = crate::rt::Lv::of(v_customStyles.clone());
-    let mut v_format = crate::rt::Lv::of((method_call(&*v_schema, &crate::lit!("get"), &[crate::lit!("format")], false, false, "schema.get")?));
+    let mut v_format = crate::rt::Lv::of((adapters::written_key(false, &*v_schema, crate::slot!("format"), &crate::lit!("format"), "schema.get")?));
     let mut v_PickerWrapper = crate::rt::Lv::of((if (truthy(&*v_PickerContainer)) { v_PickerContainer.clone() } else { declared_value(crate::rt::with_typed(proc_value(p_ColorBase_PickerPosition, vec![], "PickerPosition"), 2209869151, t_ColorBase_PickerPosition as usize), p_ColorBase_PickerPosition as ProcFn) }));
-    let mut v_port_40 = crate::rt::Lv::of(concept_value(adapters::group(&[])) /* node.group */?);
+    let mut v_port_40 = crate::rt::Lv::of(adapters::group(&[]) /* node.group */?);
     if (truthy(&*v_hasFocus)) {
         crate::rt::put_v(&mut *v_t_42, (adapters::element(declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorCloser, vec![], "ColorCloser"), 2209869151, t_ColorBase_ColorCloser as usize), p_ColorBase_ColorCloser as ProcFn), &[("setHasFocus", v_setHasFocus.clone())], &[], "")?));
     } else {
@@ -3914,7 +3944,7 @@ pub fn p_ColorBase_ColorBase(bound: &[V], args: &[V]) -> R {
         crate::rt::put_v(&mut *v_called_44, method_call(&*v_schema, &crate::lit!("getIn"), &[arr(vec![crate::lit!("view"), crate::lit!("alpha")])], false, false, "schema.getIn")?);
         crate::rt::put_v(&mut *v_prop_45, proc_value(p_ColorBase_ColorBase_lambda_8, vec![v_setInputType.clone(), v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""));
         crate::rt::put_v(&mut *v_prop_46, proc_value(p_ColorBase_ColorBase_lambda_9, vec![v_inputType.clone(), v_setInputType.clone(), v_refocus.clone(), v_inputRef.clone()], ""));
-        crate::rt::put_v(&mut *v_port_47, adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (truthy(&*v_stringValue)) { v_stringValue.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_44, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("hex"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("rgb"))) } }), ("onChange", v_prop_45.clone()), ("onChangeComplete", v_prop_46.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?);
+        crate::rt::put_v(&mut *v_port_47, adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (truthy(&*v_stringValue)) { v_stringValue.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_44, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "hex")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "rgb")) } }), ("onChange", v_prop_45.clone()), ("onChangeComplete", v_prop_46.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?);
         crate::rt::put_v(&mut *v_t_49, (adapters::element(v_PickerWrapper.clone(), &[("setFocus", v_setHasFocus.clone()), ("hasFocus", v_hasFocus.clone())], &[v_port_47.clone()], "")?));
     } else {
         crate::rt::put_v(&mut *v_t_49, V::Null);
@@ -3925,8 +3955,6 @@ pub fn p_ColorBase_ColorBase(bound: &[V], args: &[V]) -> R {
         crate::rt::put_v(&mut *v_t_51, V::Null);
     }
     return Ok((adapters::port("framework.element", &[v_port_40.clone(), V::Null, v_t_42.clone(), v_port_43.clone(), v_t_49.clone(), v_t_51.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of ColorDialogBase_ColorDialogBase (&V) -> R (typed regions)
@@ -3941,8 +3969,6 @@ pub fn t_ColorDialogBase_ColorDialogBase(bound: &[V], a_0: &V) -> R {
     let mut v_props = crate::rt::Lv::of((adapters::port("js.objectRest", &[(*v_arg_0).clone(), arr(vec![crate::lit!("ColorPicker"), crate::lit!("PickerContainer"), crate::lit!("CustomDialog")])], "")?));
     let mut v_t_6 = crate::rt::Lv::of((if (truthy(&*v_PickerContainer)) { v_PickerContainer.clone() } else { v_CustomDialog.clone() }));
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("PickerContainer", (if (truthy(&*v_t_6)) { v_t_6.clone() } else { declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogDialog, vec![], "ColorDialogDialog"), 2209869151, t_ColorDialogBase_ColorDialogDialog as usize), p_ColorDialogBase_ColorDialogDialog as ProcFn) })), ("ColorPicker", v_ColorPicker.clone()), ("refocus", V::Bool(false))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorDialogBase (packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorDialogBase/ColorDialogBase.tsx:25#ColorDialogBase
@@ -3951,7 +3977,7 @@ pub fn t_ColorDialogBase_ColorDialogBase(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (js.objectRest)","calls outside code (framework.element)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":597,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"ColorPicker":["arg_0"],"part_3":["arg_0"],"PickerContainer":["arg_0"],"part_4":["arg_0"],"CustomDialog":["arg_0"],"port_5":["*","arg_0"],"props":["*","arg_0"],"t_6":["arg_0"],"port_7":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorDialogBase_ColorDialogBase(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorDialogBase_ColorDialogBase(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -3964,8 +3990,6 @@ pub fn p_ColorDialogBase_ColorDialogBase(bound: &[V], args: &[V]) -> R {
     let mut v_props = crate::rt::Lv::of((adapters::port("js.objectRest", &[(*v_arg_0).clone(), arr(vec![crate::lit!("ColorPicker"), crate::lit!("PickerContainer"), crate::lit!("CustomDialog")])], "")?));
     let mut v_t_6 = crate::rt::Lv::of((if (truthy(&*v_PickerContainer)) { v_PickerContainer.clone() } else { v_CustomDialog.clone() }));
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("PickerContainer", (if (truthy(&*v_t_6)) { v_t_6.clone() } else { declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogDialog, vec![], "ColorDialogDialog"), 2209869151, t_ColorDialogBase_ColorDialogDialog as usize), p_ColorDialogBase_ColorDialogDialog as ProcFn) })), ("ColorPicker", v_ColorPicker.clone()), ("refocus", V::Bool(false))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of ColorStaticBase_ColorStaticBase (&V) -> R (typed regions)
@@ -3991,12 +4015,10 @@ pub fn t_ColorStaticBase_ColorStaticBase(bound: &[V], a_0: &V) -> R {
     }
     let mut v_pickerProps = crate::rt::Lv::of(v_part_9.clone());
     let mut v_styles = crate::rt::Lv::of(v_customStyles.clone());
-    let mut v_format = crate::rt::Lv::of((method_call(&*v_schema, &crate::lit!("get"), &[crate::lit!("format")], false, false, "schema.get")?));
+    let mut v_format = crate::rt::Lv::of((adapters::written_key(false, &*v_schema, crate::slot!("format"), &crate::lit!("format"), "schema.get")?));
     let mut v_called_11 = crate::rt::Lv::of(method_call(&*v_schema, &crate::lit!("getIn"), &[arr(vec![crate::lit!("view"), crate::lit!("alpha")])], false, false, "schema.getIn")?);
-    let mut v_prop_12 = crate::rt::Lv::of(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase_lambda_10, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""), 2322239162, t_ColorStaticBase_ColorStaticBase_lambda_10 as usize));
-    return Ok((adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (type_is(&*v_value, "string")) { v_value.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_11, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("hex"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("rgb"))) } }), ("onChange", v_prop_12.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    let mut v_prop_12 = crate::rt::Lv::of(proc_value(p_ColorStaticBase_ColorStaticBase_lambda_10, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""));
+    return Ok((adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (type_is(&*v_value, "string")) { v_value.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_11, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "hex")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "rgb")) } }), ("onChange", v_prop_12.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?));
 }
 /// ColorStaticBase (packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorStaticBase/ColorStaticBase.tsx:12#ColorStaticBase
@@ -4005,7 +4027,7 @@ pub fn t_ColorStaticBase_ColorStaticBase(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)"],"shared":[],"code":["calls schema.getIn, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":12,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"storeKeys":["arg_0"],"part_3":["arg_0"],"schema":["arg_0"],"part_4":["arg_0"],"value":["arg_0"],"part_5":["arg_0"],"onChange":["arg_0"],"part_6":["arg_0"],"ColorPicker":["arg_0"],"part_7":["arg_0"],"customStyles":["arg_0"],"part_8":["arg_0"],"required":["arg_0"],"part_9":["arg_0"],"pickerProps":["arg_0"],"styles":["arg_0"],"called_10":["*","arg_0"],"format":["*","arg_0"],"called_11":["*","arg_0"],"prop_12":["*","arg_0"],"port_13":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorStaticBase_ColorStaticBase(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorStaticBase_ColorStaticBase(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -4029,12 +4051,10 @@ pub fn p_ColorStaticBase_ColorStaticBase(bound: &[V], args: &[V]) -> R {
     }
     let mut v_pickerProps = crate::rt::Lv::of(v_part_9.clone());
     let mut v_styles = crate::rt::Lv::of(v_customStyles.clone());
-    let mut v_format = crate::rt::Lv::of((method_call(&*v_schema, &crate::lit!("get"), &[crate::lit!("format")], false, false, "schema.get")?));
+    let mut v_format = crate::rt::Lv::of((adapters::written_key(false, &*v_schema, crate::slot!("format"), &crate::lit!("format"), "schema.get")?));
     let mut v_called_11 = crate::rt::Lv::of(method_call(&*v_schema, &crate::lit!("getIn"), &[arr(vec![crate::lit!("view"), crate::lit!("alpha")])], false, false, "schema.getIn")?);
-    let mut v_prop_12 = crate::rt::Lv::of(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase_lambda_10, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""), 2322239162, t_ColorStaticBase_ColorStaticBase_lambda_10 as usize));
-    return Ok((adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (type_is(&*v_value, "string")) { v_value.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_11, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("hex"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_format, &crate::lit!("rgb"))) } }), ("onChange", v_prop_12.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    let mut v_prop_12 = crate::rt::Lv::of(proc_value(p_ColorStaticBase_ColorStaticBase_lambda_10, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone(), v_format.clone()], ""));
+    return Ok((adapters::port("framework.element", &[v_ColorPicker.clone(), merge_list(&[obj_lit(vec![("color", (if (type_is(&*v_value, "string")) { v_value.clone() } else { crate::lit!("") })), ("disableAlpha", { let t = { let t = V::Bool(!strict_eq(&*v_called_11, &V::Bool(true))); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "hex")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_format, "rgb")) } }), ("onChange", v_prop_12.clone()), ("styles", v_styles.clone())]), v_pickerProps.clone()])?], "")?));
 }
 
 /// restrictColors (packages/material-color/src/Base/restrictColors/restrictColors.ts)
@@ -4072,8 +4092,6 @@ pub fn p_restrictColors_restrictColors(bound: &[V], args: &[V]) -> R {
         }
     }
     return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// converters (made once)
@@ -4095,8 +4113,6 @@ fn p_transformers_converters_value_made(bound: &[V], args: &[V]) -> R {
         let _ = put(&v_app, &crate::lit!("transformers_converters_value"), obj_lit(vec![("rgba", crate::rt::with_typed(proc_value(p_transformers_converters_value_lambda_11, vec![], "rgba"), 2209869151, t_transformers_converters_value_lambda_11 as usize)), ("rgb", crate::rt::with_typed(proc_value(p_transformers_converters_value_lambda_12, vec![], "rgb"), 2209869151, t_transformers_converters_value_lambda_12 as usize)), ("hex", crate::rt::with_typed(proc_value(p_transformers_converters_value_lambda_13, vec![], "hex"), 2209869151, t_transformers_converters_value_lambda_13 as usize)), ("rgba_rgb", crate::rt::with_typed(proc_value(p_transformers_converters_value_lambda_14, vec![], "rgba_rgb"), 2209869151, t_transformers_converters_value_lambda_14 as usize)), ("rgba_hex", crate::rt::with_typed(proc_value(p_transformers_converters_value_lambda_15, vec![], "rgba_hex"), 2209869151, t_transformers_converters_value_lambda_15 as usize))])).map(|_| V::Null)?;
         return Ok(property(&v_app, &crate::lit!("transformers_converters_value"))?);
     }
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_convertColor (&V, &V) -> R (typed regions)
@@ -4109,16 +4125,16 @@ pub fn t_transformers_convertColor(bound: &[V], a_0: &V, a_1: &V) -> R {
     let mut v_t_13 = crate::rt::Lv::undef();
     let mut v_t_12 = crate::rt::Lv::undef();
     let mut v_t_11 = crate::rt::Lv::undef();
-    if (strict_eq(v_format, &crate::lit!("hex"))) {
+    if (crate::rt::text_is(v_format, "hex")) {
         crate::rt::put_v(&mut *v_t_14, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("hex"), &[(*v_color).clone()], false, false, "converters.hex")?));
     } else {
-        if (strict_eq(v_format, &crate::lit!("rgb"))) {
+        if (crate::rt::text_is(v_format, "rgb")) {
             crate::rt::put_v(&mut *v_t_13, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgb"), &[(*v_color).clone()], false, false, "converters.rgb")?));
         } else {
-            if (strict_eq(v_format, &crate::lit!("rgb+a"))) {
+            if (crate::rt::text_is(v_format, "rgb+a")) {
                 crate::rt::put_v(&mut *v_t_12, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba_rgb"), &[(*v_color).clone()], false, false, "converters.rgba_rgb")?));
             } else {
-                if (strict_eq(v_format, &crate::lit!("rgba"))) {
+                if (crate::rt::text_is(v_format, "rgba")) {
                     crate::rt::put_v(&mut *v_t_11, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
                 } else {
                     crate::rt::put_v(&mut *v_t_11, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba_hex"), &[(*v_color).clone()], false, false, "converters.rgba_hex")?));
@@ -4130,8 +4146,6 @@ pub fn t_transformers_convertColor(bound: &[V], a_0: &V, a_1: &V) -> R {
         crate::rt::put_v(&mut *v_t_14, v_t_13.clone());
     }
     return Ok(v_t_14.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// convertColor (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:22#convertColor
@@ -4140,7 +4154,7 @@ pub fn t_transformers_convertColor(bound: &[V], a_0: &V, a_1: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":["calls value_1.hex, whose code the model can't see","calls value_3.rgb, whose code the model can't see","calls value_5.rgba_rgb, whose code the model can't see","calls value_7.rgba, whose code the model can't see","calls value_9.rgba_hex, whose code the model can't see"],"changes":[],"reads":["color","format"],"assumed":[],"calls":["transformers_converters_value"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":32,"acts":false,"from":{"value_1":["format"],"called_2":["*","color","format"],"t_14":["*","color","format"],"value_3":["format"],"called_4":["*","color","format"],"t_13":["*","color","format"],"value_5":["format"],"called_6":["*","color","format"],"t_12":["*","color","format"],"value_7":["format"],"called_8":["*","color","format"],"t_11":["*","color","format"],"value_9":["format"],"called_10":["*","color","format"],"@answer":["*","color","format"]},"leaves":[]}
 pub fn p_transformers_convertColor(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_convertColor(bound, args.get(0).unwrap_or(&V::Undef), args.get(1).unwrap_or(&V::Undef));
         }
@@ -4151,16 +4165,16 @@ pub fn p_transformers_convertColor(bound: &[V], args: &[V]) -> R {
     let mut v_t_13 = crate::rt::Lv::undef();
     let mut v_t_12 = crate::rt::Lv::undef();
     let mut v_t_11 = crate::rt::Lv::undef();
-    if (strict_eq(v_format, &crate::lit!("hex"))) {
+    if (crate::rt::text_is(v_format, "hex")) {
         crate::rt::put_v(&mut *v_t_14, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("hex"), &[(*v_color).clone()], false, false, "converters.hex")?));
     } else {
-        if (strict_eq(v_format, &crate::lit!("rgb"))) {
+        if (crate::rt::text_is(v_format, "rgb")) {
             crate::rt::put_v(&mut *v_t_13, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgb"), &[(*v_color).clone()], false, false, "converters.rgb")?));
         } else {
-            if (strict_eq(v_format, &crate::lit!("rgb+a"))) {
+            if (crate::rt::text_is(v_format, "rgb+a")) {
                 crate::rt::put_v(&mut *v_t_12, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba_rgb"), &[(*v_color).clone()], false, false, "converters.rgba_rgb")?));
             } else {
-                if (strict_eq(v_format, &crate::lit!("rgba"))) {
+                if (crate::rt::text_is(v_format, "rgba")) {
                     crate::rt::put_v(&mut *v_t_11, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
                 } else {
                     crate::rt::put_v(&mut *v_t_11, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba_hex"), &[(*v_color).clone()], false, false, "converters.rgba_hex")?));
@@ -4172,8 +4186,6 @@ pub fn p_transformers_convertColor(bound: &[V], args: &[V]) -> R {
         crate::rt::put_v(&mut *v_t_14, v_t_13.clone());
     }
     return Ok(v_t_14.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Block_ColorBlock (&V) -> R (typed regions)
@@ -4198,16 +4210,14 @@ pub fn t_Block_ColorBlock(bound: &[V], a_0: &V) -> R {
     let mut v_check_5 = crate::rt::Lv::of(destructure(&*v_port_4, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_4, "palette")?));
     let mut v_shape = crate::rt::Lv::of((member_lit(&*v_port_4, "shape")?));
-    t_field_8 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = n(6.0_f64); let s2 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s3 = member_lit(&*v_shape, "borderRadius")?; let mut r: R_BlockColorBlock_BackgroundMarginTopBoxShadow = R_BlockColorBlock_BackgroundMarginTopBoxShadow { f_background: Some(s0), f_marginTop: Some(s1), f_boxShadow: Some(s2), f_borderRadius: Some(s3), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3]), ..Default::default() }; std::rc::Rc::new(r) });
-    t_field_9 = Some({ let s0 = (if (truthy(&*v_hideInput)) { obj_lit(vec![("padding", crate::lit!("10px 10px 0 10px"))]) } else { obj(vec![]) }); let s1 = (match &t_field_8 { Some(r) => r.to_v(), None => g_field_8.clone() }); let s2 = obj_lit(vec![("display", (if (truthy(&*v_hideInput)) { crate::lit!("none") } else { crate::lit!("block") }))]); let mut r: R_BlockColorBlock_BodyCardInput = R_BlockColorBlock_BodyCardInput { f_body: Some(s0), f_card: Some(s1), f_input: Some(s2), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2]), ..Default::default() }; std::rc::Rc::new(r) });
-    t_styles = Some({ let s0 = (match &t_field_9 { Some(r) => r.to_v(), None => g_field_9.clone() }); let mut r: R_BlockColorBlock_Default = R_BlockColorBlock_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_field_8 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = n(6.0_f64); let s2 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s3 = member_lit(&*v_shape, "borderRadius")?; let mut r: R_BlockColorBlock_BackgroundMarginTopBoxShadow = R_BlockColorBlock_BackgroundMarginTopBoxShadow { f_background: Some(s0), f_marginTop: Some(s1), f_boxShadow: Some(s2), f_borderRadius: Some(s3), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3]), view: Default::default() }; std::rc::Rc::new(r) });
+    t_field_9 = Some({ let s0 = (if (truthy(&*v_hideInput)) { obj_lit(vec![("padding", crate::lit!("10px 10px 0 10px"))]) } else { obj(vec![]) }); let s1 = (match &t_field_8 { Some(r) => r.to_v(), None => g_field_8.clone() }); let s2 = obj_lit(vec![("display", (if (truthy(&*v_hideInput)) { crate::lit!("none") } else { crate::lit!("block") }))]); let mut r: R_BlockColorBlock_BodyCardInput = R_BlockColorBlock_BodyCardInput { f_body: Some(s0), f_card: Some(s1), f_input: Some(s2), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2]), view: Default::default() }; std::rc::Rc::new(r) });
+    t_styles = Some({ let s0 = (match &t_field_9 { Some(r) => r.to_v(), None => g_field_9.clone() }); let mut r: R_BlockColorBlock_Default = R_BlockColorBlock_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_t_10 = crate::rt::Lv::of(member_lit(&*v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_10)) { v_t_10.clone() } else { obj(vec![]) }));
     let mut v_r_11 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), member_lit(&*v_props, "schema")?, V::Undef])?);
     let mut v_port_12 = crate::rt::Lv::of(adapters::color_port("react-color.value.BlockPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() })), ("ColorPicker", v_port_12.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorBlock (packages/material-color/src/Block/Block.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Block/Block.tsx:7#ColorBlock
@@ -4216,7 +4226,7 @@ pub fn t_Block_ColorBlock(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (js.objectRest)","calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["restrictColors_restrictColors changes its pickerProps (pickerProps)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["react-color.value.BlockPicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["restrictColors_restrictColors","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":622,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"hideInput":["arg_0"],"port_3":["*","arg_0"],"props":["*","arg_0"],"port_4":["*"],"check_5":["*"],"part_6":["*"],"palette":["*"],"part_7":["*"],"shape":["*"],"field_8":["*"],"field_9":["*","arg_0"],"styles":["*","arg_0"],"t_10":["*","arg_0"],"pickerProps":["*","arg_0"],"r_11":["*","arg_0"],"port_12":[],"port_13":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_Block_ColorBlock(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_Block_ColorBlock(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -4240,8 +4250,6 @@ pub fn p_Block_ColorBlock(bound: &[V], args: &[V]) -> R {
     let mut v_r_11 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), member_lit(&*v_props, "schema")?, V::Undef])?);
     let mut v_port_12 = crate::rt::Lv::of(adapters::color_port("react-color.value.BlockPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", v_styles.clone()), ("ColorPicker", v_port_12.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Circle_ColorCircle (&V) -> R (typed regions)
@@ -4268,13 +4276,11 @@ pub fn t_Circle_ColorCircle(bound: &[V], a_0: &V) -> R {
     let mut v_port_5 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_6 = crate::rt::Lv::of(destructure(&*v_port_5, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_5, "palette")?));
-    t_pickerProps = Some({ let s0 = v_circleSpacing.clone(); let s1 = v_circleSize.clone(); let mut r: R_CircleColorCircle_CircleSpacingCircleSize = R_CircleColorCircle_CircleSpacingCircleSize { f_circleSpacing: Some(s0), f_circleSize: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_pickerProps = Some({ let s0 = v_circleSpacing.clone(); let s1 = v_circleSize.clone(); let mut r: R_CircleColorCircle_CircleSpacingCircleSize = R_CircleColorCircle_CircleSpacingCircleSize { f_circleSpacing: Some(s0), f_circleSize: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_r_8 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[(match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }), member_lit(&*v_props, "schema")?, V::Undef])?);
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CirclePicker", &[], "")?);
-    { let x = t_Circle_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircle_PaletteCircleSpacing = R_CircleColorCircle_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_10 = Some(r); } None => { t_r_10 = None; *g_r_10 = x; } } }
+    { let x = t_Circle_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircle_PaletteCircleSpacing = R_CircleColorCircle_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_10 = Some(r); } None => { t_r_10 = None; *g_r_10 = x; } } }
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", (match &t_r_10 { Some(r) => r.to_v(), None => g_r_10.clone() })), ("pickerProps", (match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorCircle (packages/material-color/src/Circle/Circle.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Circle/Circle.tsx:29#ColorCircle
@@ -4283,7 +4289,7 @@ pub fn t_Circle_ColorCircle(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (js.objectRest)","calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["react-color.value.CirclePicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["restrictColors_restrictColors","Circle_styles","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":627,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"circleSpacing":["arg_0"],"part_3":["arg_0"],"circleSize":["arg_0"],"port_4":["*","arg_0"],"props":["*","arg_0"],"port_5":["*"],"check_6":["*"],"part_7":["*"],"palette":["*"],"pickerProps":["arg_0"],"r_8":["*","arg_0"],"port_9":[],"r_10":["*","arg_0"],"port_11":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_Circle_ColorCircle(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_Circle_ColorCircle(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -4309,8 +4315,6 @@ pub fn p_Circle_ColorCircle(bound: &[V], args: &[V]) -> R {
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CirclePicker", &[], "")?);
     let mut v_r_10 = crate::rt::Lv::of(p_Circle_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("circleSpacing", v_circleSpacing.clone())])])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", v_r_10.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Circle_ColorCircleStatic (&V) -> R (typed regions)
@@ -4337,13 +4341,11 @@ pub fn t_Circle_ColorCircleStatic(bound: &[V], a_0: &V) -> R {
     let mut v_port_5 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_6 = crate::rt::Lv::of(destructure(&*v_port_5, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_5, "palette")?));
-    t_pickerProps = Some({ let s0 = v_circleSpacing.clone(); let mut r: R_CircleColorCircleStatic_CircleSpacing = R_CircleColorCircleStatic_CircleSpacing { f_circleSpacing: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_pickerProps = Some({ let s0 = v_circleSpacing.clone(); let mut r: R_CircleColorCircleStatic_CircleSpacing = R_CircleColorCircleStatic_CircleSpacing { f_circleSpacing: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_r_8 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[(match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }), member_lit(&*v_props, "schema")?, V::Undef])?);
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CirclePicker", &[], "")?);
-    { let x = t_Circle_stylesStatic(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircleStatic_PaletteCircleSpacing = R_CircleColorCircleStatic_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_10 = Some(r); } None => { t_r_10 = None; *g_r_10 = x; } } }
+    { let x = t_Circle_stylesStatic(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircleStatic_PaletteCircleSpacing = R_CircleColorCircleStatic_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_10 = Some(r); } None => { t_r_10 = None; *g_r_10 = x; } } }
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", (match &t_r_10 { Some(r) => r.to_v(), None => g_r_10.clone() })), ("pickerProps", obj_lit(vec![("width", crate::lit!("100%")), ("circleSize", v_circleSize.clone())]))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorCircleStatic (packages/material-color/src/Circle/Circle.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Circle/Circle.tsx:56#ColorCircleStatic
@@ -4352,7 +4354,7 @@ pub fn t_Circle_ColorCircleStatic(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (js.objectRest)","calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)"],"shared":["changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":["calls schema.getIn, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["react-color.value.CirclePicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)"],"calls":["restrictColors_restrictColors","Circle_stylesStatic","ColorStaticBase_ColorStaticBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":65,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"circleSpacing":["arg_0"],"part_3":["arg_0"],"circleSize":["arg_0"],"port_4":["*","arg_0"],"props":["*","arg_0"],"port_5":["*"],"check_6":["*"],"part_7":["*"],"palette":["*"],"pickerProps":["arg_0"],"r_8":["*","arg_0"],"port_9":[],"r_10":["*","arg_0"],"port_11":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_Circle_ColorCircleStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_Circle_ColorCircleStatic(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -4378,15 +4380,13 @@ pub fn p_Circle_ColorCircleStatic(bound: &[V], args: &[V]) -> R {
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CirclePicker", &[], "")?);
     let mut v_r_10 = crate::rt::Lv::of(p_Circle_stylesStatic(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("circleSpacing", v_circleSpacing.clone())])])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", v_r_10.clone()), ("pickerProps", obj_lit(vec![("width", crate::lit!("100%")), ("circleSize", v_circleSize.clone())]))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Color_Color (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Color_Color (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Color_Color(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Color_Color(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Color_Color(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_r_5: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_5 = crate::rt::Lv::undef();
@@ -4396,8 +4396,6 @@ pub fn t_Color_Color(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPicke
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     { let x = p_Color_chromeStyles(&[], &[v_palette.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_4.clone()), ("styles", (match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// Color (packages/material-color/src/Color/Color.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Color/Color.tsx:9#Color
@@ -4406,8 +4404,8 @@ pub fn t_Color_Color(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPicke
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.ChromePicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["Color_chromeStyles","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":598,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"port_4":[],"r_5":["*"],"port_6":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Color_Color(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Color_Color(bound, &a_0);
         }
     }
@@ -4418,15 +4416,13 @@ pub fn p_Color_Color(bound: &[V], args: &[V]) -> R {
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     let mut v_r_5 = crate::rt::Lv::of(p_Color_chromeStyles(&[], &[v_palette.clone()])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_4.clone()), ("styles", v_r_5.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Color_ColorDialog (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Color_ColorDialog (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Color_ColorDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Color_ColorDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Color_ColorDialog(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_r_5: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_5 = crate::rt::Lv::undef();
@@ -4436,8 +4432,6 @@ pub fn t_Color_ColorDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Colo
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     { let x = p_Color_stylesDialog(&[], &[v_palette.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogBase, vec![], "ColorDialogBase"), 2209869151, t_ColorDialogBase_ColorDialogBase as usize), p_ColorDialogBase_ColorDialogBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_4.clone()), ("styles", (match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorDialog (packages/material-color/src/Color/Color.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Color/Color.tsx:33#ColorDialog
@@ -4446,8 +4440,8 @@ pub fn t_Color_ColorDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Colo
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.ChromePicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["Color_stylesDialog","ColorDialogBase_ColorDialogBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":620,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"port_4":[],"r_5":["*"],"port_6":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Color_ColorDialog(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Color_ColorDialog(bound, &a_0);
         }
     }
@@ -4458,15 +4452,13 @@ pub fn p_Color_ColorDialog(bound: &[V], args: &[V]) -> R {
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     let mut v_r_5 = crate::rt::Lv::of(p_Color_stylesDialog(&[], &[v_palette.clone()])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogBase, vec![], "ColorDialogBase"), 2209869151, t_ColorDialogBase_ColorDialogBase as usize), p_ColorDialogBase_ColorDialogBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_4.clone()), ("styles", v_r_5.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Color_ColorStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Color_ColorStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Color_ColorStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Color_ColorStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Color_ColorStatic(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_r_5: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_5 = crate::rt::Lv::undef();
@@ -4476,8 +4468,6 @@ pub fn t_Color_ColorStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Colo
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     { let x = p_Color_stylesStatic(&[], &[v_palette.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_4.clone()), ("styles", (match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorStatic (packages/material-color/src/Color/Color.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Color/Color.tsx:47#ColorStatic
@@ -4486,8 +4476,8 @@ pub fn t_Color_ColorStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Colo
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)"],"shared":["changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":["calls schema.getIn, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.ChromePicker makes a new value (by its name)"],"calls":["Color_stylesStatic","ColorStaticBase_ColorStaticBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":35,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"port_4":[],"r_5":["*"],"port_6":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Color_ColorStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Color_ColorStatic(bound, &a_0);
         }
     }
@@ -4498,35 +4488,30 @@ pub fn p_Color_ColorStatic(bound: &[V], args: &[V]) -> R {
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.ChromePicker", &[], "")?);
     let mut v_r_5 = crate::rt::Lv::of(p_Color_stylesStatic(&[], &[v_palette.clone()])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_4.clone()), ("styles", v_r_5.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Compact_ColorCompact (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Compact_ColorCompact (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Compact_ColorCompact(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Compact_ColorCompact(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Compact_ColorCompact(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
+    let v_props: &V = a_0;
     let mut v_key_6 = crate::rt::Lv::undef();
     let mut v_port_8 = crate::rt::Lv::undef();
-    let mut t_styles: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
+    let mut t_styles: Option<std::rc::Rc<R_CompactColorCompact_Default>> = None;
     let mut g_styles = crate::rt::Lv::undef();
     let mut v_port_1 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_2 = crate::rt::Lv::of(destructure(&*v_port_1, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
-    t_styles = Some({ let s0 = obj_lit(vec![("compact", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
-    let mut v_t_4 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    t_styles = Some({ let s0 = obj_lit(vec![("compact", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]))]); let mut r: R_CompactColorCompact_Default = R_CompactColorCompact_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
+    let mut v_t_4 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_4)) { v_t_4.clone() } else { obj(vec![]) }));
-    if (truthy(&(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
+    if (truthy(&(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
         crate::rt::put_v(&mut *v_key_6, crate::lit!("colors"));
-        crate::rt::put_v(&mut *v_port_8, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
+        crate::rt::put_v(&mut *v_port_8, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
         let _ = put(&*v_pickerProps, &*v_key_6, v_port_8.clone()).map(|_| V::Null)?;
     }
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CompactPicker", &[], "")?);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() })), ("ColorPicker", v_port_9.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() })), ("ColorPicker", v_port_9.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorCompact (packages/material-color/src/Compact/Compact.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Compact/Compact.tsx:7#ColorCompact
@@ -4535,9 +4520,9 @@ pub fn t_Compact_ColorCompact(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_C
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["changes pickerProps, which it didn't make (sets key_6)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["immutable's values never change in place (library-map pair: persistent)","react-color.value.CompactPicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":603,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"styles":["*"],"t_4":["props"],"pickerProps":["props"],"port_5":["props"],"key_6":["props"],"port_7":["props"],"port_8":["props"],"port_9":[],"port_10":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Compact_ColorCompact(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Compact_ColorCompact(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Compact_ColorCompact(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -4556,22 +4541,18 @@ pub fn p_Compact_ColorCompact(bound: &[V], args: &[V]) -> R {
     }
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.CompactPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("styles", v_styles.clone()), ("ColorPicker", v_port_9.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Hue_ColorHue (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Hue_ColorHue (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Hue_ColorHue(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Hue_ColorHue(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Hue_ColorHue(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_styles: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_styles = crate::rt::Lv::undef();
-    t_styles = Some({ let s0 = obj_lit(vec![("picker", obj_lit(vec![("width", crate::lit!("100%"))]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Hue_WrappedHuePicker, vec![], "WrappedHuePicker"), 2322239162, t_Hue_WrappedHuePicker as usize), p_Hue_WrappedHuePicker as ProcFn)), ("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    t_styles = Some({ let s0 = obj_lit(vec![("picker", obj_lit(vec![("width", crate::lit!("100%"))]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Hue_WrappedHuePicker, vec![], "WrappedHuePicker"), 2209869151, t_Hue_WrappedHuePicker as usize), p_Hue_WrappedHuePicker as ProcFn)), ("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() }))])?], "")?));
 }
 /// ColorHue (packages/material-color/src/Hue/Hue.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Hue/Hue.tsx:12#ColorHue
@@ -4580,34 +4561,30 @@ pub fn t_Hue_ColorHue(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPick
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":595,"acts":true,"from":{"styles":[],"port_1":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Hue_ColorHue(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Hue_ColorHue(bound, &a_0);
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
     let mut v_styles = crate::rt::Lv::of(obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("width", crate::lit!("100%"))]))]))]));
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Hue_WrappedHuePicker, vec![], "WrappedHuePicker"), 2322239162, t_Hue_WrappedHuePicker as usize), p_Hue_WrappedHuePicker as ProcFn)), ("styles", v_styles.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", declared_value(crate::rt::with_typed(proc_value(p_Hue_WrappedHuePicker, vec![], "WrappedHuePicker"), 2209869151, t_Hue_WrappedHuePicker as usize), p_Hue_WrappedHuePicker as ProcFn)), ("styles", v_styles.clone())])?], "")?));
 }
 
-/// typed entry of Material_ColorMaterial (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Material_ColorMaterial (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Material_ColorMaterial(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Material_ColorMaterial(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Material_ColorMaterial(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_styles: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_styles = crate::rt::Lv::undef();
     let mut v_port_1 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_2 = crate::rt::Lv::of(destructure(&*v_port_1, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
-    t_styles = Some({ let s0 = obj_lit(vec![("material", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("width", n(160.0_f64)), ("height", n(130.0_f64))]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_styles = Some({ let s0 = obj_lit(vec![("material", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("width", n(160.0_f64)), ("height", n(130.0_f64))]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.MaterialPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_4.clone()), ("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorMaterial (packages/material-color/src/Material/Material.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Material/Material.tsx:6#ColorMaterial
@@ -4616,8 +4593,8 @@ pub fn t_Material_ColorMaterial(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.MaterialPicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":597,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"styles":["*"],"port_4":[],"port_5":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Material_ColorMaterial(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Material_ColorMaterial(bound, &a_0);
         }
     }
@@ -4628,62 +4605,8 @@ pub fn p_Material_ColorMaterial(bound: &[V], args: &[V]) -> R {
     let mut v_styles = crate::rt::Lv::of(obj_lit(vec![("default", obj_lit(vec![("material", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("width", n(160.0_f64)), ("height", n(130.0_f64))]))]))]));
     let mut v_port_4 = crate::rt::Lv::of(adapters::color_port("react-color.value.MaterialPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_4.clone()), ("styles", v_styles.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of mergeStyles_mergeStyles (&std::rc::Rc<R_Circlestyles_Default>, &V) -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_mergeStyles_mergeStyles(bound: &[V], a_0: &std::rc::Rc<R_Circlestyles_Default>, a_1: &V) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_mergeStyles_mergeStyles(bound, a_0, a_1)); }
-    let ao_typed_args = [a_0.to_v(), a_1.clone()];
-    let args: &[V] = &ao_typed_args;
-    let v_style = args.get(0).unwrap_or(&V::Undef);
-    let mut v_styles = arr(args.get(1..).map(|a| a.to_vec()).unwrap_or_default());
-    let mut v_styleB = crate::rt::Lv::undef();
-    let mut v_keys_2 = crate::rt::Lv::undef();
-    let mut v_i_3 = crate::rt::Lv::undef();
-    let mut v_variant = crate::rt::Lv::undef();
-    let mut v_keys_4 = crate::rt::Lv::undef();
-    let mut v_i_5 = crate::rt::Lv::undef();
-    let mut v_component = crate::rt::Lv::undef();
-    let mut v_componentStyleB = crate::rt::Lv::undef();
-    let mut v_t_6 = crate::rt::Lv::undef();
-    let mut v_componentStyleA = crate::rt::Lv::undef();
-    let mut v_obj_7 = crate::rt::Lv::undef();
-    let mut v_base = crate::rt::Lv::of(merge_list(&[(*v_style).clone()])?);
-    let mut v_i_1 = crate::rt::Lv::of(n(1.0_f64));
-    while truthy(&compare("le", &*v_i_1, &count(&v_styles)?)?) {
-        crate::rt::put_v(&mut *v_styleB, at(&v_styles, &*v_i_1)?);
-        if !(truthy(&*v_styleB)) {
-        } else {
-            crate::rt::put_v(&mut *v_keys_2, keys_in(&*v_styleB)?);
-            crate::rt::put_v(&mut *v_i_3, n(1.0_f64));
-            while truthy(&compare("le", &*v_i_3, &count(&*v_keys_2)?)?) {
-                crate::rt::put_v(&mut *v_variant, at(&*v_keys_2, &*v_i_3)?);
-                if !(truthy(&member(&*v_base, &*v_variant)?)) {
-                    let _ = put(&*v_base, &*v_variant, obj(vec![])).map(|_| V::Null)?;
-                }
-                crate::rt::put_v(&mut *v_keys_4, keys_in(&member(&*v_styleB, &*v_variant)?)?);
-                crate::rt::put_v(&mut *v_i_5, n(1.0_f64));
-                while truthy(&compare("le", &*v_i_5, &count(&*v_keys_4)?)?) {
-                    crate::rt::put_v(&mut *v_component, at(&*v_keys_4, &*v_i_5)?);
-                    crate::rt::put_v(&mut *v_componentStyleB, member(&member(&*v_styleB, &*v_variant)?, &*v_component)?);
-                    crate::rt::put_v(&mut *v_t_6, member(&member(&*v_base, &*v_variant)?, &*v_component)?);
-                    crate::rt::put_v(&mut *v_componentStyleA, (if ((strict_eq(&*v_t_6, &V::Null)) || matches!(*v_t_6, V::Undef)) { obj(vec![]) } else { v_t_6.clone() }));
-                    crate::rt::put_v(&mut *v_obj_7, member(&*v_base, &*v_variant)?);
-                    let _ = put(&*v_obj_7, &*v_component, merge_list(&[v_componentStyleA.clone(), v_componentStyleB.clone()])?).map(|_| V::Null)?;
-                    *v_i_5 = add(&*v_i_5, &n(1.0_f64))?;
-                }
-                *v_i_3 = add(&*v_i_3, &n(1.0_f64))?;
-            }
-        }
-        *v_i_1 = add(&*v_i_1, &n(1.0_f64))?;
-    }
-    return Ok(v_base.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// mergeStyles (packages/material-color/src/mergeStyles/mergeStyles.ts)
 /// @origin @ui-schema/material-color@0.0.0/mergeStyles/mergeStyles.ts:3#mergeStyles
 /// @construct
@@ -4734,33 +4657,28 @@ pub fn p_mergeStyles_mergeStyles(bound: &[V], args: &[V]) -> R {
         *v_i_1 = add(&*v_i_1, &n(1.0_f64))?;
     }
     return Ok(v_base.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Sketch_ColorSketch (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Sketch_ColorSketch (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Sketch_ColorSketch(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Sketch_ColorSketch(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Sketch_ColorSketch(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
+    let v_props: &V = a_0;
     let mut v_key_4 = crate::rt::Lv::undef();
     let mut v_port_6 = crate::rt::Lv::undef();
     let mut t_r_7: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_7 = crate::rt::Lv::undef();
     let mut v_theme = crate::rt::Lv::of((adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?));
-    let mut v_t_2 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    let mut v_t_2 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_2)) { v_t_2.clone() } else { obj(vec![]) }));
-    if (truthy(&(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
+    if (truthy(&(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
         crate::rt::put_v(&mut *v_key_4, crate::lit!("presetColors"));
-        crate::rt::put_v(&mut *v_port_6, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
+        crate::rt::put_v(&mut *v_port_6, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
         let _ = put(&*v_pickerProps, &*v_key_4, v_port_6.clone()).map(|_| V::Null)?;
     }
     { let x = p_Sketch_styles(&[], &[v_theme.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_7 = Some(r); } None => { t_r_7 = None; *g_r_7 = x; } } }
     let mut v_port_8 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("styles", (match &t_r_7 { Some(r) => r.to_v(), None => g_r_7.clone() })), ("ColorPicker", v_port_8.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_r_7 { Some(r) => r.to_v(), None => g_r_7.clone() })), ("ColorPicker", v_port_8.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorSketch (packages/material-color/src/Sketch/Sketch.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Sketch/Sketch.tsx:21#ColorSketch
@@ -4769,9 +4687,9 @@ pub fn t_Sketch_ColorSketch(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Col
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["changes pickerProps, which it didn't make (sets key_4)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls a function value","calls schema.getIn, whose code the model can't see","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["immutable's values never change in place (library-map pair: persistent)","react-color.value.SketchPicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["Sketch_styles","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":607,"acts":true,"from":{"port_1":["*"],"theme":["*"],"t_2":["props"],"pickerProps":["props"],"port_3":["props"],"key_4":["props"],"port_5":["props"],"port_6":["props"],"r_7":["*"],"port_8":[],"port_9":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Sketch_ColorSketch(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Sketch_ColorSketch(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Sketch_ColorSketch(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -4788,33 +4706,28 @@ pub fn p_Sketch_ColorSketch(bound: &[V], args: &[V]) -> R {
     let mut v_r_7 = crate::rt::Lv::of(p_Sketch_styles(&[], &[v_theme.clone()])?);
     let mut v_port_8 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("styles", v_r_7.clone()), ("ColorPicker", v_port_8.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Sketch_ColorSketchDialog (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Sketch_ColorSketchDialog (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Sketch_ColorSketchDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Sketch_ColorSketchDialog(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Sketch_ColorSketchDialog(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
+    let v_props: &V = a_0;
     let mut v_key_4 = crate::rt::Lv::undef();
     let mut v_port_6 = crate::rt::Lv::undef();
     let mut t_r_8: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_8 = crate::rt::Lv::undef();
     let mut v_theme = crate::rt::Lv::of((adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?));
-    let mut v_t_2 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    let mut v_t_2 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_2)) { v_t_2.clone() } else { obj(vec![]) }));
-    if (truthy(&(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
+    if (truthy(&(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?))) {
         crate::rt::put_v(&mut *v_key_4, crate::lit!("presetColors"));
-        crate::rt::put_v(&mut *v_port_6, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
+        crate::rt::put_v(&mut *v_port_6, adapters::lib_method("immutable.toArray", &[(adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema.getIn")?)], "")?);
         let _ = put(&*v_pickerProps, &*v_key_4, v_port_6.clone()).map(|_| V::Null)?;
     }
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
     { let x = p_Sketch_stylesDialog(&[], &[v_theme.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_8 = Some(r); } None => { t_r_8 = None; *g_r_8 = x; } } }
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogBase, vec![], "ColorDialogBase"), 2209869151, t_ColorDialogBase_ColorDialogBase as usize), p_ColorDialogBase_ColorDialogBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_7.clone()), ("styles", (match &t_r_8 { Some(r) => r.to_v(), None => g_r_8.clone() })), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogBase, vec![], "ColorDialogBase"), 2209869151, t_ColorDialogBase_ColorDialogBase as usize), p_ColorDialogBase_ColorDialogBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_7.clone()), ("styles", (match &t_r_8 { Some(r) => r.to_v(), None => g_r_8.clone() })), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorSketchDialog (packages/material-color/src/Sketch/Sketch.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Sketch/Sketch.tsx:44#ColorSketchDialog
@@ -4823,9 +4736,9 @@ pub fn t_Sketch_ColorSketchDialog(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["changes pickerProps, which it didn't make (sets key_4)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["immutable's values never change in place (library-map pair: persistent)","react-color.value.SketchPicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["Sketch_stylesDialog","ColorDialogBase_ColorDialogBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":630,"acts":true,"from":{"port_1":["*"],"theme":["*"],"t_2":["props"],"pickerProps":["props"],"port_3":["props"],"key_4":["props"],"port_5":["props"],"port_6":["props"],"port_7":[],"r_8":["*"],"port_9":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Sketch_ColorSketchDialog(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Sketch_ColorSketchDialog(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Sketch_ColorSketchDialog(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -4842,16 +4755,13 @@ pub fn p_Sketch_ColorSketchDialog(bound: &[V], args: &[V]) -> R {
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
     let mut v_r_8 = crate::rt::Lv::of(p_Sketch_stylesDialog(&[], &[v_theme.clone()])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorDialogBase_ColorDialogBase, vec![], "ColorDialogBase"), 2209869151, t_ColorDialogBase_ColorDialogBase as usize), p_ColorDialogBase_ColorDialogBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_7.clone()), ("styles", v_r_8.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Sketch_ColorSketchStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Sketch_ColorSketchStatic (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Sketch_ColorSketchStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Sketch_ColorSketchStatic(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Sketch_ColorSketchStatic(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
+    let v_props: &V = a_0;
     let mut v_opt_4 = crate::rt::Lv::undef();
     let mut v_key_5 = crate::rt::Lv::undef();
     let mut v_opt_7 = crate::rt::Lv::undef();
@@ -4859,28 +4769,26 @@ pub fn t_Sketch_ColorSketchStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
     let mut t_r_10: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_10 = crate::rt::Lv::undef();
     let mut v_theme = crate::rt::Lv::of((adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?));
-    let mut v_t_2 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    let mut v_t_2 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_2)) { v_t_2.clone() } else { obj(vec![]) }));
-    if ((strict_eq(&(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), &V::Null)) || matches!((match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), V::Undef)) {
+    if ((strict_eq(&member_lit(&v_props, "schema")?, &V::Null)) || matches!(member_lit(&v_props, "schema")?, V::Undef)) {
         crate::rt::put_v(&mut *v_opt_4, V::Undef);
     } else {
-        crate::rt::put_v(&mut *v_opt_4, (adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema?.getIn")?));
+        crate::rt::put_v(&mut *v_opt_4, (adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema?.getIn")?));
     }
     if (truthy(&*v_opt_4)) {
         crate::rt::put_v(&mut *v_key_5, crate::lit!("presetColors"));
-        if ((strict_eq(&(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), &V::Null)) || matches!((match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), V::Undef)) {
+        if ((strict_eq(&member_lit(&v_props, "schema")?, &V::Null)) || matches!(member_lit(&v_props, "schema")?, V::Undef)) {
             crate::rt::put_v(&mut *v_opt_7, V::Undef);
         } else {
-            crate::rt::put_v(&mut *v_opt_7, (adapters::lib_method("immutable.getIn", &[(match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema?.getIn")?));
+            crate::rt::put_v(&mut *v_opt_7, (adapters::lib_method("immutable.getIn", &[member_lit(&v_props, "schema")?, arr(vec![crate::lit!("view"), crate::lit!("colors")])], "props.schema?.getIn")?));
         }
         crate::rt::put_v(&mut *v_port_8, adapters::lib_method("immutable.toArray", &[v_opt_7.clone()], "")?);
         let _ = put(&*v_pickerProps, &*v_key_5, v_port_8.clone()).map(|_| V::Null)?;
     }
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
     { let x = p_Sketch_stylesStatic(&[], &[v_theme.clone()])?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_10 = Some(r); } None => { t_r_10 = None; *g_r_10 = x; } } }
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_9.clone()), ("styles", (match &t_r_10 { Some(r) => r.to_v(), None => g_r_10.clone() })), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[v_props.clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", (match &t_r_10 { Some(r) => r.to_v(), None => g_r_10.clone() })), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorSketchStatic (packages/material-color/src/Sketch/Sketch.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Sketch/Sketch.tsx:70#ColorSketchStatic
@@ -4889,9 +4797,9 @@ pub fn t_Sketch_ColorSketchStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)"],"shared":["changes pickerProps, which it didn't make (sets key_5)","changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":["calls schema.getIn, whose code the model can't see","calls a function value"],"changes":[],"reads":["props"],"assumed":["immutable's values never change in place (library-map pair: persistent)","react-color.value.SketchPicker makes a new value (by its name)"],"calls":["Sketch_stylesStatic","ColorStaticBase_ColorStaticBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":51,"acts":true,"from":{"port_1":["*"],"theme":["*"],"t_2":["props"],"pickerProps":["props"],"opt_4":["props"],"port_3":["props"],"key_5":["props"],"opt_7":["props"],"port_6":["props"],"port_8":["props"],"port_9":[],"r_10":["*"],"port_11":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Sketch_ColorSketchStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Sketch_ColorSketchStatic(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Sketch_ColorSketchStatic(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -4920,15 +4828,13 @@ pub fn p_Sketch_ColorSketchStatic(bound: &[V], args: &[V]) -> R {
     let mut v_port_9 = crate::rt::Lv::of(adapters::color_port("react-color.value.SketchPicker", &[], "")?);
     let mut v_r_10 = crate::rt::Lv::of(p_Sketch_stylesStatic(&[], &[v_theme.clone()])?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_9.clone()), ("styles", v_r_10.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Slider_ColorSlider (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Slider_ColorSlider (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Slider_ColorSlider(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Slider_ColorSlider(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Slider_ColorSlider(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_field_6: Option<std::rc::Rc<R_SliderColorSlider_BackgroundBoxShadowWidth>> = None;
     let mut g_field_6 = crate::rt::Lv::undef();
@@ -4939,12 +4845,10 @@ pub fn t_Slider_ColorSlider(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Col
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
     let mut v_spacing = crate::rt::Lv::of((member_lit(&*v_port_1, "spacing")?));
     let mut v_called_5 = crate::rt::Lv::of(call_text(&*v_spacing, &[n(2.0_f64)], "spacing")?);
-    t_field_6 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s2 = n(300.0_f64); let s3 = v_called_5.clone(); let mut r: R_SliderColorSlider_BackgroundBoxShadowWidth = R_SliderColorSlider_BackgroundBoxShadowWidth { f_background: Some(s0), f_boxShadow: Some(s1), f_width: Some(s2), f_padding: Some(s3), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3]), ..Default::default() }; std::rc::Rc::new(r) });
-    t_styles = Some({ let s0 = obj_lit(vec![("wrap", (match &t_field_6 { Some(r) => r.to_v(), None => g_field_6.clone() }))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_field_6 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s2 = n(300.0_f64); let s3 = v_called_5.clone(); let mut r: R_SliderColorSlider_BackgroundBoxShadowWidth = R_SliderColorSlider_BackgroundBoxShadowWidth { f_background: Some(s0), f_boxShadow: Some(s1), f_width: Some(s2), f_padding: Some(s3), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3]), view: Default::default() }; std::rc::Rc::new(r) });
+    t_styles = Some({ let s0 = obj_lit(vec![("wrap", (match &t_field_6 { Some(r) => r.to_v(), None => g_field_6.clone() }))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.SliderPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_7.clone()), ("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorSlider (packages/material-color/src/Slider/Slider.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Slider/Slider.tsx:7#ColorSlider
@@ -4953,8 +4857,8 @@ pub fn t_Slider_ColorSlider(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_Col
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls a function value","calls schema.getIn, whose code the model can't see","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.SliderPicker makes a new value (by its name)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":599,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"part_4":["*"],"spacing":["*"],"called_5":["*"],"field_6":["*"],"styles":["*"],"port_7":[],"port_8":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Slider_ColorSlider(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Slider_ColorSlider(bound, &a_0);
         }
     }
@@ -4967,15 +4871,13 @@ pub fn p_Slider_ColorSlider(bound: &[V], args: &[V]) -> R {
     let mut v_styles = crate::rt::Lv::of(obj_lit(vec![("default", obj_lit(vec![("wrap", (obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px")), ("width", n(300.0_f64)), ("padding", v_called_5.clone())])))]))]));
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.SliderPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_7.clone()), ("styles", v_styles.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Slider_ColorSliderStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Slider_ColorSliderStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Slider_ColorSliderStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Slider_ColorSliderStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Slider_ColorSliderStatic(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerScopesType>> = Some(a_0.clone());
     let mut g_props = crate::rt::Lv::undef();
     let mut t_styles: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_styles = crate::rt::Lv::undef();
@@ -4984,11 +4886,9 @@ pub fn t_Slider_ColorSliderStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
     let mut v_spacing = crate::rt::Lv::of((member_lit(&*v_port_1, "spacing")?));
     let mut v_called_5 = crate::rt::Lv::of(call_text(&*v_spacing, &[n(1.0_f64)], "spacing")?);
-    t_styles = Some({ let s0 = obj_lit(vec![("wrap", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", n(0.0_f64)), ("width", crate::lit!("100%")), ("padding", add(&*v_called_5, &crate::lit!(" 0 0 0"))?)]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_styles = Some({ let s0 = obj_lit(vec![("wrap", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", n(0.0_f64)), ("width", crate::lit!("100%")), ("padding", add(&*v_called_5, &crate::lit!(" 0 0 0"))?)]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.SliderPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("ColorPicker", v_port_6.clone()), ("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorSliderStatic (packages/material-color/src/Slider/Slider.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Slider/Slider.tsx:22#ColorSliderStatic
@@ -4997,8 +4897,8 @@ pub fn t_Slider_ColorSliderStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)"],"shared":[],"code":["calls a function value","calls schema.getIn, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.SliderPicker makes a new value (by its name)"],"calls":["ColorStaticBase_ColorStaticBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":18,"acts":false,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"part_4":["*"],"spacing":["*"],"called_5":["*"],"styles":["*"],"port_6":[],"port_7":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Slider_ColorSliderStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() {
+            let Some(a_0) = R_AlphaColorAlpha_ColorPickerScopesType::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Slider_ColorSliderStatic(bound, &a_0);
         }
     }
@@ -5011,29 +4911,24 @@ pub fn p_Slider_ColorSliderStatic(bound: &[V], args: &[V]) -> R {
     let mut v_styles = crate::rt::Lv::of(obj_lit(vec![("default", obj_lit(vec![("wrap", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", n(0.0_f64)), ("width", crate::lit!("100%")), ("padding", add(&*v_called_5, &crate::lit!(" 0 0 0"))?)]))]))]));
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.SliderPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("ColorPicker", v_port_6.clone()), ("styles", v_styles.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Swatches_ColorSwatches (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Swatches_ColorSwatches (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Swatches_ColorSwatches(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Swatches_ColorSwatches(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Swatches_ColorSwatches(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
-    let mut t_styles: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
+    let v_props: &V = a_0;
+    let mut t_styles: Option<std::rc::Rc<R_SwatchesColorSwatches_Default>> = None;
     let mut g_styles = crate::rt::Lv::undef();
     let mut v_port_1 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_2 = crate::rt::Lv::of(destructure(&*v_port_1, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
-    t_styles = Some({ let s0 = obj_lit(vec![("overflow", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]))]); let mut r: R_Circlestyles_Default = R_Circlestyles_Default { f_default: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
-    let mut v_t_4 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    t_styles = Some({ let s0 = obj_lit(vec![("overflow", obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]))]); let mut r: R_SwatchesColorSwatches_Default = R_SwatchesColorSwatches_Default { f_default: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
+    let mut v_t_4 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_4)) { v_t_4.clone() } else { obj(vec![]) }));
-    let mut v_r_5 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), (match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), V::Bool(true)])?);
+    let mut v_r_5 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), member_lit(&v_props, "schema")?, V::Bool(true)])?);
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.SwatchesPicker", &[], "")?);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() })), ("ColorPicker", v_port_6.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_styles { Some(r) => r.to_v(), None => g_styles.clone() })), ("ColorPicker", v_port_6.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorSwatches (packages/material-color/src/Swatches/Swatches.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Swatches/Swatches.tsx:7#ColorSwatches
@@ -5042,9 +4937,9 @@ pub fn t_Swatches_ColorSwatches(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["restrictColors_restrictColors changes its pickerProps (pickerProps)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.SwatchesPicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["restrictColors_restrictColors","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":616,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"styles":["*"],"t_4":["props"],"pickerProps":["props"],"r_5":["props"],"port_6":[],"port_7":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Swatches_ColorSwatches(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Swatches_ColorSwatches(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Swatches_ColorSwatches(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -5057,29 +4952,24 @@ pub fn p_Swatches_ColorSwatches(bound: &[V], args: &[V]) -> R {
     let mut v_r_5 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), member_lit(v_props, "schema")?, V::Bool(true)])?);
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.SwatchesPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("styles", v_styles.clone()), ("ColorPicker", v_port_6.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Twitter_ColorTwitter (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Twitter_ColorTwitter (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Twitter_ColorTwitter(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Twitter_ColorTwitter(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Twitter_ColorTwitter(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
+    let v_props: &V = a_0;
     let mut t_r_6: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_6 = crate::rt::Lv::undef();
     let mut v_port_1 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_2 = crate::rt::Lv::of(destructure(&*v_port_1, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
-    let mut v_t_4 = crate::rt::Lv::of((match &t_props { Some(r) => r.f_pickerProps.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "pickerProps")? }));
+    let mut v_t_4 = crate::rt::Lv::of(member_lit(&v_props, "pickerProps")?);
     let mut v_pickerProps = crate::rt::Lv::of((if (truthy(&*v_t_4)) { v_t_4.clone() } else { obj(vec![]) }));
-    let mut v_r_5 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), (match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), V::Undef])?);
-    { let x = t_Twitter_styles(&[], &{ let s0 = v_palette.clone(); let s1 = (match &t_props { Some(r) => r.f_value.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "value")? }); let mut r: R_TwitterColorTwitter_PaletteValue = R_TwitterColorTwitter_PaletteValue { f_palette: Some(s0), f_value: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_6 = Some(r); } None => { t_r_6 = None; *g_r_6 = x; } } }
+    let mut v_r_5 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[v_pickerProps.clone(), member_lit(&v_props, "schema")?, V::Undef])?);
+    { let x = t_Twitter_styles(&[], &{ let s0 = v_palette.clone(); let s1 = member_lit(&v_props, "value")?; let mut r: R_TwitterColorTwitter_PaletteValue = R_TwitterColorTwitter_PaletteValue { f_palette: Some(s0), f_value: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_6 = Some(r); } None => { t_r_6 = None; *g_r_6 = x; } } }
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.TwitterPicker", &[], "")?);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("styles", (match &t_r_6 { Some(r) => r.to_v(), None => g_r_6.clone() })), ("ColorPicker", v_port_7.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_r_6 { Some(r) => r.to_v(), None => g_r_6.clone() })), ("ColorPicker", v_port_7.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
 }
 /// ColorTwitter (packages/material-color/src/Twitter/Twitter.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Twitter/Twitter.tsx:38#ColorTwitter
@@ -5088,9 +4978,9 @@ pub fn t_Twitter_ColorTwitter(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_C
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (js.objectRest)","calls outside code (react.useRef)","calls outside code (react.useState)"],"shared":["restrictColors_restrictColors changes its pickerProps (pickerProps)","ds_material_src_Widgets_TextField_TextField_StringRenderer changes its arg_0 (argument 1) in ColorBase_ColorBase","changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls schema.getIn, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.TwitterPicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)","@mui/material/InputAdornment.value.InputAdornment makes a new value (by its name)","@mui/icons-material/Palette.value.Palette makes a new value (by its name)","react.value.Fragment makes a new value (by its name)","@mui/material/TextField.value.TextField makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["restrictColors_restrictColors","Twitter_styles","ColorBase_ColorBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":618,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"t_4":["props"],"pickerProps":["props"],"r_5":["props"],"r_6":["*","props"],"port_7":[],"port_8":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Twitter_ColorTwitter(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Twitter_ColorTwitter(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Twitter_ColorTwitter(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -5103,30 +4993,25 @@ pub fn p_Twitter_ColorTwitter(bound: &[V], args: &[V]) -> R {
     let mut v_r_6 = crate::rt::Lv::of(p_Twitter_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("value", member_lit(v_props, "value")?)])])?);
     let mut v_port_7 = crate::rt::Lv::of(adapters::color_port("react-color.value.TwitterPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorBase_ColorBase, vec![], "ColorBase"), 2209869151, t_ColorBase_ColorBase as usize), p_ColorBase_ColorBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("styles", v_r_6.clone()), ("ColorPicker", v_port_7.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Twitter_ColorTwitterStatic (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Twitter_ColorTwitterStatic (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Twitter_ColorTwitterStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Twitter_ColorTwitterStatic(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Twitter_ColorTwitterStatic(bound, a_0)); }
-    let mut t_props: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_props = crate::rt::Lv::undef();
-    let mut t_pickerProps: Option<std::rc::Rc<R_CompactColorCompact_Triangle>> = None;
+    let v_props: &V = a_0;
+    let mut t_pickerProps: Option<std::rc::Rc<R_TwitterColorTwitterStatic_Triangle>> = None;
     let mut g_pickerProps = crate::rt::Lv::undef();
     let mut t_r_5: Option<std::rc::Rc<R_Circlestyles_Default>> = None;
     let mut g_r_5 = crate::rt::Lv::undef();
     let mut v_port_1 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_2 = crate::rt::Lv::of(destructure(&*v_port_1, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_1, "palette")?));
-    t_pickerProps = Some({ let s0 = crate::lit!("hide"); let mut r: R_CompactColorCompact_Triangle = R_CompactColorCompact_Triangle { f_triangle: Some(s0), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), ..Default::default() }; std::rc::Rc::new(r) });
-    let mut v_r_4 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[(match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }), (match &t_props { Some(r) => r.get_dyn("schema"), None => member_lit(&*g_props, "schema")? }), V::Undef])?);
-    { let x = t_Twitter_stylesStatic(&[], &{ let s0 = v_palette.clone(); let s1 = (match &t_props { Some(r) => r.f_value.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_props, "value")? }); let mut r: R_TwitterColorTwitterStatic_PaletteValue = R_TwitterColorTwitterStatic_PaletteValue { f_palette: Some(s0), f_value: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
+    t_pickerProps = Some({ let s0 = crate::lit!("hide"); let mut r: R_TwitterColorTwitterStatic_Triangle = R_TwitterColorTwitterStatic_Triangle { f_triangle: Some(s0), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0]), view: Default::default() }; std::rc::Rc::new(r) });
+    let mut v_r_4 = crate::rt::Lv::of(p_restrictColors_restrictColors(&[], &[(match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }), member_lit(&v_props, "schema")?, V::Undef])?);
+    { let x = t_Twitter_stylesStatic(&[], &{ let s0 = v_palette.clone(); let s1 = member_lit(&v_props, "value")?; let mut r: R_TwitterColorTwitterStatic_PaletteValue = R_TwitterColorTwitterStatic_PaletteValue { f_palette: Some(s0), f_value: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.TwitterPicker", &[], "")?);
-    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(match &t_props { Some(r) => r.to_v(), None => g_props.clone() })], vec![("styles", (match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() })), ("ColorPicker", v_port_6.clone()), ("pickerProps", (match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }))])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
+    return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[v_props.clone()], vec![("styles", (match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() })), ("ColorPicker", v_port_6.clone()), ("pickerProps", (match &t_pickerProps { Some(r) => r.to_v(), None => g_pickerProps.clone() }))])?], "")?));
 }
 /// ColorTwitterStatic (packages/material-color/src/Twitter/Twitter.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Twitter/Twitter.tsx:66#ColorTwitterStatic
@@ -5135,9 +5020,9 @@ pub fn t_Twitter_ColorTwitterStatic(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorA
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)"],"shared":["changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":["calls schema.getIn, whose code the model can't see"],"changes":[],"reads":["props"],"assumed":["react-color.value.TwitterPicker makes a new value (by its name)","immutable's values never change in place (library-map pair: persistent)"],"calls":["restrictColors_restrictColors","Twitter_stylesStatic","ColorStaticBase_ColorStaticBase"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":56,"acts":true,"from":{"port_1":["*"],"check_2":["*"],"part_3":["*"],"palette":["*"],"pickerProps":[],"r_4":["props"],"r_5":["*","props"],"port_6":[],"port_7":["*","props"],"@answer":["*","props"]},"leaves":[]}
 pub fn p_Twitter_ColorTwitterStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Twitter_ColorTwitterStatic(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Twitter_ColorTwitterStatic(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_props = args.get(0).unwrap_or(&V::Undef);
@@ -5149,8 +5034,6 @@ pub fn p_Twitter_ColorTwitterStatic(bound: &[V], args: &[V]) -> R {
     let mut v_r_5 = crate::rt::Lv::of(p_Twitter_stylesStatic(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("value", member_lit(v_props, "value")?)])])?);
     let mut v_port_6 = crate::rt::Lv::of(adapters::color_port("react-color.value.TwitterPicker", &[], "")?);
     return Ok((adapters::port("framework.element", &[declared_value(crate::rt::with_typed(proc_value(p_ColorStaticBase_ColorStaticBase, vec![], "ColorStaticBase"), 2209869151, t_ColorStaticBase_ColorStaticBase as usize), p_ColorStaticBase_ColorStaticBase as ProcFn), merge_then(&[(*v_props).clone()], vec![("styles", v_r_5.clone()), ("ColorPicker", v_port_6.clone()), ("pickerProps", v_pickerProps.clone())])?], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of styleWrapper_styleWrapper (&V) -> R (typed regions)
@@ -5163,8 +5046,6 @@ pub fn t_styleWrapper_styleWrapper(bound: &[V], a_0: &V) -> R {
     let mut v_spacing = crate::rt::Lv::of((member_lit(v_arg_0, "spacing")?));
     let mut v_called_4 = crate::rt::Lv::of(call_text(&*v_spacing, &[n(2.0_f64)], "spacing")?);
     return Ok(obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px")), ("width", n(300.0_f64)), ("padding", v_called_4.clone())]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// styleWrapper (packages/material-color/src/styleWrapper/styleWrapper.tsx)
 /// @origin @ui-schema/material-color@0.0.0/styleWrapper/styleWrapper.tsx:4#styleWrapper
@@ -5173,7 +5054,7 @@ pub fn t_styleWrapper_styleWrapper(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":["calls a function value"],"changes":[],"reads":["arg_0"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":2,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"palette":["arg_0"],"part_3":["arg_0"],"spacing":["arg_0"],"called_4":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_styleWrapper_styleWrapper(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_styleWrapper_styleWrapper(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5184,25 +5065,20 @@ pub fn p_styleWrapper_styleWrapper(bound: &[V], args: &[V]) -> R {
     let mut v_spacing = crate::rt::Lv::of((member_lit(v_arg_0, "spacing")?));
     let mut v_called_4 = crate::rt::Lv::of(call_text(&*v_spacing, &[n(2.0_f64)], "spacing")?);
     return Ok(obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px")), ("width", n(300.0_f64)), ("padding", v_called_4.clone())]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Alpha_WrappedAlphaPicker (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Alpha_WrappedAlphaPicker (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Alpha_WrappedAlphaPicker(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Alpha_WrappedAlphaPicker(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Alpha_WrappedAlphaPicker(bound, a_0)); }
-    let mut t_p: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_p = crate::rt::Lv::undef();
-    let mut t_r_2: Option<std::rc::Rc<R_styleWrapperstyleWrapper_BoxShadowWidthBackground>> = None;
+    let v_p: &V = a_0;
+    let mut t_r_2: Option<std::rc::Rc<R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth>> = None;
     let mut g_r_2 = crate::rt::Lv::undef();
     let mut v_theme = crate::rt::Lv::of((adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?));
-    { let x = p_styleWrapper_styleWrapper(&[], &[v_theme.clone()])?; match R_styleWrapperstyleWrapper_BoxShadowWidthBackground::from_v(&x) { Some(r) => { t_r_2 = Some(r); } None => { t_r_2 = None; *g_r_2 = x; } } }
-    let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.AlphaPicker", &[], "")?), merge_then(&[(match &t_p { Some(r) => r.to_v(), None => g_p.clone() })], vec![("width", crate::lit!("100%"))])?], "")?);
+    { let x = p_styleWrapper_styleWrapper(&[], &[v_theme.clone()])?; match R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth::from_v(&x) { Some(r) => { t_r_2 = Some(r); } None => { t_r_2 = None; *g_r_2 = x; } } }
+    let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.AlphaPicker", &[], "")?), merge_then(&[v_p.clone()], vec![("width", crate::lit!("100%"))])?], "")?);
     let mut v_port_5 = crate::rt::Lv::of(adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("background", crate::lit!("#ffffff")), ("borderRadius", n(3.0_f64))]))], &[v_port_4.clone()], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", (match &t_r_2 { Some(r) => r.to_v(), None => g_r_2.clone() }))], &[v_port_5.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// WrappedAlphaPicker (packages/material-color/src/Alpha/Alpha.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Alpha/Alpha.tsx:7#WrappedAlphaPicker
@@ -5211,9 +5087,9 @@ pub fn t_Alpha_WrappedAlphaPicker(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlp
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)"],"shared":[],"code":["calls a function value"],"changes":[],"reads":["p"],"assumed":["react-color.value.AlphaPicker makes a new value (by its name)"],"calls":["styleWrapper_styleWrapper"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":9,"acts":false,"from":{"port_1":["*"],"theme":["*"],"r_2":["*"],"port_3":[],"port_4":["*","p"],"port_5":["*","p"],"port_6":["*","p"],"@answer":["*","p"]},"leaves":[]}
 pub fn p_Alpha_WrappedAlphaPicker(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Alpha_WrappedAlphaPicker(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Alpha_WrappedAlphaPicker(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_p = args.get(0).unwrap_or(&V::Undef);
@@ -5222,8 +5098,6 @@ pub fn p_Alpha_WrappedAlphaPicker(bound: &[V], args: &[V]) -> R {
     let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.AlphaPicker", &[], "")?), merge_then(&[(*v_p).clone()], vec![("width", crate::lit!("100%"))])?], "")?);
     let mut v_port_5 = crate::rt::Lv::of(adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("background", crate::lit!("#ffffff")), ("borderRadius", n(3.0_f64))]))], &[v_port_4.clone()], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", v_r_2.clone())], &[v_port_5.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of ColorBase_PickerPosition (&V) -> R (typed regions)
@@ -5235,8 +5109,6 @@ pub fn t_ColorBase_PickerPosition(bound: &[V], a_0: &V) -> R {
     let mut v_children = crate::rt::Lv::of((member_lit(v_arg_0, "children")?));
     let mut v_port_3 = crate::rt::Lv::of(adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("position", crate::lit!("absolute")), ("zIndex", n(2.0_f64))]))], &[v_children.clone()], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("position", crate::lit!("relative"))]))], &[v_port_3.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// PickerPosition (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:46#PickerPosition
@@ -5245,7 +5117,7 @@ pub fn t_ColorBase_PickerPosition(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)","calls outside code (framework.element)"],"shared":[],"code":[],"changes":[],"reads":["arg_0"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":3,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"children":["arg_0"],"port_3":["*","arg_0"],"port_4":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorBase_PickerPosition(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorBase_PickerPosition(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5255,8 +5127,6 @@ pub fn p_ColorBase_PickerPosition(bound: &[V], args: &[V]) -> R {
     let mut v_children = crate::rt::Lv::of((member_lit(v_arg_0, "children")?));
     let mut v_port_3 = crate::rt::Lv::of(adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("position", crate::lit!("absolute")), ("zIndex", n(2.0_f64))]))], &[v_children.clone()], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", obj_lit(vec![("position", crate::lit!("relative"))]))], &[v_port_3.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of ColorBase_ColorCloser (&V) -> R (typed regions)
@@ -5267,8 +5137,6 @@ pub fn t_ColorBase_ColorCloser(bound: &[V], a_0: &V) -> R {
     let mut v_check_1 = crate::rt::Lv::of(destructure(v_arg_0, &crate::lit!("setHasFocus"), &V::Null)?);
     let mut v_setHasFocus = crate::rt::Lv::of((member_lit(v_arg_0, "setHasFocus")?));
     return Ok((adapters::element(crate::lit!("button"), &[("style", obj_lit(vec![("position", crate::lit!("fixed")), ("width", crate::lit!("100%")), ("inset", n(0.0_f64)), ("border", n(0.0_f64)), ("zIndex", n(1.0_f64)), ("background", n(0.0_f64))])), ("aria-label", crate::lit!("Close Color Picker")), ("title", crate::lit!("Close Color Picker")), ("onClick", proc_value(p_ColorBase_ColorCloser_lambda_51, vec![v_setHasFocus.clone()], "")), ("onBlur", proc_value(p_ColorBase_ColorCloser_lambda_52, vec![v_setHasFocus.clone()], ""))], &[], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorCloser (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:36#ColorCloser
@@ -5277,7 +5145,7 @@ pub fn t_ColorBase_ColorCloser(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)"],"shared":[],"code":["calls a function value"],"changes":[],"reads":["arg_0"],"assumed":[],"calls":["ColorBase_ColorCloser_lambda_51"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":3,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"setHasFocus":["arg_0"],"port_3":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorBase_ColorCloser(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorBase_ColorCloser(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5286,23 +5154,8 @@ pub fn p_ColorBase_ColorCloser(bound: &[V], args: &[V]) -> R {
     let mut v_check_1 = crate::rt::Lv::of(destructure(v_arg_0, &crate::lit!("setHasFocus"), &V::Null)?);
     let mut v_setHasFocus = crate::rt::Lv::of((member_lit(v_arg_0, "setHasFocus")?));
     return Ok((adapters::element(crate::lit!("button"), &[("style", obj_lit(vec![("position", crate::lit!("fixed")), ("width", crate::lit!("100%")), ("inset", n(0.0_f64)), ("border", n(0.0_f64)), ("zIndex", n(1.0_f64)), ("background", n(0.0_f64))])), ("aria-label", crate::lit!("Close Color Picker")), ("title", crate::lit!("Close Color Picker")), ("onClick", proc_value(p_ColorBase_ColorCloser_lambda_51, vec![v_setHasFocus.clone()], "")), ("onBlur", proc_value(p_ColorBase_ColorCloser_lambda_52, vec![v_setHasFocus.clone()], ""))], &[], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorBase_ColorBase_lambda_7 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorBase_ColorBase_lambda_7(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorBase_ColorBase_lambda_7(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_setHasFocus = V::Undef;
-    let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
-    return Ok((call_text(&v_setHasFocus, &[V::Bool(true)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorBase_ColorBase_lambda_7 (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:90#ColorBase_ColorBase_lambda_7
 /// @p abstractTypes= {"params":{"setHasFocus":{"kind":"unknown"}},"result":{"kind":"void"},"answers":{"called_1":{"kind":"void"}}}
@@ -5313,38 +5166,8 @@ pub fn p_ColorBase_ColorBase_lambda_7(bound: &[V], args: &[V]) -> R {
     let mut ao_h_setHasFocus = V::Undef;
     let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
     return Ok((call_text(&v_setHasFocus, &[V::Bool(true)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorBase_ColorBase_lambda_8 (&V, &V) -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorBase_ColorBase_lambda_8(bound: &[V], a_0: &V, a_1: &V) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorBase_ColorBase_lambda_8(bound, a_0, a_1)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [a_0.clone(), a_1.clone(), V::Undef, V::Undef, V::Undef, V::Undef, V::Undef, V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let v_color: &V = (if bound.is_empty() { args.get(0) } else { args.get(0) }).unwrap_or(&ao_undef);
-    let v_e: &V = (if bound.is_empty() { args.get(1) } else { args.get(1) }).unwrap_or(&ao_undef);
-    let mut ao_h_setInputType = V::Undef;
-    let v_setInputType: &V = if bound.is_empty() { args.get(2).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setInputType) };
-    let mut ao_h_onChange = V::Undef;
-    let v_onChange: &V = if bound.is_empty() { args.get(3).unwrap_or(&ao_undef) } else { bound_lent(bound, 1, &mut ao_h_onChange) };
-    let mut ao_h_storeKeys = V::Undef;
-    let v_storeKeys: &V = if bound.is_empty() { args.get(4).unwrap_or(&ao_undef) } else { bound_lent(bound, 2, &mut ao_h_storeKeys) };
-    let mut ao_h_schema = V::Undef;
-    let v_schema: &V = if bound.is_empty() { args.get(5).unwrap_or(&ao_undef) } else { bound_lent(bound, 3, &mut ao_h_schema) };
-    let mut ao_h_required = V::Undef;
-    let v_required: &V = if bound.is_empty() { args.get(6).unwrap_or(&ao_undef) } else { bound_lent(bound, 4, &mut ao_h_required) };
-    let mut ao_h_format = V::Undef;
-    let v_format: &V = if bound.is_empty() { args.get(7).unwrap_or(&ao_undef) } else { bound_lent(bound, 5, &mut ao_h_format) };
-    let mut v_called_1 = crate::rt::Lv::of(call_text(&v_setInputType, &[(if (truthy(&v_e)) { member_lit(&v_e, "type")? } else { v_e.clone() })], "setInputType")?);
-    let mut v_r_3 = crate::rt::Lv::of(p_transformers_convertColor(&[], &[v_color.clone(), v_format.clone()])?);
-    let mut v_called_2 = crate::rt::Lv::of(call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("schema", v_schema.clone()), ("required", v_required.clone()), ("data", obj_lit(vec![("value", v_r_3.clone())]))])], "onChange")?);
-    return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorBase_ColorBase_lambda_8 (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:107#ColorBase_ColorBase_lambda_8
 /// @p abstractTypes= {"params":{"color":{"kind":"named","name":"ColorResult","module":"lib:react-color"},"e":{"kind":"named","name":"ChangeEvent","module":"lib:react","args":[{"kind":"dom","node":"element"}]},"setInputType":{"kind":"unknown"},"onChange":{"kind":"unknown"},"storeKeys":{"kind":"unknown"},"schema":{"kind":"unknown"},"required":{"kind":"unknown"},"format":{"kind":"unknown"}},"result":{"kind":"void"},"answers":{"called_1":{"kind":"void"},"called_2":{"kind":"void"}}}
@@ -5370,39 +5193,8 @@ pub fn p_ColorBase_ColorBase_lambda_8(bound: &[V], args: &[V]) -> R {
     let mut v_r_3 = crate::rt::Lv::of(p_transformers_convertColor(&[], &[v_color.clone(), v_format.clone()])?);
     let mut v_called_2 = crate::rt::Lv::of(call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("schema", v_schema.clone()), ("required", v_required.clone()), ("data", obj_lit(vec![("value", v_r_3.clone())]))])], "onChange")?);
     return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorBase_ColorBase_lambda_9 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorBase_ColorBase_lambda_9(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorBase_ColorBase_lambda_9(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef, V::Undef, V::Undef, V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_inputType = V::Undef;
-    let v_inputType: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_inputType) };
-    let mut ao_h_setInputType = V::Undef;
-    let v_setInputType: &V = if bound.is_empty() { args.get(1).unwrap_or(&ao_undef) } else { bound_lent(bound, 1, &mut ao_h_setInputType) };
-    let mut ao_h_refocus = V::Undef;
-    let v_refocus: &V = if bound.is_empty() { args.get(2).unwrap_or(&ao_undef) } else { bound_lent(bound, 2, &mut ao_h_refocus) };
-    let mut ao_h_inputRef = V::Undef;
-    let v_inputRef: &V = if bound.is_empty() { args.get(3).unwrap_or(&ao_undef) } else { bound_lent(bound, 3, &mut ao_h_inputRef) };
-    let mut v_called_2 = crate::rt::Lv::undef();
-    let mut v_type = crate::rt::Lv::of(v_inputType.clone());
-    let mut v_called_1 = crate::rt::Lv::of(call_text(&v_setInputType, &[crate::lit!("")], "setInputType")?);
-    if truthy(&{ let t = { let t = { let t = not(&V::Bool(truthy(&v_refocus))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_type, &crate::lit!("change"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_type, &crate::lit!("keydown"))) } }; if truthy(&t) { t } else { not(&V::Bool(truthy(&*v_type))) } }) {
-        return Ok(V::Undef);
-    } else {
-        if ((truthy(&v_inputRef)) && (truthy(&member_lit(&v_inputRef, "current")?))) {
-            crate::rt::put_v(&mut *v_called_2, method_call(&member_lit(&v_inputRef, "current")?, &crate::lit!("focus"), &[], false, false, "inputRef.current.focus")?);
-        }
-        return Ok(V::Undef);
-    }
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorBase_ColorBase_lambda_9 (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:118#ColorBase_ColorBase_lambda_9
 /// @p abstractTypes= {"params":{"inputType":{"kind":"unknown"},"setInputType":{"kind":"unknown"},"refocus":{"kind":"unknown"},"inputRef":{"kind":"unknown"}},"result":{"kind":"void"},"locals":{"type":{"kind":"text"}},"answers":{"called_1":{"kind":"void"},"called_2":{"kind":"void"}}}
@@ -5421,7 +5213,7 @@ pub fn p_ColorBase_ColorBase_lambda_9(bound: &[V], args: &[V]) -> R {
     let mut v_called_2 = crate::rt::Lv::undef();
     let mut v_type = crate::rt::Lv::of(v_inputType.clone());
     let mut v_called_1 = crate::rt::Lv::of(call_text(&v_setInputType, &[crate::lit!("")], "setInputType")?);
-    if truthy(&{ let t = { let t = { let t = not(&V::Bool(truthy(&v_refocus))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_type, &crate::lit!("change"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_type, &crate::lit!("keydown"))) } }; if truthy(&t) { t } else { not(&V::Bool(truthy(&*v_type))) } }) {
+    if truthy(&{ let t = { let t = { let t = not(&V::Bool(truthy(&v_refocus))); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_type, "change")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_type, "keydown")) } }; if truthy(&t) { t } else { not(&V::Bool(truthy(&*v_type))) } }) {
         return Ok(V::Undef);
     } else {
         if ((truthy(&v_inputRef)) && (truthy(&member_lit(&v_inputRef, "current")?))) {
@@ -5429,8 +5221,6 @@ pub fn p_ColorBase_ColorBase_lambda_9(bound: &[V], args: &[V]) -> R {
         }
         return Ok(V::Undef);
     }
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of ColorDialogBase_ColorDialogDialog (&V) -> R (typed regions)
@@ -5447,8 +5237,6 @@ pub fn t_ColorDialogBase_ColorDialogDialog(bound: &[V], a_0: &V) -> R {
     let mut v_port_7 = crate::rt::Lv::of(adapters::element(declared_value(proc_value(p_Translate_Translate, vec![], "Translate"), p_Translate_Translate as ProcFn), &[("text", crate::lit!("labels.ok"))], &[], "")?);
     let mut v_port_8 = crate::rt::Lv::of(adapters::element(v_port_6.clone(), &[("onClick", proc_value(p_ColorDialogBase_ColorDialogDialog_lambda_56, vec![v_setFocus.clone()], ""))], &[v_port_7.clone()], "")?);
     return Ok((adapters::element(v_port_5.clone(), &[("open", v_hasFocus.clone()), ("onClose", proc_value(p_ColorDialogBase_ColorDialogDialog_lambda_55, vec![v_setFocus.clone()], ""))], &[v_children.clone(), v_port_8.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// ColorDialogDialog (packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorDialogBase/ColorDialogBase.tsx:17#ColorDialogDialog
@@ -5457,7 +5245,7 @@ pub fn t_ColorDialogBase_ColorDialogDialog(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (react.useContext)","calls outside code (react.createContext)"],"shared":[],"code":["calls a function value"],"changes":[],"reads":["arg_0"],"assumed":["@mui/material/Dialog.value.Dialog makes a new value (by its name)","@mui/material/Button.value.Button makes a new value (by its name)"],"calls":["Translate_Translate","ColorDialogBase_ColorDialogDialog_lambda_56","ColorDialogBase_ColorDialogDialog_lambda_55"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":40,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"hasFocus":["arg_0"],"part_3":["arg_0"],"setFocus":["arg_0"],"part_4":["arg_0"],"children":["arg_0"],"port_5":[],"port_6":[],"port_7":["*"],"port_8":["*","arg_0"],"port_9":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_ColorDialogBase_ColorDialogDialog(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_ColorDialogBase_ColorDialogDialog(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5472,32 +5260,8 @@ pub fn p_ColorDialogBase_ColorDialogDialog(bound: &[V], args: &[V]) -> R {
     let mut v_port_7 = crate::rt::Lv::of(adapters::element(declared_value(proc_value(p_Translate_Translate, vec![], "Translate"), p_Translate_Translate as ProcFn), &[("text", crate::lit!("labels.ok"))], &[], "")?);
     let mut v_port_8 = crate::rt::Lv::of(adapters::element(v_port_6.clone(), &[("onClick", proc_value(p_ColorDialogBase_ColorDialogDialog_lambda_56, vec![v_setFocus.clone()], ""))], &[v_port_7.clone()], "")?);
     return Ok((adapters::element(v_port_5.clone(), &[("open", v_hasFocus.clone()), ("onClose", proc_value(p_ColorDialogBase_ColorDialogDialog_lambda_55, vec![v_setFocus.clone()], ""))], &[v_children.clone(), v_port_8.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorStaticBase_ColorStaticBase_lambda_10 (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorStaticBase_ColorStaticBase_lambda_10(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorStaticBase_ColorStaticBase_lambda_10(bound, a_0)); }
-    let mut t_color: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_color = crate::rt::Lv::undef();
-    let mut ao_h_onChange = V::Undef;
-    let v_onChange: &V = bound_lent(bound, 0, &mut ao_h_onChange);
-    let mut ao_h_storeKeys = V::Undef;
-    let v_storeKeys: &V = bound_lent(bound, 1, &mut ao_h_storeKeys);
-    let mut ao_h_schema = V::Undef;
-    let v_schema: &V = bound_lent(bound, 2, &mut ao_h_schema);
-    let mut ao_h_required = V::Undef;
-    let v_required: &V = bound_lent(bound, 3, &mut ao_h_required);
-    let mut ao_h_format = V::Undef;
-    let v_format: &V = bound_lent(bound, 4, &mut ao_h_format);
-    let mut v_r_2 = crate::rt::Lv::of(p_transformers_convertColor(&[], &[(match &t_color { Some(r) => r.to_v(), None => g_color.clone() }), v_format.clone()])?);
-    let mut v_called_1 = crate::rt::Lv::of((match crate::rt::typed_entry(&v_onChange, 2333217993) { Some((e, b)) => { let t: fn(&[V], &std::rc::Rc<R_ColorStaticBaseColorStaticBase_ScopesTypeData>) -> R = unsafe { std::mem::transmute::<usize, fn(&[V], &std::rc::Rc<R_ColorStaticBaseColorStaticBase_ScopesTypeData>) -> R>(e) }; t(b, &{ let s0 = v_storeKeys.clone(); let s1 = arr(vec![crate::lit!("value")]); let s2 = crate::lit!("set"); let s3 = v_schema.clone(); let s4 = v_required.clone(); let s5 = obj_lit(vec![("value", v_r_2.clone())]); let mut r: R_ColorStaticBaseColorStaticBase_ScopesTypeData = R_ColorStaticBaseColorStaticBase_ScopesTypeData { f_scopes: Some(s1), f_type: Some(s2), f_data: Some(s5), f_storeKeys: Some(s0), f_schema: Some(s3), f_required: Some(s4), order: crate::rt::order_add(&crate::rt::order_empty(), &[3, 0, 1, 4, 5, 2]), ..Default::default() }; std::rc::Rc::new(r) }) } None => (match crate::rt::typed_entry(&v_onChange, 2876370679) { Some((e, b)) => { let t: fn(&[V]) -> R = unsafe { std::mem::transmute::<usize, fn(&[V]) -> R>(e) }; t(b) } None => call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("schema", v_schema.clone()), ("required", v_required.clone()), ("data", obj_lit(vec![("value", v_r_2.clone())]))])], "onChange") }) })?);
-    return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorStaticBase_ColorStaticBase_lambda_10 (packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorStaticBase/ColorStaticBase.tsx:30#ColorStaticBase_ColorStaticBase_lambda_10
 /// @p abstractTypes= {"params":{"color":{"kind":"unknown","source":"any"},"onChange":{"kind":"unknown"},"storeKeys":{"kind":"unknown"},"schema":{"kind":"unknown"},"required":{"kind":"unknown"},"format":{"kind":"unknown"}},"result":{"kind":"void"},"answers":{"called_1":{"kind":"void"}}}
@@ -5505,12 +5269,6 @@ pub fn t_ColorStaticBase_ColorStaticBase_lambda_10(bound: &[V], a_0: &std::rc::R
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":["calls a function value","calls value_1.hex, whose code the model can't see","calls value_3.rgb, whose code the model can't see","calls value_5.rgba_rgb, whose code the model can't see","calls value_7.rgba, whose code the model can't see","calls value_9.rgba_hex, whose code the model can't see"],"changes":[],"reads":["color","onChange","storeKeys","schema","required","format"],"assumed":[],"calls":["transformers_convertColor"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":34,"acts":false,"from":{"r_2":["*","color","format"],"called_1":["*","color","format","onChange","required","schema","storeKeys"],"@answer":[]},"leaves":[]}
 pub fn p_ColorStaticBase_ColorStaticBase_lambda_10(bound: &[V], args: &[V]) -> R {
     let ao_undef = V::Undef;
-    'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) && !bound.is_empty() {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_ColorStaticBase_ColorStaticBase_lambda_10(bound, &a_0);
-        }
-    }
     let v_color: &V = (if bound.is_empty() { args.get(0) } else { args.get(0) }).unwrap_or(&ao_undef);
     let mut ao_h_onChange = V::Undef;
     let v_onChange: &V = if bound.is_empty() { args.get(1).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_onChange) };
@@ -5525,8 +5283,6 @@ pub fn p_ColorStaticBase_ColorStaticBase_lambda_10(bound: &[V], args: &[V]) -> R
     let mut v_r_2 = crate::rt::Lv::of(p_transformers_convertColor(&[], &[v_color.clone(), v_format.clone()])?);
     let mut v_called_1 = crate::rt::Lv::of(call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("schema", v_schema.clone()), ("required", v_required.clone()), ("data", obj_lit(vec![("value", v_r_2.clone())]))])], "onChange")?);
     return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_converters_value_lambda_11 (&V) -> R (typed regions)
@@ -5535,8 +5291,6 @@ pub fn t_transformers_converters_value_lambda_11(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_transformers_converters_value_lambda_11(bound, a_0)); }
     let v_color: &V = a_0;
     return Ok(add(&add(&add(&add(&add(&add(&add(&add(&crate::lit!("rgba("), &string_of(&member_lit(&member_lit(v_color, "rgb")?, "r")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "g")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "b")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "a")?)?)?, &crate::lit!(")"))?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// transformers_converters_value_lambda_11 (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:14#transformers_converters_value_lambda_11
@@ -5545,15 +5299,13 @@ pub fn t_transformers_converters_value_lambda_11(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":[],"changes":[],"reads":["color"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":0,"acts":false,"from":{"@answer":["color"]},"leaves":[]}
 pub fn p_transformers_converters_value_lambda_11(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_converters_value_lambda_11(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_color = args.get(0).unwrap_or(&V::Undef);
     return Ok(add(&add(&add(&add(&add(&add(&add(&add(&crate::lit!("rgba("), &string_of(&member_lit(&member_lit(v_color, "rgb")?, "r")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "g")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "b")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "a")?)?)?, &crate::lit!(")"))?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_converters_value_lambda_12 (&V) -> R (typed regions)
@@ -5562,8 +5314,6 @@ pub fn t_transformers_converters_value_lambda_12(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_transformers_converters_value_lambda_12(bound, a_0)); }
     let v_color: &V = a_0;
     return Ok(add(&add(&add(&add(&add(&add(&crate::lit!("rgb("), &string_of(&member_lit(&member_lit(v_color, "rgb")?, "r")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "g")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "b")?)?)?, &crate::lit!(")"))?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// transformers_converters_value_lambda_12 (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:15#transformers_converters_value_lambda_12
@@ -5572,15 +5322,13 @@ pub fn t_transformers_converters_value_lambda_12(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":[],"changes":[],"reads":["color"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":0,"acts":false,"from":{"@answer":["color"]},"leaves":[]}
 pub fn p_transformers_converters_value_lambda_12(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_converters_value_lambda_12(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_color = args.get(0).unwrap_or(&V::Undef);
     return Ok(add(&add(&add(&add(&add(&add(&crate::lit!("rgb("), &string_of(&member_lit(&member_lit(v_color, "rgb")?, "r")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "g")?)?)?, &crate::lit!(", "))?, &string_of(&member_lit(&member_lit(v_color, "rgb")?, "b")?)?)?, &crate::lit!(")"))?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_converters_value_lambda_13 (&V) -> R (typed regions)
@@ -5589,8 +5337,6 @@ pub fn t_transformers_converters_value_lambda_13(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_transformers_converters_value_lambda_13(bound, a_0)); }
     let v_color: &V = a_0;
     return Ok(upper(&member_lit(v_color, "hex")?)?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// transformers_converters_value_lambda_13 (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:16#transformers_converters_value_lambda_13
@@ -5599,15 +5345,13 @@ pub fn t_transformers_converters_value_lambda_13(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":[],"changes":[],"reads":["color"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":0,"acts":false,"from":{"@answer":["color"]},"leaves":[]}
 pub fn p_transformers_converters_value_lambda_13(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_converters_value_lambda_13(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_color = args.get(0).unwrap_or(&V::Undef);
     return Ok(upper(&member_lit(v_color, "hex")?)?);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_converters_value_lambda_14 (&V) -> R (typed regions)
@@ -5622,8 +5366,6 @@ pub fn t_transformers_converters_value_lambda_14(bound: &[V], a_0: &V) -> R {
         crate::rt::put_v(&mut *v_t_5, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
     }
     return Ok(v_t_5.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// transformers_converters_value_lambda_14 (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:18#transformers_converters_value_lambda_14
@@ -5632,7 +5374,7 @@ pub fn t_transformers_converters_value_lambda_14(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":["calls value_1.rgb, whose code the model can't see","calls value_3.rgba, whose code the model can't see"],"changes":[],"reads":["color"],"assumed":[],"calls":["transformers_converters_value"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":11,"acts":false,"from":{"value_1":["color"],"called_2":["*","color"],"t_5":["*","color"],"value_3":["color"],"called_4":["*","color"],"@answer":["*","color"]},"leaves":[]}
 pub fn p_transformers_converters_value_lambda_14(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_converters_value_lambda_14(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5645,8 +5387,6 @@ pub fn p_transformers_converters_value_lambda_14(bound: &[V], args: &[V]) -> R {
         crate::rt::put_v(&mut *v_t_5, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
     }
     return Ok(v_t_5.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of transformers_converters_value_lambda_15 (&V) -> R (typed regions)
@@ -5661,8 +5401,6 @@ pub fn t_transformers_converters_value_lambda_15(bound: &[V], a_0: &V) -> R {
         crate::rt::put_v(&mut *v_t_5, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
     }
     return Ok(v_t_5.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// transformers_converters_value_lambda_15 (packages/material-color/src/Base/transformers/transformers.ts)
 /// @origin @ui-schema/material-color@0.0.0/Base/transformers/transformers.ts:19#transformers_converters_value_lambda_15
@@ -5671,7 +5409,7 @@ pub fn t_transformers_converters_value_lambda_15(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":["calls value_1.hex, whose code the model can't see","calls value_3.rgba, whose code the model can't see"],"changes":[],"reads":["color"],"assumed":[],"calls":["transformers_converters_value"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":11,"acts":false,"from":{"value_1":["color"],"called_2":["*","color"],"t_5":["*","color"],"value_3":["color"],"called_4":["*","color"],"@answer":["*","color"]},"leaves":[]}
 pub fn p_transformers_converters_value_lambda_15(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_transformers_converters_value_lambda_15(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -5684,8 +5422,6 @@ pub fn p_transformers_converters_value_lambda_15(bound: &[V], args: &[V]) -> R {
         crate::rt::put_v(&mut *v_t_5, (method_call(&(p_transformers_converters_value(&[], &[])?), &crate::lit!("rgba"), &[(*v_color).clone()], false, false, "converters.rgba")?));
     }
     return Ok(v_t_5.clone());
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Circle_styles (&std::rc::Rc<R_CircleColorCircle_PaletteCircleSpacing>) -> R (typed regions)
@@ -5699,10 +5435,8 @@ pub fn t_Circle_styles(bound: &[V], a_0: &std::rc::Rc<R_CircleColorCircle_Palett
     let mut v_check_1 = crate::rt::Lv::of(destructure(&(match &t_arg_0 { Some(r) => r.to_v(), None => g_arg_0.clone() }), &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_palette.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "palette")? })));
     let mut v_circleSpacing = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_circleSpacing.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "circleSpacing")? })));
-    t_field_4 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s2 = v_circleSpacing.clone(); let s3 = v_circleSpacing.clone(); let s4 = n(0.0_f64); let s5 = n(0.0_f64); let s6 = crate::lit!("content-box"); let s7 = crate::lit!("center"); let mut r: R_Circlestyles_BackgroundBoxShadowPaddingTop = R_Circlestyles_BackgroundBoxShadowPaddingTop { f_background: Some(s0), f_boxShadow: Some(s1), f_paddingTop: Some(s2), f_paddingLeft: Some(s3), f_marginLeft: Some(s4), f_marginRight: Some(s5), f_boxSizing: Some(s6), f_justifyContent: Some(s7), f_marginTop: None, f_width: None, f_padding: None, order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3, 4, 5, 6, 7]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_field_4 = Some({ let s0 = member_lit(&member_lit(&*v_palette, "background")?, "paper")?; let s1 = crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px"); let s2 = v_circleSpacing.clone(); let s3 = v_circleSpacing.clone(); let s4 = n(0.0_f64); let s5 = n(0.0_f64); let s6 = crate::lit!("content-box"); let s7 = crate::lit!("center"); let mut r: R_Circlestyles_BackgroundBoxShadowPaddingTop = R_Circlestyles_BackgroundBoxShadowPaddingTop { f_background: Some(s0), f_boxShadow: Some(s1), f_paddingTop: Some(s2), f_paddingLeft: Some(s3), f_marginLeft: Some(s4), f_marginRight: Some(s5), f_boxSizing: Some(s6), f_justifyContent: Some(s7), f_marginTop: None, f_width: None, f_padding: None, extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3, 4, 5, 6, 7]), view: Default::default() }; std::rc::Rc::new(r) });
     return Ok(obj_lit(vec![("default", obj_lit(vec![("card", (match &t_field_4 { Some(r) => r.to_v(), None => g_field_4.clone() }))]))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// styles (packages/material-color/src/Circle/Circle.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Circle/Circle.tsx:9#styles
@@ -5711,7 +5445,7 @@ pub fn t_Circle_styles(bound: &[V], a_0: &std::rc::Rc<R_CircleColorCircle_Palett
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":[],"changes":[],"reads":["arg_0"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":1,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"palette":["arg_0"],"part_3":["arg_0"],"circleSpacing":["arg_0"],"field_4":["arg_0"],"@answer":["arg_0"]},"leaves":[]}
 pub fn p_Circle_styles(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             let Some(a_0) = R_CircleColorCircle_PaletteCircleSpacing::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Circle_styles(bound, &a_0);
         }
@@ -5721,8 +5455,6 @@ pub fn p_Circle_styles(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_circleSpacing = crate::rt::Lv::of((member_lit(v_arg_0, "circleSpacing")?));
     return Ok(obj_lit(vec![("default", obj_lit(vec![("card", (obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px")), ("paddingTop", v_circleSpacing.clone()), ("paddingLeft", v_circleSpacing.clone()), ("marginLeft", n(0.0_f64)), ("marginRight", n(0.0_f64)), ("boxSizing", crate::lit!("content-box")), ("justifyContent", crate::lit!("center"))])))]))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Circle_stylesStatic (&std::rc::Rc<R_CircleColorCircleStatic_PaletteCircleSpacing>) -> R (typed regions)
@@ -5738,11 +5470,9 @@ pub fn t_Circle_stylesStatic(bound: &[V], a_0: &std::rc::Rc<R_CircleColorCircleS
     let mut v_check_1 = crate::rt::Lv::of(destructure(&(match &t_arg_0 { Some(r) => r.to_v(), None => g_arg_0.clone() }), &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_palette.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "palette")? })));
     let mut v_circleSpacing = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_circleSpacing.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "circleSpacing")? })));
-    { let x = t_Circle_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircle_PaletteCircleSpacing = R_CircleColorCircle_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_4 = Some(r); } None => { t_r_4 = None; *g_r_4 = x; } } }
+    { let x = t_Circle_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_circleSpacing.clone(); let mut r: R_CircleColorCircle_PaletteCircleSpacing = R_CircleColorCircle_PaletteCircleSpacing { f_palette: Some(s0), f_circleSpacing: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_4 = Some(r); } None => { t_r_4 = None; *g_r_4 = x; } } }
     { let x = p_mergeStyles_mergeStyles(&[], &[(match &t_r_4 { Some(r) => r.to_v(), None => g_r_4.clone() })].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("card", obj_lit(vec![("boxShadow", n(0.0_f64)), ("boxSizing", crate::lit!("border-box"))]))]))])]))).collect::<Vec<V>>())?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     return Ok((match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() }));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// stylesStatic (packages/material-color/src/Circle/Circle.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Circle/Circle.tsx:42#stylesStatic
@@ -5751,7 +5481,7 @@ pub fn t_Circle_stylesStatic(bound: &[V], a_0: &std::rc::Rc<R_CircleColorCircleS
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":["changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":[],"changes":[],"reads":["arg_0"],"assumed":[],"calls":["Circle_styles","mergeStyles_mergeStyles"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":20,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"palette":["arg_0"],"part_3":["arg_0"],"circleSpacing":["arg_0"],"r_4":["arg_0"],"r_5":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_Circle_stylesStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             let Some(a_0) = R_CircleColorCircleStatic_PaletteCircleSpacing::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Circle_stylesStatic(bound, &a_0);
         }
@@ -5761,8 +5491,6 @@ pub fn p_Circle_stylesStatic(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_circleSpacing = crate::rt::Lv::of((member_lit(v_arg_0, "circleSpacing")?));
     return Ok((p_mergeStyles_mergeStyles(&[], &[(p_Circle_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("circleSpacing", v_circleSpacing.clone())])])?)].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("card", obj_lit(vec![("boxShadow", n(0.0_f64)), ("boxSizing", crate::lit!("border-box"))]))]))])]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// chromeStyles (packages/material-color/src/Color/Color.tsx)
@@ -5773,8 +5501,6 @@ pub fn p_Circle_stylesStatic(bound: &[V], args: &[V]) -> R {
 pub fn p_Color_chromeStyles(bound: &[V], args: &[V]) -> R {
     let v_palette = args.get(0).unwrap_or(&V::Undef);
     return Ok(obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("background", member_lit(&member_lit(v_palette, "background")?, "paper")?)])), ("alpha", obj_lit(vec![("background", crate::lit!("#ffffff"))]))]))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// stylesDialog (packages/material-color/src/Color/Color.tsx)
@@ -5786,8 +5512,6 @@ pub fn p_Color_stylesDialog(bound: &[V], args: &[V]) -> R {
     let v_palette = args.get(0).unwrap_or(&V::Undef);
     let mut v_r_1 = crate::rt::Lv::of(p_Color_chromeStyles(&[], &[(*v_palette).clone()])?);
     return Ok((p_mergeStyles_mergeStyles(&[], &[obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("boxShadow", crate::lit!("0"))]))]))])].into_iter().chain(spread(&arr(vec![v_r_1.clone()]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// stylesStatic (packages/material-color/src/Color/Color.tsx)
@@ -5799,24 +5523,19 @@ pub fn p_Color_stylesStatic(bound: &[V], args: &[V]) -> R {
     let v_palette = args.get(0).unwrap_or(&V::Undef);
     let mut v_r_1 = crate::rt::Lv::of(p_Color_chromeStyles(&[], &[(*v_palette).clone()])?);
     return Ok((p_mergeStyles_mergeStyles(&[], &[obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("boxShadow", crate::lit!("0")), ("width", crate::lit!("100%"))]))]))])].into_iter().chain(spread(&arr(vec![v_r_1.clone()]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of Hue_WrappedHuePicker (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of Hue_WrappedHuePicker (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_Hue_WrappedHuePicker(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_Hue_WrappedHuePicker(bound: &[V], a_0: &V) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_Hue_WrappedHuePicker(bound, a_0)); }
-    let mut t_p: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
-    let mut g_p = crate::rt::Lv::undef();
-    let mut t_r_2: Option<std::rc::Rc<R_styleWrapperstyleWrapper_BoxShadowWidthBackground>> = None;
+    let v_p: &V = a_0;
+    let mut t_r_2: Option<std::rc::Rc<R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth>> = None;
     let mut g_r_2 = crate::rt::Lv::undef();
     let mut v_theme = crate::rt::Lv::of((adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?));
-    { let x = p_styleWrapper_styleWrapper(&[], &[v_theme.clone()])?; match R_styleWrapperstyleWrapper_BoxShadowWidthBackground::from_v(&x) { Some(r) => { t_r_2 = Some(r); } None => { t_r_2 = None; *g_r_2 = x; } } }
-    let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.HuePicker", &[], "")?), merge_list(&[(match &t_p { Some(r) => r.to_v(), None => g_p.clone() })])?], "")?);
+    { let x = p_styleWrapper_styleWrapper(&[], &[v_theme.clone()])?; match R_styleWrapperstyleWrapper_BackgroundBoxShadowWidth::from_v(&x) { Some(r) => { t_r_2 = Some(r); } None => { t_r_2 = None; *g_r_2 = x; } } }
+    let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.HuePicker", &[], "")?), merge_list(&[v_p.clone()])?], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", (match &t_r_2 { Some(r) => r.to_v(), None => g_r_2.clone() }))], &[v_port_4.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// WrappedHuePicker (packages/material-color/src/Hue/Hue.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Hue/Hue.tsx:7#WrappedHuePicker
@@ -5825,9 +5544,9 @@ pub fn t_Hue_WrappedHuePicker(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_C
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (@mui/material/styles.useTheme)","calls outside code (framework.element)","calls outside code (framework.element)"],"shared":[],"code":["calls a function value"],"changes":[],"reads":["p"],"assumed":["react-color.value.HuePicker makes a new value (by its name)"],"calls":["styleWrapper_styleWrapper"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":8,"acts":false,"from":{"port_1":["*"],"theme":["*"],"r_2":["*"],"port_3":[],"port_4":["*","p"],"port_5":["*","p"],"@answer":["*","p"]},"leaves":[]}
 pub fn p_Hue_WrappedHuePicker(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
-            return t_Hue_WrappedHuePicker(bound, &a_0);
+        if !crate::rt::tracing() {
+            
+            return t_Hue_WrappedHuePicker(bound, args.get(0).unwrap_or(&V::Undef));
         }
     }
     let v_p = args.get(0).unwrap_or(&V::Undef);
@@ -5835,8 +5554,6 @@ pub fn p_Hue_WrappedHuePicker(bound: &[V], args: &[V]) -> R {
     let mut v_r_2 = crate::rt::Lv::of(p_styleWrapper_styleWrapper(&[], &[v_theme.clone()])?);
     let mut v_port_4 = crate::rt::Lv::of(adapters::port("framework.element", &[(adapters::color_port("react-color.value.HuePicker", &[], "")?), merge_list(&[(*v_p).clone()])?], "")?);
     return Ok((adapters::element(crate::lit!("div"), &[("style", v_r_2.clone())], &[v_port_4.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// styles (packages/material-color/src/Sketch/Sketch.tsx)
@@ -5851,8 +5568,6 @@ pub fn p_Sketch_styles(bound: &[V], args: &[V]) -> R {
     let mut v_spacing = crate::rt::Lv::of((member_lit(v_arg_0, "spacing")?));
     let mut v_called_4 = crate::rt::Lv::of(call_text(&*v_spacing, &[n(2.0_f64)], "spacing")?);
     return Ok(obj_lit(vec![("default", obj_lit(vec![("picker", (obj_lit(vec![("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", crate::lit!("rgba(0, 0, 0, 0.12) 0px 2px 10px, rgba(0, 0, 0, 0.16) 0px 2px 5px")), ("width", n(300.0_f64)), ("padding", v_called_4.clone())])))]))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// stylesDialog (packages/material-color/src/Sketch/Sketch.tsx)
@@ -5866,8 +5581,6 @@ pub fn p_Sketch_stylesDialog(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_spacing = crate::rt::Lv::of((member_lit(v_arg_0, "spacing")?));
     return Ok((p_mergeStyles_mergeStyles(&[], &[(p_Sketch_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("spacing", v_spacing.clone())])])?)].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("boxShadow", n(0.0_f64))]))]))])]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// stylesStatic (packages/material-color/src/Sketch/Sketch.tsx)
@@ -5881,8 +5594,6 @@ pub fn p_Sketch_stylesStatic(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_spacing = crate::rt::Lv::of((member_lit(v_arg_0, "spacing")?));
     return Ok((p_mergeStyles_mergeStyles(&[], &[(p_Sketch_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("spacing", v_spacing.clone())])])?)].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("picker", obj_lit(vec![("boxShadow", n(0.0_f64)), ("boxSizing", crate::lit!("border-box")), ("width", crate::lit!("100%"))]))]))])]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Twitter_styles (&std::rc::Rc<R_TwitterColorTwitter_PaletteValue>) -> R (typed regions)
@@ -5896,10 +5607,8 @@ pub fn t_Twitter_styles(bound: &[V], a_0: &std::rc::Rc<R_TwitterColorTwitter_Pal
     let mut v_check_1 = crate::rt::Lv::of(destructure(&(match &t_arg_0 { Some(r) => r.to_v(), None => g_arg_0.clone() }), &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_palette.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "palette")? })));
     let mut v_value = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_value.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "value")? })));
-    t_field_4 = Some({ let s0 = obj_lit(vec![("marginTop", n(6.0_f64)), ("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]); let s1 = obj_lit(vec![("borderColor", add(&add(&crate::lit!("transparent transparent "), &string_of(&(if (truthy(&*v_value)) { v_value.clone() } else { member_lit(&*v_palette, "divider")? }))?)?, &crate::lit!(" transparent"))?)]); let s2 = obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderRight", n(0.0_f64)), ("marginTop", n(2.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?)]); let s3 = obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderLeft", n(0.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?), ("boxShadow", n(0.0_f64))]); let mut r: R_Circlestyles_CardPickerTriangle = R_Circlestyles_CardPickerTriangle { f_card: Some(s0), f_picker: None, f_triangle: Some(s1), f_hash: Some(s2), f_input: Some(s3), f_alpha: None, f_body: None, f_material: None, f_wrap: None, f_compact: None, f_overflow: None, order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 2, 3, 4]), ..Default::default() }; std::rc::Rc::new(r) });
+    t_field_4 = Some({ let s0 = obj_lit(vec![("marginTop", n(6.0_f64)), ("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)]); let s1 = obj_lit(vec![("borderColor", add(&add(&crate::lit!("transparent transparent "), &string_of(&(if (truthy(&*v_value)) { v_value.clone() } else { member_lit(&*v_palette, "divider")? }))?)?, &crate::lit!(" transparent"))?)]); let s2 = obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderRight", n(0.0_f64)), ("marginTop", n(2.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?)]); let s3 = obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderLeft", n(0.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?), ("boxShadow", n(0.0_f64))]); let mut r: R_Circlestyles_CardPickerTriangle = R_Circlestyles_CardPickerTriangle { f_card: Some(s0), f_picker: None, f_triangle: Some(s1), f_hash: Some(s2), f_input: Some(s3), f_alpha: None, f_body: None, f_material: None, f_wrap: None, extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 2, 3, 4]), view: Default::default() }; std::rc::Rc::new(r) });
     return Ok(obj_lit(vec![("default", (match &t_field_4 { Some(r) => r.to_v(), None => g_field_4.clone() }))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// styles (packages/material-color/src/Twitter/Twitter.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Twitter/Twitter.tsx:9#styles
@@ -5908,7 +5617,7 @@ pub fn t_Twitter_styles(bound: &[V], a_0: &std::rc::Rc<R_TwitterColorTwitter_Pal
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":[],"code":[],"changes":[],"reads":["arg_0"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":1,"acts":false,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"palette":["arg_0"],"part_3":["arg_0"],"value":["arg_0"],"field_4":["arg_0"],"@answer":["arg_0"]},"leaves":[]}
 pub fn p_Twitter_styles(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             let Some(a_0) = R_TwitterColorTwitter_PaletteValue::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Twitter_styles(bound, &a_0);
         }
@@ -5918,8 +5627,6 @@ pub fn p_Twitter_styles(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_value = crate::rt::Lv::of((member_lit(v_arg_0, "value")?));
     return Ok(obj_lit(vec![("default", (obj_lit(vec![("card", obj_lit(vec![("marginTop", n(6.0_f64)), ("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?)])), ("triangle", obj_lit(vec![("borderColor", add(&add(&crate::lit!("transparent transparent "), &string_of(&(if (truthy(&*v_value)) { v_value.clone() } else { member_lit(&*v_palette, "divider")? }))?)?, &crate::lit!(" transparent"))?)])), ("hash", obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderRight", n(0.0_f64)), ("marginTop", n(2.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?)])), ("input", obj_lit(vec![("background", crate::lit!("transparent")), ("border", crate::lit!("1px solid transparent")), ("borderLeft", n(0.0_f64)), ("borderBottomColor", member(&member_lit(&*v_palette, "grey")?, &n(500.0_f64))?), ("boxShadow", n(0.0_f64))]))])))]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of Twitter_stylesStatic (&std::rc::Rc<R_TwitterColorTwitterStatic_PaletteValue>) -> R (typed regions)
@@ -5935,11 +5642,9 @@ pub fn t_Twitter_stylesStatic(bound: &[V], a_0: &std::rc::Rc<R_TwitterColorTwitt
     let mut v_check_1 = crate::rt::Lv::of(destructure(&(match &t_arg_0 { Some(r) => r.to_v(), None => g_arg_0.clone() }), &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_palette.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "palette")? })));
     let mut v_value = crate::rt::Lv::of(((match &t_arg_0 { Some(r) => r.f_value.as_ref().map_or(V::Undef, |x| (*x).clone()), None => member_lit(&*g_arg_0, "value")? })));
-    { let x = t_Twitter_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_value.clone(); let mut r: R_TwitterColorTwitter_PaletteValue = R_TwitterColorTwitter_PaletteValue { f_palette: Some(s0), f_value: Some(s1), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), ..Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_4 = Some(r); } None => { t_r_4 = None; *g_r_4 = x; } } }
+    { let x = t_Twitter_styles(&[], &{ let s0 = v_palette.clone(); let s1 = v_value.clone(); let mut r: R_TwitterColorTwitter_PaletteValue = R_TwitterColorTwitter_PaletteValue { f_palette: Some(s0), f_value: Some(s1), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1]), view: Default::default() }; std::rc::Rc::new(r) })?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_4 = Some(r); } None => { t_r_4 = None; *g_r_4 = x; } } }
     { let x = p_mergeStyles_mergeStyles(&[], &[(match &t_r_4 { Some(r) => r.to_v(), None => g_r_4.clone() })].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("card", obj_lit(vec![("width", crate::lit!("100%")), ("marginTop", n(6.0_f64)), ("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", n(0.0_f64)), ("padding", n(0.0_f64))])), ("body", obj_lit(vec![("padding", n(0.0_f64))]))]))])]))).collect::<Vec<V>>())?; match R_Circlestyles_Default::from_v(&x) { Some(r) => { t_r_5 = Some(r); } None => { t_r_5 = None; *g_r_5 = x; } } }
     return Ok((match &t_r_5 { Some(r) => r.to_v(), None => g_r_5.clone() }));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// stylesStatic (packages/material-color/src/Twitter/Twitter.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Twitter/Twitter.tsx:51#stylesStatic
@@ -5948,7 +5653,7 @@ pub fn t_Twitter_stylesStatic(bound: &[V], a_0: &std::rc::Rc<R_TwitterColorTwitt
 /// @p effects= {"writes":[],"outside":[],"unknown":[],"shared":["changes base, which it didn't make (sets variant) in mergeStyles_mergeStyles","changes obj_7, which it didn't make (sets component) in mergeStyles_mergeStyles"],"code":[],"changes":[],"reads":["arg_0"],"assumed":[],"calls":["Twitter_styles","mergeStyles_mergeStyles"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":20,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"palette":["arg_0"],"part_3":["arg_0"],"value":["arg_0"],"r_4":["arg_0"],"r_5":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_Twitter_stylesStatic(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             let Some(a_0) = R_TwitterColorTwitterStatic_PaletteValue::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_Twitter_stylesStatic(bound, &a_0);
         }
@@ -5958,23 +5663,8 @@ pub fn p_Twitter_stylesStatic(bound: &[V], args: &[V]) -> R {
     let mut v_palette = crate::rt::Lv::of((member_lit(v_arg_0, "palette")?));
     let mut v_value = crate::rt::Lv::of((member_lit(v_arg_0, "value")?));
     return Ok((p_mergeStyles_mergeStyles(&[], &[(p_Twitter_styles(&[], &[obj_lit(vec![("palette", v_palette.clone()), ("value", v_value.clone())])])?)].into_iter().chain(spread(&arr(vec![obj_lit(vec![("default", obj_lit(vec![("card", obj_lit(vec![("width", crate::lit!("100%")), ("marginTop", n(6.0_f64)), ("background", member_lit(&member_lit(&*v_palette, "background")?, "paper")?), ("boxShadow", n(0.0_f64)), ("padding", n(0.0_f64))])), ("body", obj_lit(vec![("padding", n(0.0_f64))]))]))])]))).collect::<Vec<V>>())?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorBase_ColorCloser_lambda_51 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorBase_ColorCloser_lambda_51(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorBase_ColorCloser_lambda_51(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_setHasFocus = V::Undef;
-    let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
-    return Ok((call_text(&v_setHasFocus, &[V::Bool(false)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorBase_ColorCloser_lambda_51 (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:41#ColorBase_ColorCloser_lambda_51
 /// @p abstractTypes= {"params":{"setHasFocus":{"kind":"unknown"}},"result":{"kind":"void"},"answers":{"called_1":{"kind":"void"}}}
@@ -5985,23 +5675,8 @@ pub fn p_ColorBase_ColorCloser_lambda_51(bound: &[V], args: &[V]) -> R {
     let mut ao_h_setHasFocus = V::Undef;
     let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
     return Ok((call_text(&v_setHasFocus, &[V::Bool(false)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorBase_ColorCloser_lambda_52 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorBase_ColorCloser_lambda_52(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorBase_ColorCloser_lambda_52(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_setHasFocus = V::Undef;
-    let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
-    return Ok((call_text(&v_setHasFocus, &[V::Bool(false)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorBase_ColorCloser_lambda_52 (packages/material-color/src/Base/ColorBase/ColorBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorBase/ColorBase.tsx:43#ColorBase_ColorCloser_lambda_52
 /// @p abstractTypes= {"params":{"setHasFocus":{"kind":"unknown"}},"result":{"kind":"void"},"answers":{"called_1":{"kind":"void"}}}
@@ -6012,23 +5687,8 @@ pub fn p_ColorBase_ColorCloser_lambda_52(bound: &[V], args: &[V]) -> R {
     let mut ao_h_setHasFocus = V::Undef;
     let v_setHasFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setHasFocus) };
     return Ok((call_text(&v_setHasFocus, &[V::Bool(false)], "setHasFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorDialogBase_ColorDialogDialog_lambda_55 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorDialogBase_ColorDialogDialog_lambda_55(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorDialogBase_ColorDialogDialog_lambda_55(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_setFocus = V::Undef;
-    let v_setFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setFocus) };
-    return Ok((call_text(&v_setFocus, &[V::Bool(false)], "setFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorDialogBase_ColorDialogDialog_lambda_55 (packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorDialogBase/ColorDialogBase.tsx:18#ColorDialogBase_ColorDialogDialog_lambda_55
 /// @p abstractTypes= {"params":{"setFocus":{"kind":"unknown"}},"result":{"kind":"unknown","source":"any"}}
@@ -6039,23 +5699,8 @@ pub fn p_ColorDialogBase_ColorDialogDialog_lambda_55(bound: &[V], args: &[V]) ->
     let mut ao_h_setFocus = V::Undef;
     let v_setFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setFocus) };
     return Ok((call_text(&v_setFocus, &[V::Bool(false)], "setFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of ColorDialogBase_ColorDialogDialog_lambda_56 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_ColorDialogBase_ColorDialogDialog_lambda_56(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_ColorDialogBase_ColorDialogDialog_lambda_56(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_setFocus = V::Undef;
-    let v_setFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setFocus) };
-    return Ok((call_text(&v_setFocus, &[V::Bool(false)], "setFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// ColorDialogBase_ColorDialogDialog_lambda_56 (packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx)
 /// @origin @ui-schema/material-color@0.0.0/Base/ColorDialogBase/ColorDialogBase.tsx:21#ColorDialogBase_ColorDialogDialog_lambda_56
 /// @p abstractTypes= {"params":{"setFocus":{"kind":"unknown"}},"result":{"kind":"unknown","source":"any"}}
@@ -6066,8 +5711,6 @@ pub fn p_ColorDialogBase_ColorDialogDialog_lambda_56(bound: &[V], args: &[V]) ->
     let mut ao_h_setFocus = V::Undef;
     let v_setFocus: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_setFocus) };
     return Ok((call_text(&v_setFocus, &[V::Bool(false)], "setFocus")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// every process by its model id, with its parameter names
@@ -6147,6 +5790,14 @@ pub fn react_error_handler(id: &str) -> Option<ProcFn> {
         _ => None,
     }
 }
+
+/// the keys of its one parameter a process's answer can depend on, where a key it reads never matters: (true, keys)
+/// these keys only, (false, keys) every key but these
+pub static PARAM_KEYS: &[(ProcFn, bool, &[&str])] = &[
+
+];
+/// the row of PARAM_KEYS for a process, by its code's address
+pub fn param_keys(f: usize) -> Option<(bool, &'static [&'static str])> { PARAM_KEYS.iter().find(|(p, _, _)| *p as usize == f).map(|(_, only, keys)| (*only, *keys)) }
 
 /// the library's module top levels (biz:init: a mixin onto a class's prototype, caches), run once, in module order,
 /// whether class instances and prototypes cross the bridge live

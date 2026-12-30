@@ -3,7 +3,7 @@
 #![allow(unused_mut, unused_variables, unused_assignments, unreachable_code, non_snake_case, dead_code, unused_parens, unused_braces)]
 //! @name= "@ui-schema/ao-screen-host-color"
 //! @language= "typescript"
-//! @package= {"name":"@ui-schema/ao-screen-host-color","version":"0.0.0","licence":"MIT","notice":"MIT: see LICENSE in the original","source":"packages/ao-screen-host-color/src","manifest":{"main":"./index.cjs","module":"./esm/index.js","dependencies":{"@ui-schema/ao-screen-host":"*","@ui-schema/ao-screen-host-cm":"*","@ui-schema/ao-test-helpers":"*","@ui-schema/demo-server":"*","@ui-schema/demo-web":"*","@ui-schema/dictionary":"*","@ui-schema/docs":"*","@ui-schema/ds-bootstrap":"*","@ui-schema/ds-material":"*","@ui-schema/json-pointer":"*","@ui-schema/json-schema":"*","@ui-schema/kit-codemirror":"*","@ui-schema/kit-dnd":"*","@ui-schema/material-code":"*","@ui-schema/material-color":"*","@ui-schema/material-colorful":"*","@ui-schema/material-dnd":"*","@ui-schema/material-pickers":"*","@ui-schema/pro":"*","@ui-schema/react":"*","@ui-schema/ui-schema":"*"},"peerDependencies":{"react":"*"},"license":"MIT"}}
+//! @package= {"name":"@ui-schema/ao-screen-host-color","version":"0.0.0","licence":"MIT","notice":"MIT: see LICENSE in the original","source":"packages/ao-screen-host-color/src","manifest":{"main":"./index.cjs","module":"./esm/index.js","dependencies":{"@ui-schema/ao-screen-host":"*","@ui-schema/ao-screen-host-cm":"*","@ui-schema/ao-test-helpers":"*","@ui-schema/demo-server":"*","@ui-schema/demo-web":"*","@ui-schema/dictionary":"*","@ui-schema/docs":"*","@ui-schema/ds-bootstrap":"*","@ui-schema/ds-material":"*","@ui-schema/json-pointer":"*","@ui-schema/json-schema":"*","@ui-schema/kit-codemirror":"*","@ui-schema/kit-dnd":"*","@ui-schema/material-code":"*","@ui-schema/material-color":"*","@ui-schema/material-colorful":"*","@ui-schema/material-dnd":"*","@ui-schema/material-pickers":"*","@ui-schema/pro":"*","@ui-schema/react":"*","@ui-schema/ui-schema":"*"},"peerDependencies":{"react":"*"},"license":"MIT"},"notices":{"LICENSE":"MIT License\n\nCopyright (c) 2025 Michael Becker <michael@bemit.codes> (https://bemit.codes)\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"}}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Alpha/index.ts","names":"*"}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Base/index.ts","names":"*"}
 //! @reexports {"module":"packages/material-color/src/index.ts","from":"packages/material-color/src/Block/index.ts","names":"*"}
@@ -382,9 +382,9 @@
 //! @loads {"module":"packages/json-pointer/src/walkPointer/walkPointer.ts","from":"packages/json-pointer/src/pointerToKeySeq/index.ts"}
 //! @loads {"module":"packages/ui-schema/src/SchemaResource/walkBranch.ts","from":"packages/ui-schema/src/SchemaResource/Canonical.ts"}
 //! @loads {"module":"packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts","from":"packages/json-pointer/src/unescapePointer/index.ts"}
-//! @exports {"name":"Screen","module":"packages/ao-screen-host-color/src/index.tsx","process":"ao_screen_host_color_src_index_Screen","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:59#Screen","types":"export declare function Screen({ screen, onStore, onValidity }: {\n    onStore: any;\n    onValidity: any;\n    screen: any;\n}): import(\"react/jsx-runtime\").JSX.Element;"}
-//! @exports {"name":"__package_material_color","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_color_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:92#__package_material_color","types":"export declare const __package_material_color: any[];"}
-//! @exports {"name":"__package_material_colorful","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_colorful_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:94#__package_material_colorful","types":"export declare const __package_material_colorful: any[];"}
+//! @exports {"name":"Screen","module":"packages/ao-screen-host-color/src/index.tsx","process":"ao_screen_host_color_src_index_Screen","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:59#Screen","types":"export declare function Screen({ screen, onStore, onValidity, onStoreRaw, onValidityRaw }: {\n    onStore: any;\n    onStoreRaw: any;\n    onValidity: any;\n    onValidityRaw: any;\n    screen: any;\n}): import(\"react/jsx-runtime\").JSX.Element;"}
+//! @exports {"name":"__package_material_color","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_color_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:96#__package_material_color","types":"export declare const __package_material_color: any[];"}
+//! @exports {"name":"__package_material_colorful","module":"packages/ao-screen-host-color/src/index.tsx","value":"ao_screen_host_color_src_index___package_material_colorful_value","origin":"@ui-schema/ao-screen-host-color@0.0.0/index.tsx:98#__package_material_colorful","types":"export declare const __package_material_colorful: any[];"}
 //! @classes {"id":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary","name":"WidgetEngineErrorBoundary","module":"packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx","extends":"react.Component","init":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_init","params":[],"methods":{"componentDidCatch":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_componentDidCatch","render":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_render"},"statics":{"getDerivedStateFromError":"WidgetEngineErrorBoundary_WidgetEngineErrorBoundary_static_getDerivedStateFromError"}}
 //! @classes {"id":"ErrorNoWidgetMatches_ErrorNoWidgetMatches","name":"ErrorNoWidgetMatches","module":"packages/ui-schema/src/matchWidget/ErrorNoWidgetMatches.ts","extends":"js.Error","super":"ErrorNoWidgetMatches_ErrorNoWidgetMatches_super","init":"ErrorNoWidgetMatches_ErrorNoWidgetMatches_init","params":["scope","widgetId"],"methods":{}}
 //! @classes {"id":"ValidatorOutput_ValidatorOutput","name":"ValidatorOutput","module":"packages/ui-schema/src/ValidatorOutput/ValidatorOutput.ts","init":"ValidatorOutput_ValidatorOutput_init","params":[],"methods":{"addError":"ValidatorOutput_ValidatorOutput_addError"}}
@@ -394,7 +394,7 @@
 //! @ports {"id":"js.iteratorClose","kind":"call","out":"unknown","sites":["packages/ao-screen-host-color/src/index.tsx:60","packages/material-color/src/Base/ColorBase/ColorBase.tsx:63","packages/material-color/src/Base/ColorBase/ColorBase.tsx:64","packages/react/src/ValidityReporter/ValidityReporter.tsx:6","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:44","packages/json-schema/src/Validator/Validator.ts:234","packages/ui-schema/src/SchemaResource/walkBranch.ts:103","packages/ui-schema/src/SchemaResource/walkBranch.ts:118","packages/ui-schema/src/SchemaResource/walkBranch.ts:147","packages/ui-schema/src/SchemaResource/walkBranch.ts:163","packages/ui-schema/src/SchemaResource/walkBranch.ts:180","packages/ui-schema/src/SchemaResource/walkBranch.ts:208","packages/ui-schema/src/SchemaResource/walkBranch.ts:226"]}
 //! @ports {"id":"react.useMemo","kind":"call","out":"unknown","sites":["packages/ao-screen-host-color/src/index.tsx:61","packages/react/src/UIMeta/UIMeta.tsx:65","packages/react/src/UIStore/UIStoreProvider.tsx:36","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:79","packages/react/src/WidgetEngine/NextPlugin.tsx:47","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:58","packages/react/src/UIStore/UIStoreProvider.tsx:23","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:19","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:59","packages/ds-material/src/Widgets/TextField/TextField.tsx:164","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:30"]}
 //! @ports {"id":"react.useCallback","kind":"call","out":"function","sites":["packages/ao-screen-host-color/src/index.tsx:62","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:36"]}
-//! @ports {"id":"framework.element","kind":"call","out":"host","sites":["packages/ao-screen-host-color/src/index.tsx:68","packages/ao-screen-host-color/src/index.tsx:67","packages/ao-screen-host-color/src/index.tsx:66","packages/react/src/UIMeta/UIMeta.tsx:76","packages/react/src/UIStore/UIStoreProvider.tsx:40","packages/react/src/UIStore/UIStoreProvider.tsx:39","packages/react/src/UIStore/UIStoreProvider.tsx:37","packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/react/src/WidgetEngine/WidgetEngine.tsx:142","packages/react/src/WidgetEngine/WidgetEngine.tsx:169","packages/react/src/WidgetEngine/WidgetEngine.tsx:181","packages/material-color/src/Alpha/Alpha.tsx:17","packages/material-color/src/Base/ColorBase/ColorBase.tsx:69","packages/material-color/src/Base/ColorBase/ColorBase.tsx:68","packages/material-color/src/Base/ColorBase/ColorBase.tsx:79","packages/material-color/src/Base/ColorBase/ColorBase.tsx:81","packages/material-color/src/Base/ColorBase/ColorBase.tsx:99","packages/material-color/src/Base/ColorBase/ColorBase.tsx:95","packages/material-color/src/Base/ColorBase/ColorBase.tsx:136","packages/material-color/src/Base/ColorBase/ColorBase.tsx:78","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:26","packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx:22","packages/material-color/src/Block/Block.tsx:25","packages/material-color/src/Circle/Circle.tsx:35","packages/material-color/src/Circle/Circle.tsx:62","packages/material-color/src/Color/Color.tsx:11","packages/material-color/src/Color/Color.tsx:35","packages/material-color/src/Color/Color.tsx:49","packages/material-color/src/Compact/Compact.tsx:17","packages/material-color/src/Hue/Hue.tsx:18","packages/material-color/src/Material/Material.tsx:11","packages/material-color/src/Sketch/Sketch.tsx:29","packages/material-color/src/Sketch/Sketch.tsx:52","packages/material-color/src/Sketch/Sketch.tsx:78","packages/material-color/src/Slider/Slider.tsx:19","packages/material-color/src/Slider/Slider.tsx:34","packages/material-color/src/Swatches/Swatches.tsx:19","packages/material-color/src/Twitter/Twitter.tsx:44","packages/material-color/src/Twitter/Twitter.tsx:72","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:92","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:91","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:102","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:96","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:126","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:111","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:128","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:110","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:136","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:89","packages/react/src/DefaultHandler/DefaultHandler.tsx:55","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:65","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:68","packages/react/src/ValidityReporter/ValidityReporter.tsx:49","packages/ao-screen-host-color/src/index.tsx:39","packages/ao-screen-host-color/src/index.tsx:40","packages/ao-screen-host-color/src/index.tsx:41","packages/react/src/UIStore/UIStoreProvider.tsx:24","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:21","packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx:27","packages/material-color/src/Alpha/Alpha.tsx:11","packages/material-color/src/Alpha/Alpha.tsx:10","packages/material-color/src/Alpha/Alpha.tsx:9","packages/material-color/src/Base/ColorBase/ColorBase.tsx:47","packages/material-color/src/Base/ColorBase/ColorBase.tsx:46","packages/material-color/src/Base/ColorBase/ColorBase.tsx:36","packages/ds-material/src/Widgets/TextField/TextField.tsx:74","packages/ds-material/src/Widgets/TextField/TextField.tsx:73","packages/ds-material/src/Widgets/TextField/TextField.tsx:82","packages/ds-material/src/Widgets/TextField/TextField.tsx:83","packages/ds-material/src/Widgets/TextField/TextField.tsx:81","packages/ds-material/src/Widgets/TextField/TextField.tsx:139","packages/ds-material/src/Widgets/TextField/TextField.tsx:80","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:21","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:17","packages/material-color/src/Hue/Hue.tsx:9","packages/react/src/TranslateTitle/TranslateTitle.tsx:18","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:131","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:41","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:106","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:116","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:9","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:10","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:11","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:12","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:8","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:86","packages/react/src/NoWidget/NoWidget.tsx:4","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:21","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:32","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:80","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:68","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:82","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:65","packages/ds-material/src/Widgets/TextField/TextField.tsx:174","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:39","packages/react/src/WidgetEngine/NextPlugin.tsx:113","packages/react/src/Translate/Translate.tsx:30","packages/react/src/Translate/Translate.tsx:38","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:46","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:26","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:28","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:27","packages/react/src/WidgetEngine/NextPlugin.tsx:77","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:26","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:42"]}
+//! @ports {"id":"framework.element","kind":"call","out":"host","sites":["packages/ao-screen-host-color/src/index.tsx:72","packages/ao-screen-host-color/src/index.tsx:71","packages/ao-screen-host-color/src/index.tsx:70","packages/react/src/UIMeta/UIMeta.tsx:76","packages/react/src/UIStore/UIStoreProvider.tsx:40","packages/react/src/UIStore/UIStoreProvider.tsx:39","packages/react/src/UIStore/UIStoreProvider.tsx:37","packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/react/src/WidgetEngine/WidgetEngine.tsx:142","packages/react/src/WidgetEngine/WidgetEngine.tsx:169","packages/react/src/WidgetEngine/WidgetEngine.tsx:181","packages/material-color/src/Alpha/Alpha.tsx:17","packages/material-color/src/Base/ColorBase/ColorBase.tsx:69","packages/material-color/src/Base/ColorBase/ColorBase.tsx:68","packages/material-color/src/Base/ColorBase/ColorBase.tsx:79","packages/material-color/src/Base/ColorBase/ColorBase.tsx:81","packages/material-color/src/Base/ColorBase/ColorBase.tsx:99","packages/material-color/src/Base/ColorBase/ColorBase.tsx:95","packages/material-color/src/Base/ColorBase/ColorBase.tsx:136","packages/material-color/src/Base/ColorBase/ColorBase.tsx:78","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:26","packages/material-color/src/Base/ColorStaticBase/ColorStaticBase.tsx:22","packages/material-color/src/Block/Block.tsx:25","packages/material-color/src/Circle/Circle.tsx:35","packages/material-color/src/Circle/Circle.tsx:62","packages/material-color/src/Color/Color.tsx:11","packages/material-color/src/Color/Color.tsx:35","packages/material-color/src/Color/Color.tsx:49","packages/material-color/src/Compact/Compact.tsx:17","packages/material-color/src/Hue/Hue.tsx:18","packages/material-color/src/Material/Material.tsx:11","packages/material-color/src/Sketch/Sketch.tsx:29","packages/material-color/src/Sketch/Sketch.tsx:52","packages/material-color/src/Sketch/Sketch.tsx:78","packages/material-color/src/Slider/Slider.tsx:19","packages/material-color/src/Slider/Slider.tsx:34","packages/material-color/src/Swatches/Swatches.tsx:19","packages/material-color/src/Twitter/Twitter.tsx:44","packages/material-color/src/Twitter/Twitter.tsx:72","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:92","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:91","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:102","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:96","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:126","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:111","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:128","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:110","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:136","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:89","packages/react/src/DefaultHandler/DefaultHandler.tsx:55","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:65","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:68","packages/react/src/ValidityReporter/ValidityReporter.tsx:49","packages/ao-screen-host-color/src/index.tsx:39","packages/ao-screen-host-color/src/index.tsx:40","packages/ao-screen-host-color/src/index.tsx:41","packages/react/src/UIStore/UIStoreProvider.tsx:24","packages/react/src/UIStoreActions/UIStoreActionsProvider.tsx:21","packages/react/src/WidgetEngine/WidgetEngineErrorBoundary.tsx:27","packages/material-color/src/Alpha/Alpha.tsx:11","packages/material-color/src/Alpha/Alpha.tsx:10","packages/material-color/src/Alpha/Alpha.tsx:9","packages/material-color/src/Base/ColorBase/ColorBase.tsx:47","packages/material-color/src/Base/ColorBase/ColorBase.tsx:46","packages/material-color/src/Base/ColorBase/ColorBase.tsx:36","packages/ds-material/src/Widgets/TextField/TextField.tsx:74","packages/ds-material/src/Widgets/TextField/TextField.tsx:73","packages/ds-material/src/Widgets/TextField/TextField.tsx:82","packages/ds-material/src/Widgets/TextField/TextField.tsx:83","packages/ds-material/src/Widgets/TextField/TextField.tsx:81","packages/ds-material/src/Widgets/TextField/TextField.tsx:139","packages/ds-material/src/Widgets/TextField/TextField.tsx:80","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:21","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:17","packages/material-color/src/Hue/Hue.tsx:9","packages/react/src/TranslateTitle/TranslateTitle.tsx:18","packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx:131","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:41","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:106","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:116","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:9","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:10","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:11","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:12","packages/ds-material/src/ErrorFallback/ErrorFallback.tsx:8","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:86","packages/react/src/NoWidget/NoWidget.tsx:4","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:21","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:32","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:80","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:68","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:82","packages/ds-material/src/Widgets/OptionsBoolean/OptionsBoolean.tsx:65","packages/ds-material/src/Widgets/TextField/TextField.tsx:174","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:39","packages/react/src/WidgetEngine/NextPlugin.tsx:113","packages/react/src/Translate/Translate.tsx:30","packages/react/src/Translate/Translate.tsx:38","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:46","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:26","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:28","packages/ds-material/src/Component/LocaleHelperText/LocaleHelperText.tsx:27","packages/react/src/WidgetEngine/NextPlugin.tsx:77","packages/react/src/VirtualWidgetRenderer/VirtualWidgetRenderer.tsx:26","packages/react/src/SchemaResourceProvider/SchemaResourceProvider.tsx:42"]}
 //! @ports {"id":"js.objectRest","kind":"call","out":"unknown","sites":["packages/react/src/UIMeta/UIMeta.tsx:53","packages/react/src/UIStore/UIStoreProvider.tsx:33","packages/ds-material/src/GridContainer/GridContainer.tsx:12","packages/react/src/WidgetEngine/WidgetEngine.tsx:94","packages/react/src/WidgetEngine/WidgetEngine.tsx:105","packages/material-color/src/Base/ColorBase/ColorBase.tsx:59","packages/material-color/src/Base/ColorDialogBase/ColorDialogBase.tsx:25","packages/material-color/src/Block/Block.tsx:7","packages/material-color/src/Circle/Circle.tsx:29","packages/material-color/src/Circle/Circle.tsx:56","packages/react/src/UIStore/UIStoreProvider.tsx:20","packages/react/src/UIMeta/UIMeta.tsx:48","packages/react/src/WidgetRenderer/WidgetRenderer.tsx:37","packages/react/src/SchemaPluginsAdapter/SchemaPluginsAdapter.tsx:9","packages/react/src/ObjectRenderer/ObjectRenderer.tsx:17"]}
 //! @ports {"id":"@mui/material/Grid.value.Grid","kind":"value","out":"function","sites":["packages/ds-material/src/GridContainer/GridContainer.tsx:17","packages/ds-material/src/GroupRenderer/GroupRenderer.tsx:17","packages/ds-material/src/GridItemPlugin/GridItemPlugin.tsx:41"]}
 //! @ports {"id":"immutable.List","kind":"call","out":"host","sites":["packages/react/src/WidgetEngine/WidgetEngine.tsx:112","packages/react/src/WidgetEngine/WidgetEngine.tsx:117","packages/ui-schema/src/createMap/createMap.ts:69","packages/react/src/TranslateTitle/TranslateTitle.tsx:21","packages/json-schema/src/Validators/TypeValidator/TypeValidator.ts:52","packages/json-schema/src/Validators/ValueValidator/valueValidatorConst.ts:10","packages/json-schema/src/Validators/ValueValidator/valueValidatorEnum.ts:9","packages/json-schema/src/Validators/ValueValidator/valueValidatorEnum.ts:14","packages/react/src/storeUpdater/storeUpdater.ts:83","packages/react/src/storeUpdater/storeUpdater.ts:96","packages/react/src/storeUpdater/storeUpdater.ts:102","packages/react/src/storeUpdater/storeUpdater.ts:134","packages/react/src/storeUpdater/storeUpdater.ts:156","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:109","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:247","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:265","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:309","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:310","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:314","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:326","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:327","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:331","packages/react/src/UIStore/UIStore.ts:164","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:51","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:25","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:20","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:23","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:37","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:42","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:240","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:280","packages/react/src/storeScopeUpdater/scopeUpdaterValues.ts:17","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:40","packages/react/src/storeUpdater/storeUpdater.ts:121","packages/react/src/storeUpdater/storeUpdater.ts:140","packages/react/src/storeUpdater/storeUpdater.ts:164","packages/react/src/storeScopeUpdater/scopeUpdaterInternals.ts:15","packages/react/src/storeScopeUpdater/scopeUpdaterValidity.ts:13","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:202","packages/json-schema/src/ValidatorPlugin/ValidatorPlugin.ts:222","packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts:12","packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts:19"]}
@@ -655,7 +655,7 @@
 //! @types {"module":"packages/ui-schema/src/SchemaResource/walkBranch.ts","text":"import { List, Map as ImmutableMap } from 'immutable'\nimport { makeCanonical, resolveCanonicalId } from './Canonical.js'\nimport { BranchType, SchemaBranchType } from './SchemaResource.js'\nexport type LocationPath = (string | number)[]\nexport type InstanceLocationPathSegment =\n    { type: 'patternProperty', key: string } |\n    // { type: 'patternProperty', key: RegExp } |\n    { type: 'property', key: string } |\n    { type: 'prefixItem', key: number } |\n    { type: 'item' }\nexport declare function walkBranch(branch: any, context: {\n    dialect?: string;\n    retrievalUri?: string;\n    resources?: any;\n}, { onSchema, onRef, }: {\n    onSchema: (branch: SchemaBranchType) => void;\n    onRef: (canonicalRef: string) => void;\n}): BranchType;","abstract":{"LocationPath":{"kind":"list","element":{"kind":"union","members":[{"kind":"text"},{"kind":"number"}]},"name":"LocationPath","module":"packages/ui-schema/src/SchemaResource/walkBranch.ts"},"InstanceLocationPathSegment":{"kind":"union","members":[{"kind":"union","members":[{"kind":"union","members":[{"kind":"record","source":"{ type: 'patternProperty', key: string }","fields":{"type":{"kind":"literal","value":"patternProperty","optional":false,"readonly":false},"key":{"kind":"text","optional":false,"readonly":false}}},{"kind":"record","source":"{ type: 'property', key: string }","fields":{"type":{"kind":"literal","value":"property","optional":false,"readonly":false},"key":{"kind":"text","optional":false,"readonly":false}}}]},{"kind":"record","source":"{ type: 'prefixItem', key: number }","fields":{"type":{"kind":"literal","value":"prefixItem","optional":false,"readonly":false},"key":{"kind":"number","optional":false,"readonly":false}}}]},{"kind":"record","source":"{ type: 'item' }","fields":{"type":{"kind":"literal","value":"item","optional":false,"readonly":false}}}],"name":"InstanceLocationPathSegment","module":"packages/ui-schema/src/SchemaResource/walkBranch.ts"}}}
 //! @types {"module":"packages/json-pointer/src/pointerToKeySeq/pointerToKeySeq.ts","text":"import { List } from 'immutable'\nimport { unescapePointer } from '@ui-schema/json-pointer/unescapePointer'\nexport declare const pointerToKeySeq: (pointer: string) => List<string | number>;"}
 //! @types {"module":"packages/json-pointer/src/unescapePointer/unescapePointer.ts","text":"export declare const unescapePointer: (pointer: string) => string;"}
-//! @effects= {"version":1,"over":"394:aaa7a4f76a916ba7","world":""}
+//! @effects= {"version":1,"over":"394:f2d898edc7c4bdb9","layer":"proven","world":""}
 use crate::rt::*;
 use crate::adapters;
 #[allow(unused_imports)]
@@ -665,259 +665,6 @@ pub use ui_schema_rust_engine::model::*;
 #[allow(unused_imports)]
 pub use ui_schema_rust::model::*;
 
-// typed record R_AlphaColorAlpha_ColorPickerErrorContext {
-/// the library's own record AlphaColorAlpha_ColorPickerErrorContext (typed regions): declared keys as fields, the rest in extra
-#[derive(Clone)]
-// C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
-// read as another of the same shape) reads the fields where the callee wrote them
-#[repr(C)]
-pub struct R_AlphaColorAlpha_ColorPickerErrorContext {
-    pub f_ColorPicker: Option<V>,
-    pub f_error: Option<V>,
-    pub f_context: Option<V>,
-    pub f_widgetName: Option<V>,
-    pub f_schemaType: Option<V>,
-    pub f_widgets: Option<V>,
-    pub f_Next: Option<V>,
-    pub f_keywordLocation: Option<V>,
-    pub f_instanceLocation: Option<V>,
-    pub f_styles: Option<V>,
-    pub f_ColorfulPicker: Option<V>,
-    pub f_width: Option<V>,
-    pub f_value: Option<V>,
-    pub f_setCustomError: Option<V>,
-    pub f_valid: Option<V>,
-    pub f_showValidity: Option<V>,
-    pub f_pickerProps: Option<V>,
-    pub extra: Vec<(std::rc::Rc<str>, V)>,
-    /// the keys in the order they were set: a declared key by its place (below 17), an extra key by 17 + its place
-    pub order: std::rc::Rc<[u16]>,
-    /// the plain object this record answers as, made the first time something general asks for it (a record is never
-    /// changed after it is made and its identity is never seen, so one object serves every asker)
-    pub view: std::cell::OnceCell<V>,
-}
-impl Default for R_AlphaColorAlpha_ColorPickerErrorContext {
-    // (the empty key order is one shared list: a record made empty allocates nothing for it)
-    fn default() -> Self { R_AlphaColorAlpha_ColorPickerErrorContext { f_ColorPicker: None, f_error: None, f_context: None, f_widgetName: None, f_schemaType: None, f_widgets: None, f_Next: None, f_keywordLocation: None, f_instanceLocation: None, f_styles: None, f_ColorfulPicker: None, f_width: None, f_value: None, f_setCustomError: None, f_valid: None, f_showValidity: None, f_pickerProps: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
-}
-impl R_AlphaColorAlpha_ColorPickerErrorContext {
-    pub const KEYS: [&'static str; 17] = ["ColorPicker", "error", "context", "widgetName", "schemaType", "widgets", "Next", "keywordLocation", "instanceLocation", "styles", "ColorfulPicker", "width", "value", "setCustomError", "valid", "showValidity", "pickerProps"];
-    /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
-    /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
-    pub const LENDS: bool = true;
-    fn field_v(&self, i: usize) -> Option<V> {
-        match i {
-            0 => self.f_ColorPicker.as_ref().map(|x| (*x).clone()),
-            1 => self.f_error.as_ref().map(|x| (*x).clone()),
-            2 => self.f_context.as_ref().map(|x| (*x).clone()),
-            3 => self.f_widgetName.as_ref().map(|x| (*x).clone()),
-            4 => self.f_schemaType.as_ref().map(|x| (*x).clone()),
-            5 => self.f_widgets.as_ref().map(|x| (*x).clone()),
-            6 => self.f_Next.as_ref().map(|x| (*x).clone()),
-            7 => self.f_keywordLocation.as_ref().map(|x| (*x).clone()),
-            8 => self.f_instanceLocation.as_ref().map(|x| (*x).clone()),
-            9 => self.f_styles.as_ref().map(|x| (*x).clone()),
-            10 => self.f_ColorfulPicker.as_ref().map(|x| (*x).clone()),
-            11 => self.f_width.as_ref().map(|x| (*x).clone()),
-            12 => self.f_value.as_ref().map(|x| (*x).clone()),
-            13 => self.f_setCustomError.as_ref().map(|x| (*x).clone()),
-            14 => self.f_valid.as_ref().map(|x| (*x).clone()),
-            15 => self.f_showValidity.as_ref().map(|x| (*x).clone()),
-            16 => self.f_pickerProps.as_ref().map(|x| (*x).clone()),
-            _ => None,
-        }
-    }
-    /// a key read by its text (a key the code computes, or one the types don't declare)
-    pub fn get_dyn(&self, k: &str) -> V {
-        if let Some(i) = Self::KEYS.iter().position(|x| *x == k) { return self.field_v(i).unwrap_or(V::Undef); }
-        self.extra.iter().find(|(x, _)| &**x == k).map_or(V::Undef, |(_, v)| v.clone())
-    }
-    /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
-    pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
-        if let Some(x) = &self.f_ColorPicker { each("ColorPicker", x); }
-        if let Some(x) = &self.f_error { each("error", x); }
-        if let Some(x) = &self.f_context { each("context", x); }
-        if let Some(x) = &self.f_widgetName { each("widgetName", x); }
-        if let Some(x) = &self.f_schemaType { each("schemaType", x); }
-        if let Some(x) = &self.f_widgets { each("widgets", x); }
-        if let Some(x) = &self.f_Next { each("Next", x); }
-        if let Some(x) = &self.f_keywordLocation { each("keywordLocation", x); }
-        if let Some(x) = &self.f_instanceLocation { each("instanceLocation", x); }
-        if let Some(x) = &self.f_styles { each("styles", x); }
-        if let Some(x) = &self.f_ColorfulPicker { each("ColorfulPicker", x); }
-        if let Some(x) = &self.f_width { each("width", x); }
-        if let Some(x) = &self.f_value { each("value", x); }
-        if let Some(x) = &self.f_setCustomError { each("setCustomError", x); }
-        if let Some(x) = &self.f_valid { each("valid", x); }
-        if let Some(x) = &self.f_showValidity { each("showValidity", x); }
-        if let Some(x) = &self.f_pickerProps { each("pickerProps", x); }
-        for (k, x) in &self.extra { each(k, x); }
-    }
-    /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
-    /// `top`), nested records copied the same way; None when a value isn't copied
-    pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
-        Some(std::rc::Rc::new(R_AlphaColorAlpha_ColorPickerErrorContext {
-            f_ColorPicker: match &self.f_ColorPicker { Some(x) => Some(each(if top { Some("ColorPicker") } else { None }, x)?), None => None },
-            f_error: match &self.f_error { Some(x) => Some(each(if top { Some("error") } else { None }, x)?), None => None },
-            f_context: match &self.f_context { Some(x) => Some(each(if top { Some("context") } else { None }, x)?), None => None },
-            f_widgetName: match &self.f_widgetName { Some(x) => Some(each(if top { Some("widgetName") } else { None }, x)?), None => None },
-            f_schemaType: match &self.f_schemaType { Some(x) => Some(each(if top { Some("schemaType") } else { None }, x)?), None => None },
-            f_widgets: match &self.f_widgets { Some(x) => Some(each(if top { Some("widgets") } else { None }, x)?), None => None },
-            f_Next: match &self.f_Next { Some(x) => Some(each(if top { Some("Next") } else { None }, x)?), None => None },
-            f_keywordLocation: match &self.f_keywordLocation { Some(x) => Some(each(if top { Some("keywordLocation") } else { None }, x)?), None => None },
-            f_instanceLocation: match &self.f_instanceLocation { Some(x) => Some(each(if top { Some("instanceLocation") } else { None }, x)?), None => None },
-            f_styles: match &self.f_styles { Some(x) => Some(each(if top { Some("styles") } else { None }, x)?), None => None },
-            f_ColorfulPicker: match &self.f_ColorfulPicker { Some(x) => Some(each(if top { Some("ColorfulPicker") } else { None }, x)?), None => None },
-            f_width: match &self.f_width { Some(x) => Some(each(if top { Some("width") } else { None }, x)?), None => None },
-            f_value: match &self.f_value { Some(x) => Some(each(if top { Some("value") } else { None }, x)?), None => None },
-            f_setCustomError: match &self.f_setCustomError { Some(x) => Some(each(if top { Some("setCustomError") } else { None }, x)?), None => None },
-            f_valid: match &self.f_valid { Some(x) => Some(each(if top { Some("valid") } else { None }, x)?), None => None },
-            f_showValidity: match &self.f_showValidity { Some(x) => Some(each(if top { Some("showValidity") } else { None }, x)?), None => None },
-            f_pickerProps: match &self.f_pickerProps { Some(x) => Some(each(if top { Some("pickerProps") } else { None }, x)?), None => None },
-            extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
-            order: self.order.clone(),
-            view: Default::default(),
-        }))
-    }
-    pub const WAYS: crate::rt::RecordWays<Self> = crate::rt::RecordWays { lists: |r, e| r.reuse_lists(e), fresh: |r, e| r.reuse_fresh(true, e) };
-    pub fn set_extra(&mut self, k: &str, v: V) {
-        if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
-        self.extra.push((crate::rt::key_text(k), v));
-        self.order = crate::rt::order_add(&self.order, &[(17 + self.extra.len() - 1) as u16]);
-    }
-    /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
-    /// its identity is never seen)
-    pub fn to_v(self: &std::rc::Rc<Self>) -> V {
-        if let Some(v) = self.view.get() { return v.clone(); }
-        let v = self.view.get_or_init(|| self.make_view()).clone();
-        crate::rt::view_back_put(&v, self.clone());
-        v
-    }
-    pub fn make_view(&self) -> V {
-        // the keys of one order are one shared list (objects of one shape share their keys, as the runtime's spreads do)
-        if self.extra.is_empty() {
-            thread_local! { static K: std::cell::RefCell<Option<(std::rc::Rc<[u16]>, Vec<u16>, std::rc::Rc<Vec<std::rc::Rc<str>>>)>> = std::cell::RefCell::new(None); }
-            let mut vals: Vec<V> = Vec::with_capacity(self.order.len()); let mut have: Vec<u16> = Vec::with_capacity(self.order.len());
-            for &c in self.order.iter() { if let Some(v) = self.field_v(c as usize) { vals.push(v); have.push(c); } }
-            let keys = K.with(|k| {
-                let mut k = k.borrow_mut();
-                if let Some((o, h, ks)) = &*k { if std::rc::Rc::ptr_eq(o, &self.order) && *h == have { return ks.clone(); } }
-                let ks: std::rc::Rc<Vec<std::rc::Rc<str>>> = std::rc::Rc::new(have.iter().map(|&c| crate::rt::lit_key(Self::KEYS[c as usize])).collect());
-                *k = Some((self.order.clone(), have.clone(), ks.clone()));
-                ks
-            });
-            return crate::rt::obj_shared(&keys, vals);
-        }
-        let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
-        for &c in self.order.iter() {
-            let c = c as usize;
-            if c < 17 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
-            else if let Some((k, v)) = self.extra.get(c - 17) { kv.push((k.clone(), v.clone())); }
-        }
-        crate::rt::obj_of(kv)
-    }
-    /// a plain object read as this record: None for anything else (a class instance, an object with accessors or a
-    /// prototype, a declared key holding a value of another kind), which takes the general path
-    pub fn from_v(v: &V) -> Option<std::rc::Rc<Self>> {
-        // a view this record (or one like it) made, read back: the record itself
-        if let Some(r) = crate::rt::view_back_get::<Self>(v) { return Some(r); }
-        let V::Obj(o) = v else { return None };
-        let o = o.try_borrow().ok()?;
-        if o.class.is_some() || o.proto.is_some() || o.pobj.is_some() || !o.getters.is_empty() || o.class_of.is_some() || o.proto_of.is_some() { return None; }
-        let mut r = Self::default();
-        // one key list read before: its field codes and order are kept (objects of one shape share their key list)
-        thread_local! { static LAST: std::cell::RefCell<Vec<Option<(std::rc::Rc<Vec<std::rc::Rc<str>>>, std::rc::Rc<[u16]>, std::rc::Rc<[u16]>)>>> = std::cell::RefCell::new(vec![None; 64]); }
-        let slot = |kr: &std::rc::Rc<Vec<std::rc::Rc<str>>>| (std::rc::Rc::as_ptr(kr) as usize >> 4) & 63;
-        let known = o.keys.rc().and_then(|kr| LAST.with(|l| l.borrow()[slot(kr)].as_ref().filter(|(k, _, _)| std::rc::Rc::ptr_eq(k, kr)).map(|(_, c, ord)| (c.clone(), ord.clone()))));
-        if let Some((codes, ord)) = known {
-            for (&c, x) in codes.iter().zip(&o.vals) {
-                match c {
-                    0 => { r.f_ColorPicker = Some(x.clone()); }
-                    1 => { r.f_error = Some(x.clone()); }
-                    2 => { r.f_context = Some(x.clone()); }
-                    3 => { r.f_widgetName = Some(x.clone()); }
-                    4 => { r.f_schemaType = Some(x.clone()); }
-                    5 => { r.f_widgets = Some(x.clone()); }
-                    6 => { r.f_Next = Some(x.clone()); }
-                    7 => { r.f_keywordLocation = Some(x.clone()); }
-                    8 => { r.f_instanceLocation = Some(x.clone()); }
-                    9 => { r.f_styles = Some(x.clone()); }
-                    10 => { r.f_ColorfulPicker = Some(x.clone()); }
-                    11 => { r.f_width = Some(x.clone()); }
-                    12 => { r.f_value = Some(x.clone()); }
-                    13 => { r.f_setCustomError = Some(x.clone()); }
-                    14 => { r.f_valid = Some(x.clone()); }
-                    15 => { r.f_showValidity = Some(x.clone()); }
-                    16 => { r.f_pickerProps = Some(x.clone()); }
-                    _ => {}
-                }
-            }
-            r.order = ord;
-            let _ = r.view.set(v.clone());
-            let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone());
-            return Some(r);
-        }
-        let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
-        for (k, x) in o.keys.iter().zip(&o.vals) {
-            match Self::KEYS.iter().position(|y| *y == &**k) {
-                Some(0) => { r.f_ColorPicker = Some(x.clone()); order.push(0); }
-                Some(1) => { r.f_error = Some(x.clone()); order.push(1); }
-                Some(2) => { r.f_context = Some(x.clone()); order.push(2); }
-                Some(3) => { r.f_widgetName = Some(x.clone()); order.push(3); }
-                Some(4) => { r.f_schemaType = Some(x.clone()); order.push(4); }
-                Some(5) => { r.f_widgets = Some(x.clone()); order.push(5); }
-                Some(6) => { r.f_Next = Some(x.clone()); order.push(6); }
-                Some(7) => { r.f_keywordLocation = Some(x.clone()); order.push(7); }
-                Some(8) => { r.f_instanceLocation = Some(x.clone()); order.push(8); }
-                Some(9) => { r.f_styles = Some(x.clone()); order.push(9); }
-                Some(10) => { r.f_ColorfulPicker = Some(x.clone()); order.push(10); }
-                Some(11) => { r.f_width = Some(x.clone()); order.push(11); }
-                Some(12) => { r.f_value = Some(x.clone()); order.push(12); }
-                Some(13) => { r.f_setCustomError = Some(x.clone()); order.push(13); }
-                Some(14) => { r.f_valid = Some(x.clone()); order.push(14); }
-                Some(15) => { r.f_showValidity = Some(x.clone()); order.push(15); }
-                Some(16) => { r.f_pickerProps = Some(x.clone()); order.push(16); }
-                _ => { r.extra.push((k.clone(), x.clone())); order.push((17 + r.extra.len() - 1) as u16); }
-            }
-        }
-        r.order = crate::rt::order_shared(order);
-        let _ = r.view.set(v.clone());
-        if r.extra.is_empty() { if let Some(kr) = o.keys.rc() { LAST.with(|l| l.borrow_mut()[slot(kr)] = Some((kr.clone(), o.keys.iter().map(|k| Self::KEYS.iter().position(|y| *y == &**k).unwrap_or(0) as u16).collect(), r.order.clone()))); } }
-        { let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone()); Some(r) }
-    }
-}
-/// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
-/// keys): its fields in the order the view lists them
-impl crate::rt::ReuseArg for R_AlphaColorAlpha_ColorPickerErrorContext {
-    fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
-        for &c in self.order.iter() {
-            let ok = match c as usize {
-                0 => match &self.f_ColorPicker { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
-                1 => match &self.f_error { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
-                2 => match &self.f_context { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
-                3 => match &self.f_widgetName { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[3]), x.into()), None => true },
-                4 => match &self.f_schemaType { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[4]), x.into()), None => true },
-                5 => match &self.f_widgets { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[5]), x.into()), None => true },
-                6 => match &self.f_Next { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[6]), x.into()), None => true },
-                7 => match &self.f_keywordLocation { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[7]), x.into()), None => true },
-                8 => match &self.f_instanceLocation { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[8]), x.into()), None => true },
-                9 => match &self.f_styles { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[9]), x.into()), None => true },
-                10 => match &self.f_ColorfulPicker { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[10]), x.into()), None => true },
-                11 => match &self.f_width { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[11]), x.into()), None => true },
-                12 => match &self.f_value { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[12]), x.into()), None => true },
-                13 => match &self.f_setCustomError { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[13]), x.into()), None => true },
-                14 => match &self.f_valid { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[14]), x.into()), None => true },
-                15 => match &self.f_showValidity { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[15]), x.into()), None => true },
-                16 => match &self.f_pickerProps { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[16]), x.into()), None => true },
-                c => match self.extra.get(c - 17) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
-            };
-            if !ok { return false; }
-        }
-        true
-    }
-    fn member(&self, key: &str) -> V { self.get_dyn(key) }
-}
-// typed record R_AlphaColorAlpha_ColorPickerErrorContext }
 // typed record R_WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent {
 /// the library's own record WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent (typed regions): declared keys as fields, the rest in extra
 #[derive(Clone)]
@@ -1305,6 +1052,161 @@ impl crate::rt::ReuseArg for R_WidgetColorfulWidgetColorful_ScopesTypeData {
     fn member(&self, key: &str) -> V { self.get_dyn(key) }
 }
 // typed record R_WidgetColorfulWidgetColorful_ScopesTypeData }
+// typed record R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+/// the library's own record WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets (typed regions): declared keys as fields, the rest in extra
+#[derive(Clone)]
+// C layout: a crate that declares the same record gets the same layout, so a typed call across crates (one fn pointer
+// read as another of the same shape) reads the fields where the callee wrote them
+#[repr(C)]
+pub struct R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+    pub f_widgetName: Option<V>,
+    pub f_schemaType: Option<V>,
+    pub f_widgets: Option<V>,
+    pub extra: Vec<(std::rc::Rc<str>, V)>,
+    /// the keys in the order they were set: a declared key by its place (below 3), an extra key by 3 + its place
+    pub order: std::rc::Rc<[u16]>,
+    /// the plain object this record answers as, made the first time something general asks for it (a record is never
+    /// changed after it is made and its identity is never seen, so one object serves every asker)
+    pub view: std::cell::OnceCell<V>,
+}
+impl Default for R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+    // (the empty key order is one shared list: a record made empty allocates nothing for it)
+    fn default() -> Self { R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets { f_widgetName: None, f_schemaType: None, f_widgets: None, extra: Vec::new(), order: crate::rt::order_empty(), view: Default::default() } }
+}
+impl R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+    pub const KEYS: [&'static str; 3] = ["widgetName", "schemaType", "widgets"];
+    /// a fresh view of this record holds its parts once more than the record does, and nothing else holds them through
+    /// it: false when a field holds another record, whose own view (kept in that record) the caller may still reach
+    pub const LENDS: bool = true;
+    fn field_v(&self, i: usize) -> Option<V> {
+        match i {
+            0 => self.f_widgetName.as_ref().map(|x| (*x).clone()),
+            1 => self.f_schemaType.as_ref().map(|x| (*x).clone()),
+            2 => self.f_widgets.as_ref().map(|x| (*x).clone()),
+            _ => None,
+        }
+    }
+    /// a key read by its text (a key the code computes, or one the types don't declare)
+    pub fn get_dyn(&self, k: &str) -> V {
+        if let Some(i) = Self::KEYS.iter().position(|x| *x == k) { return self.field_v(i).unwrap_or(V::Undef); }
+        self.extra.iter().find(|(x, _)| &**x == k).map_or(V::Undef, |(_, v)| v.clone())
+    }
+    /// answer reuse (rt::RecordWays): the fields holding a general value, with their keys
+    pub fn reuse_lists(&self, each: &mut dyn FnMut(&str, &V)) {
+        if let Some(x) = &self.f_widgetName { each("widgetName", x); }
+        if let Some(x) = &self.f_schemaType { each("schemaType", x); }
+        if let Some(x) = &self.f_widgets { each("widgets", x); }
+        for (k, x) in &self.extra { each(k, x); }
+    }
+    /// answer reuse: a new record like this one, each general value through `each` (keyed at this level only when
+    /// `top`), nested records copied the same way; None when a value isn't copied
+    pub fn reuse_fresh(&self, top: bool, each: &mut dyn FnMut(Option<&str>, &V) -> Option<V>) -> Option<std::rc::Rc<Self>> {
+        Some(std::rc::Rc::new(R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+            f_widgetName: match &self.f_widgetName { Some(x) => Some(each(if top { Some("widgetName") } else { None }, x)?), None => None },
+            f_schemaType: match &self.f_schemaType { Some(x) => Some(each(if top { Some("schemaType") } else { None }, x)?), None => None },
+            f_widgets: match &self.f_widgets { Some(x) => Some(each(if top { Some("widgets") } else { None }, x)?), None => None },
+            extra: self.extra.iter().map(|(k, x)| Some((k.clone(), each(if top { Some(k) } else { None }, x)?))).collect::<Option<Vec<_>>>()?,
+            order: self.order.clone(),
+            view: Default::default(),
+        }))
+    }
+    pub const WAYS: crate::rt::RecordWays<Self> = crate::rt::RecordWays { lists: |r, e| r.reuse_lists(e), fresh: |r, e| r.reuse_fresh(true, e) };
+    pub fn set_extra(&mut self, k: &str, v: V) {
+        if let Some(i) = self.extra.iter().position(|(x, _)| &**x == k) { self.extra[i].1 = v; return; }
+        self.extra.push((crate::rt::key_text(k), v));
+        self.order = crate::rt::order_add(&self.order, &[(3 + self.extra.len() - 1) as u16]);
+    }
+    /// the record as a plain object, its keys in the order they were set (a new object each time: the model proved
+    /// its identity is never seen)
+    pub fn to_v(self: &std::rc::Rc<Self>) -> V {
+        if let Some(v) = self.view.get() { return v.clone(); }
+        let v = self.view.get_or_init(|| self.make_view()).clone();
+        crate::rt::view_back_put(&v, self.clone());
+        v
+    }
+    pub fn make_view(&self) -> V {
+        // the keys of one order are one shared list (objects of one shape share their keys, as the runtime's spreads do)
+        if self.extra.is_empty() {
+            thread_local! { static K: std::cell::RefCell<Option<(std::rc::Rc<[u16]>, Vec<u16>, std::rc::Rc<Vec<std::rc::Rc<str>>>)>> = std::cell::RefCell::new(None); }
+            let mut vals: Vec<V> = Vec::with_capacity(self.order.len()); let mut have: Vec<u16> = Vec::with_capacity(self.order.len());
+            for &c in self.order.iter() { if let Some(v) = self.field_v(c as usize) { vals.push(v); have.push(c); } }
+            let keys = K.with(|k| {
+                let mut k = k.borrow_mut();
+                if let Some((o, h, ks)) = &*k { if std::rc::Rc::ptr_eq(o, &self.order) && *h == have { return ks.clone(); } }
+                let ks: std::rc::Rc<Vec<std::rc::Rc<str>>> = std::rc::Rc::new(have.iter().map(|&c| crate::rt::lit_key(Self::KEYS[c as usize])).collect());
+                *k = Some((self.order.clone(), have.clone(), ks.clone()));
+                ks
+            });
+            return crate::rt::obj_shared(&keys, vals);
+        }
+        let mut kv: Vec<(std::rc::Rc<str>, V)> = Vec::with_capacity(self.order.len());
+        for &c in self.order.iter() {
+            let c = c as usize;
+            if c < 3 { if let Some(v) = self.field_v(c) { kv.push((crate::rt::lit_key(Self::KEYS[c]), v)); } }
+            else if let Some((k, v)) = self.extra.get(c - 3) { kv.push((k.clone(), v.clone())); }
+        }
+        crate::rt::obj_of(kv)
+    }
+    /// a plain object read as this record: None for anything else (a class instance, an object with accessors or a
+    /// prototype, a declared key holding a value of another kind), which takes the general path
+    pub fn from_v(v: &V) -> Option<std::rc::Rc<Self>> {
+        // a view this record (or one like it) made, read back: the record itself
+        if let Some(r) = crate::rt::view_back_get::<Self>(v) { return Some(r); }
+        let V::Obj(o) = v else { return None };
+        let o = o.try_borrow().ok()?;
+        if o.class.is_some() || o.proto.is_some() || o.pobj.is_some() || !o.getters.is_empty() || o.class_of.is_some() || o.proto_of.is_some() { return None; }
+        let mut r = Self::default();
+        // one key list read before: its field codes and order are kept (objects of one shape share their key list)
+        thread_local! { static LAST: std::cell::RefCell<Vec<Option<(std::rc::Rc<Vec<std::rc::Rc<str>>>, std::rc::Rc<[u16]>, std::rc::Rc<[u16]>)>>> = std::cell::RefCell::new(vec![None; 64]); }
+        let slot = |kr: &std::rc::Rc<Vec<std::rc::Rc<str>>>| (std::rc::Rc::as_ptr(kr) as usize >> 4) & 63;
+        let known = o.keys.rc().and_then(|kr| LAST.with(|l| l.borrow()[slot(kr)].as_ref().filter(|(k, _, _)| std::rc::Rc::ptr_eq(k, kr)).map(|(_, c, ord)| (c.clone(), ord.clone()))));
+        if let Some((codes, ord)) = known {
+            for (&c, x) in codes.iter().zip(&o.vals) {
+                match c {
+                    0 => { r.f_widgetName = Some(x.clone()); }
+                    1 => { r.f_schemaType = Some(x.clone()); }
+                    2 => { r.f_widgets = Some(x.clone()); }
+                    _ => {}
+                }
+            }
+            r.order = ord;
+            let _ = r.view.set(v.clone());
+            let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone());
+            return Some(r);
+        }
+        let mut order: Vec<u16> = Vec::with_capacity(o.keys.len());
+        for (k, x) in o.keys.iter().zip(&o.vals) {
+            match Self::KEYS.iter().position(|y| *y == &**k) {
+                Some(0) => { r.f_widgetName = Some(x.clone()); order.push(0); }
+                Some(1) => { r.f_schemaType = Some(x.clone()); order.push(1); }
+                Some(2) => { r.f_widgets = Some(x.clone()); order.push(2); }
+                _ => { r.extra.push((k.clone(), x.clone())); order.push((3 + r.extra.len() - 1) as u16); }
+            }
+        }
+        r.order = crate::rt::order_shared(order);
+        let _ = r.view.set(v.clone());
+        if r.extra.is_empty() { if let Some(kr) = o.keys.rc() { LAST.with(|l| l.borrow_mut()[slot(kr)] = Some((kr.clone(), o.keys.iter().map(|k| Self::KEYS.iter().position(|y| *y == &**k).unwrap_or(0) as u16).collect(), r.order.clone()))); } }
+        { let r = std::rc::Rc::new(r); crate::rt::view_back_put(v, r.clone()); Some(r) }
+    }
+}
+/// answer reuse reads the record in place when it is lent to a call (no view made; a location field as its parent and
+/// keys): its fields in the order the view lists them
+impl crate::rt::ReuseArg for R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets {
+    fn fields(&self, each: &mut dyn FnMut(crate::rt::Key<'_>, crate::rt::Field<'_>) -> bool) -> bool {
+        for &c in self.order.iter() {
+            let ok = match c as usize {
+                0 => match &self.f_widgetName { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[0]), x.into()), None => true },
+                1 => match &self.f_schemaType { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[1]), x.into()), None => true },
+                2 => match &self.f_widgets { Some(x) => each(crate::rt::Key::Lit(Self::KEYS[2]), x.into()), None => true },
+                c => match self.extra.get(c - 3) { Some((k, x)) => each(crate::rt::Key::Rc(k), crate::rt::Field::V(x)), None => true },
+            };
+            if !ok { return false; }
+        }
+        true
+    }
+    fn member(&self, key: &str) -> V { self.get_dyn(key) }
+}
+// typed record R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets }
 
 /// typed entry of WidgetColorful_WidgetColorful (&V) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
@@ -1345,7 +1247,7 @@ pub fn t_WidgetColorful_WidgetColorful(bound: &[V], a_0: &V) -> R {
     let mut v_errors = crate::rt::Lv::of((member_lit(&v_arg_0, "errors")?));
     let mut v_required = crate::rt::Lv::of((member_lit(&v_arg_0, "required")?));
     let mut v_ColorfulPicker = crate::rt::Lv::of((member_lit(&v_arg_0, "ColorfulPicker")?));
-    let mut v_handleOnChange = crate::rt::Lv::of((adapters::derived_fn(&[crate::rt::with_typed(proc_value(p_WidgetColorful_WidgetColorful_lambda_16, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()], ""), 2322239162, t_WidgetColorful_WidgetColorful_lambda_16 as usize), arr(vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()])]) /* state.derived-function */?));
+    let mut v_handleOnChange = crate::rt::Lv::of((adapters::derived_fn(&[crate::rt::with_typed(proc_value(p_WidgetColorful_WidgetColorful_lambda_16, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()], ""), 2036924390, t_WidgetColorful_WidgetColorful_lambda_16 as usize), arr(vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()])]) /* state.derived-function */?));
     let mut v_port_12 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_13 = crate::rt::Lv::of(destructure(&*v_port_12, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_12, "palette")?));
@@ -1410,7 +1312,7 @@ pub fn t_WidgetColorful_WidgetColorful(bound: &[V], a_0: &V) -> R {
         } else {
             crate::rt::put_v(&mut *v_t_42, V::Undef);
         }
-        t_prop_43 = Some({ let s0 = crate::lit!("inline-flex"); let s1 = crate::lit!("center"); let s2 = crate::lit!("center"); let s3 = add(&crate::lit!("1px solid "), &member_lit(&*v_palette, "divider")?)?; let s4 = crate::lit!("14px"); let s5 = n(0.0_f64); let s6 = crate::lit!("18px"); let s7 = crate::lit!("18px"); let s8 = n(1.0_f64); let s9 = v_colorString.clone(); let s10 = v_t_42.clone(); let mut r: R_WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent = R_WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent { f_display: Some(s0), f_alignItems: Some(s1), f_justifyContent: Some(s2), f_border: Some(s3), f_fontSize: Some(s4), f_lineHeight: Some(s5), f_height: Some(s6), f_width: Some(s7), f_borderRadius: Some(s8), f_color: Some(s10), f_backgroundColor: Some(s9), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 9]), ..Default::default() }; std::rc::Rc::new(r) });
+        t_prop_43 = Some({ let s0 = crate::lit!("inline-flex"); let s1 = crate::lit!("center"); let s2 = crate::lit!("center"); let s3 = add(&crate::lit!("1px solid "), &member_lit(&*v_palette, "divider")?)?; let s4 = crate::lit!("14px"); let s5 = n(0.0_f64); let s6 = crate::lit!("18px"); let s7 = crate::lit!("18px"); let s8 = n(1.0_f64); let s9 = v_colorString.clone(); let s10 = v_t_42.clone(); let mut r: R_WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent = R_WidgetColorfulWidgetColorful_DisplayAlignItemsJustifyContent { f_display: Some(s0), f_alignItems: Some(s1), f_justifyContent: Some(s2), f_border: Some(s3), f_fontSize: Some(s4), f_lineHeight: Some(s5), f_height: Some(s6), f_width: Some(s7), f_borderRadius: Some(s8), f_color: Some(s10), f_backgroundColor: Some(s9), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 9]), view: Default::default() }; std::rc::Rc::new(r) });
         crate::rt::put_v(&mut *v_port_44, adapters::port("framework.element", &[crate::lit!("span"), V::Null, crate::lit!("a")], "")?);
         crate::rt::put_v(&mut *v_port_45, adapters::element(v_port_40.clone(), &[("sx", (match &t_prop_43 { Some(r) => r.to_v(), None => g_prop_43.clone() }))], &[v_port_44.clone()], "")?);
         crate::rt::put_v(&mut *v_port_46, adapters::port("@mui/material/FormHelperText.value.FormHelperText", &[], "")?);
@@ -1436,8 +1338,6 @@ pub fn t_WidgetColorful_WidgetColorful(bound: &[V], a_0: &V) -> R {
     }
     let mut v_port_55 = crate::rt::Lv::of(adapters::element(declared_value(proc_value(p_ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText, vec![], "ValidityHelperText"), p_ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText as ProcFn), &[("errors", v_errors.clone()), ("showValidity", v_showValidity.clone()), ("schema", v_schema.clone())], &[], "")?);
     return Ok((adapters::port("framework.element", &[v_port_25.clone(), V::Null, v_t_30.clone(), v_port_38.clone(), v_t_54.clone(), v_port_55.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// WidgetColorful (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:29#WidgetColorful
@@ -1446,7 +1346,7 @@ pub fn t_WidgetColorful_WidgetColorful(bound: &[V], a_0: &V) -> R {
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (react.useCallback)","calls outside code (@mui/material/styles.useTheme)","calls outside code (react.useMemo)","calls outside code (framework.fragment)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)","calls outside code (framework.element)"],"shared":["changes port_8, which it didn't make (js.exec) in beautify_textTransform","beautify_beauty changes its beautified (undefined()) in beautify_beautifyKey","ds_material_src_Component_LocaleHelperText_LocaleHelperText_LocaleHelperText changes its arg_0 (argument 1) in ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText_lambda_57","beautify_beauty changes its beautified (undefined()) in beautify_textTransform"],"code":["calls palette.getContrastText, whose code the model can't see","calls a function value","calls called_10.valueSeq, whose code the model can't see"],"changes":[],"reads":["arg_0"],"assumed":["immutable's values never change in place (library-map pair: persistent)","@mui/material/FormLabel.value.FormLabel makes a new value (by its name)","@mui/material/Box.value.Box makes a new value (by its name)","@mui/material/FormHelperText.value.FormHelperText makes a new value (by its name)"],"calls":["WidgetColorful_WidgetColorful_lambda_16","WidgetColorful_WidgetColorful_lambda_17","WidgetColorful_getColorString","TranslateTitle_TranslateTitle","WidgetColorful_WidgetColorful_lambda_18","ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText"],"recursive":false,"madeOnce":false,"changesThis":false,"steps":391,"acts":true,"from":{"check_1":["arg_0"],"part_2":["arg_0"],"storeKeys":["arg_0"],"part_3":["arg_0"],"schema":["arg_0"],"part_4":["arg_0"],"value":["arg_0"],"part_5":["arg_0"],"onChange":["arg_0"],"part_6":["arg_0"],"showValidity":["arg_0"],"part_7":["arg_0"],"valid":["arg_0"],"part_8":["arg_0"],"errors":["arg_0"],"part_9":["arg_0"],"required":["arg_0"],"part_10":["arg_0"],"ColorfulPicker":["arg_0"],"port_11":["*","arg_0"],"handleOnChange":["*","arg_0"],"port_12":["*"],"check_13":["*"],"part_14":["*"],"palette":["*"],"opt_16":["arg_0"],"port_15":["arg_0"],"hideTitle":["arg_0"],"opt_18":["arg_0"],"port_17":["arg_0"],"pickerWidth":["arg_0"],"opt_20":["arg_0"],"port_19":["arg_0"],"pickerHeight":["arg_0"],"port_21":["*","arg_0"],"pickerStyles":["*","arg_0"],"opt_23":["arg_0"],"port_22":["arg_0"],"showValueText":["arg_0"],"r_24":["arg_0"],"colorString":["arg_0"],"port_25":["*"],"t_30":["*","arg_0"],"port_26":["arg_0"],"t_27":["arg_0"],"port_28":["*","arg_0"],"port_29":["*","arg_0"],"port_31":[],"t_36":["arg_0"],"port_32":["arg_0"],"opt_34":["arg_0"],"port_33":["arg_0"],"t_35":["arg_0"],"port_37":["*","arg_0"],"port_38":["*","arg_0"],"port_39":["arg_0"],"port_40":["arg_0"],"called_41":["*","arg_0"],"t_42":["*","arg_0"],"prop_43":["*","arg_0"],"port_44":["*","arg_0"],"port_45":["*","arg_0"],"port_46":["arg_0"],"t_51":["*","arg_0"],"opt_48":["*","arg_0"],"port_47":["*","arg_0"],"opt_50":["*","arg_0"],"port_49":["*","arg_0"],"port_52":["*","arg_0"],"port_53":["*","arg_0"],"t_54":["*","arg_0"],"port_55":["*","arg_0"],"port_56":["*","arg_0"],"@answer":["*","arg_0"]},"leaves":[]}
 pub fn p_WidgetColorful_WidgetColorful(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_WidgetColorful_WidgetColorful(bound, args.get(0).unwrap_or(&V::Undef));
         }
@@ -1485,7 +1385,7 @@ pub fn p_WidgetColorful_WidgetColorful(bound: &[V], args: &[V]) -> R {
     let mut v_errors = crate::rt::Lv::of((member_lit(v_arg_0, "errors")?));
     let mut v_required = crate::rt::Lv::of((member_lit(v_arg_0, "required")?));
     let mut v_ColorfulPicker = crate::rt::Lv::of((member_lit(v_arg_0, "ColorfulPicker")?));
-    let mut v_handleOnChange = crate::rt::Lv::of((adapters::derived_fn(&[crate::rt::with_typed(proc_value(p_WidgetColorful_WidgetColorful_lambda_16, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()], ""), 2322239162, t_WidgetColorful_WidgetColorful_lambda_16 as usize), arr(vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()])]) /* state.derived-function */?));
+    let mut v_handleOnChange = crate::rt::Lv::of((adapters::derived_fn(&[crate::rt::with_typed(proc_value(p_WidgetColorful_WidgetColorful_lambda_16, vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()], ""), 2036924390, t_WidgetColorful_WidgetColorful_lambda_16 as usize), arr(vec![v_onChange.clone(), v_storeKeys.clone(), v_schema.clone(), v_required.clone()])]) /* state.derived-function */?));
     let mut v_port_12 = crate::rt::Lv::of(adapters::port("@mui/material/styles.useTheme", &[], "useTheme")?);
     let mut v_check_13 = crate::rt::Lv::of(destructure(&*v_port_12, &crate::lit!("palette"), &V::Null)?);
     let mut v_palette = crate::rt::Lv::of((member_lit(&*v_port_12, "palette")?));
@@ -1576,15 +1476,13 @@ pub fn p_WidgetColorful_WidgetColorful(bound: &[V], args: &[V]) -> R {
     }
     let mut v_port_55 = crate::rt::Lv::of(adapters::element(declared_value(proc_value(p_ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText, vec![], "ValidityHelperText"), p_ds_material_src_Component_LocaleHelperText_LocaleHelperText_ValidityHelperText as ProcFn), &[("errors", v_errors.clone()), ("showValidity", v_showValidity.clone()), ("schema", v_schema.clone())], &[], "")?);
     return Ok((adapters::port("framework.element", &[v_port_25.clone(), V::Null, v_t_30.clone(), v_port_38.clone(), v_t_54.clone(), v_port_55.clone()], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of WidgetColorful_WidgetColorful_lambda_16 (&std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R (typed regions)
+/// typed entry of WidgetColorful_WidgetColorful_lambda_16 (&std::rc::Rc<R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets>) -> R (typed regions)
 #[allow(unused_variables, unused_mut)]
-pub fn t_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], a_0: &std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>) -> R {
+pub fn t_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], a_0: &std::rc::Rc<R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets>) -> R {
     if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_WidgetColorful_WidgetColorful_lambda_16(bound, a_0)); }
-    let mut t_color: Option<std::rc::Rc<R_AlphaColorAlpha_ColorPickerErrorContext>> = Some(a_0.clone());
+    let mut t_color: Option<std::rc::Rc<R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets>> = Some(a_0.clone());
     let mut g_color = crate::rt::Lv::undef();
     let mut ao_h_onChange = V::Undef;
     let v_onChange: &V = bound_lent(bound, 0, &mut ao_h_onChange);
@@ -1646,13 +1544,13 @@ pub fn t_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], a_0: &std::rc::Rc<
                 crate::rt::put_v(&mut *v_ret_14, V::Null);
                 if (true) {
                     if truthy(&(adapters::port("js.Number.isNaN", &[v_v.clone()], "Number.isNaN")?)) {
-                        if (strict_eq(&*v_k, &crate::lit!("a"))) {
+                        if (crate::rt::text_is(&*v_k, "a")) {
                             crate::rt::put_v(&mut *v_v, n(1.0_f64));
-                        } else if (strict_eq(&*v_k, &crate::lit!("l"))) {
+                        } else if (crate::rt::text_is(&*v_k, "l")) {
                             crate::rt::put_v(&mut *v_v, n(100.0_f64));
-                        } else if truthy(&{ let t = { let t = V::Bool(strict_eq(&*v_k, &crate::lit!("h"))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("s"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("v"))) } }) {
+                        } else if truthy(&{ let t = { let t = V::Bool(crate::rt::text_is(&*v_k, "h")); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "s")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "v")) } }) {
                             crate::rt::put_v(&mut *v_v, n(0.0_f64));
-                        } else if truthy(&{ let t = { let t = V::Bool(strict_eq(&*v_k, &crate::lit!("r"))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("g"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("b"))) } }) {
+                        } else if truthy(&{ let t = { let t = V::Bool(crate::rt::text_is(&*v_k, "r")); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "g")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "b")) } }) {
                             crate::rt::put_v(&mut *v_v, n(0.0_f64));
                         }
                     }
@@ -1664,10 +1562,8 @@ pub fn t_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], a_0: &std::rc::Rc<
             crate::rt::put_v(&mut *v_t_18, (p_createMap_fromJSOrdered(&[], &[(adapters::port("js.Object.fromEntries", &[v_acc_4.clone()], "Object.fromEntries")?)])?));
         }
     }
-    let mut v_called_1 = crate::rt::Lv::of((match crate::rt::typed_entry(&v_onChange, 1767891529) { Some((e, b)) => { let t: fn(&[V], &std::rc::Rc<R_WidgetColorfulWidgetColorful_ScopesTypeData>) -> R = unsafe { std::mem::transmute::<usize, fn(&[V], &std::rc::Rc<R_WidgetColorfulWidgetColorful_ScopesTypeData>) -> R>(e) }; t(b, &{ let s0 = v_storeKeys.clone(); let s1 = arr(vec![crate::lit!("value")]); let s2 = crate::lit!("set"); let s3 = obj_lit(vec![("value", v_t_18.clone())]); let s4 = v_schema.clone(); let s5 = v_required.clone(); let mut r: R_WidgetColorfulWidgetColorful_ScopesTypeData = R_WidgetColorfulWidgetColorful_ScopesTypeData { f_scopes: Some(s1), f_type: Some(s2), f_data: Some(s3), f_storeKeys: Some(s0), f_schema: Some(s4), f_required: Some(s5), order: crate::rt::order_add(&crate::rt::order_empty(), &[3, 0, 1, 2, 4, 5]), ..Default::default() }; std::rc::Rc::new(r) }) } None => (match crate::rt::typed_entry(&v_onChange, 2876370679) { Some((e, b)) => { let t: fn(&[V]) -> R = unsafe { std::mem::transmute::<usize, fn(&[V]) -> R>(e) }; t(b) } None => call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("data", obj_lit(vec![("value", v_t_18.clone())])), ("schema", v_schema.clone()), ("required", v_required.clone())])], "onChange") }) })?);
+    let mut v_called_1 = crate::rt::Lv::of((match crate::rt::typed_entry(&v_onChange, 1767891529) { Some((e, b)) => { let t: fn(&[V], &std::rc::Rc<R_WidgetColorfulWidgetColorful_ScopesTypeData>) -> R = unsafe { std::mem::transmute::<usize, fn(&[V], &std::rc::Rc<R_WidgetColorfulWidgetColorful_ScopesTypeData>) -> R>(e) }; t(b, &{ let s0 = v_storeKeys.clone(); let s1 = arr(vec![crate::lit!("value")]); let s2 = crate::lit!("set"); let s3 = obj_lit(vec![("value", v_t_18.clone())]); let s4 = v_schema.clone(); let s5 = v_required.clone(); let mut r: R_WidgetColorfulWidgetColorful_ScopesTypeData = R_WidgetColorfulWidgetColorful_ScopesTypeData { f_scopes: Some(s1), f_type: Some(s2), f_data: Some(s3), f_storeKeys: Some(s0), f_schema: Some(s4), f_required: Some(s5), extra: Vec::new(), order: crate::rt::order_add(&crate::rt::order_empty(), &[3, 0, 1, 2, 4, 5]), view: Default::default() }; std::rc::Rc::new(r) }) } None => (match crate::rt::typed_entry(&v_onChange, 2876370679) { Some((e, b)) => { let t: fn(&[V]) -> R = unsafe { std::mem::transmute::<usize, fn(&[V]) -> R>(e) }; t(b) } None => call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("data", obj_lit(vec![("value", v_t_18.clone())])), ("schema", v_schema.clone()), ("required", v_required.clone())])], "onChange") }) })?);
     return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// WidgetColorful_WidgetColorful_lambda_16 (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:36#WidgetColorful_WidgetColorful_lambda_16
@@ -1677,8 +1573,8 @@ pub fn t_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], a_0: &std::rc::Rc<
 pub fn p_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], args: &[V]) -> R {
     let ao_undef = V::Undef;
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) && !bound.is_empty() {
-            let Some(a_0) = R_AlphaColorAlpha_ColorPickerErrorContext::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
+        if !crate::rt::tracing() && !bound.is_empty() {
+            let Some(a_0) = R_WidgetRendererWidgetRenderer_WidgetNameSchemaTypeWidgets::from_v(args.get(0).unwrap_or(&V::Undef)) else { break 'typed; };
             return t_WidgetColorful_WidgetColorful_lambda_16(bound, &a_0);
         }
     }
@@ -1743,13 +1639,13 @@ pub fn p_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], args: &[V]) -> R {
                 crate::rt::put_v(&mut *v_ret_14, V::Null);
                 if (true) {
                     if truthy(&(adapters::port("js.Number.isNaN", &[v_v.clone()], "Number.isNaN")?)) {
-                        if (strict_eq(&*v_k, &crate::lit!("a"))) {
+                        if (crate::rt::text_is(&*v_k, "a")) {
                             crate::rt::put_v(&mut *v_v, n(1.0_f64));
-                        } else if (strict_eq(&*v_k, &crate::lit!("l"))) {
+                        } else if (crate::rt::text_is(&*v_k, "l")) {
                             crate::rt::put_v(&mut *v_v, n(100.0_f64));
-                        } else if truthy(&{ let t = { let t = V::Bool(strict_eq(&*v_k, &crate::lit!("h"))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("s"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("v"))) } }) {
+                        } else if truthy(&{ let t = { let t = V::Bool(crate::rt::text_is(&*v_k, "h")); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "s")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "v")) } }) {
                             crate::rt::put_v(&mut *v_v, n(0.0_f64));
-                        } else if truthy(&{ let t = { let t = V::Bool(strict_eq(&*v_k, &crate::lit!("r"))); if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("g"))) } }; if truthy(&t) { t } else { V::Bool(strict_eq(&*v_k, &crate::lit!("b"))) } }) {
+                        } else if truthy(&{ let t = { let t = V::Bool(crate::rt::text_is(&*v_k, "r")); if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "g")) } }; if truthy(&t) { t } else { V::Bool(crate::rt::text_is(&*v_k, "b")) } }) {
                             crate::rt::put_v(&mut *v_v, n(0.0_f64));
                         }
                     }
@@ -1763,29 +1659,8 @@ pub fn p_WidgetColorful_WidgetColorful_lambda_16(bound: &[V], args: &[V]) -> R {
     }
     let mut v_called_1 = crate::rt::Lv::of(call_text(&v_onChange, &[obj_lit(vec![("storeKeys", v_storeKeys.clone()), ("scopes", arr(vec![crate::lit!("value")])), ("type", crate::lit!("set")), ("data", obj_lit(vec![("value", v_t_18.clone())])), ("schema", v_schema.clone()), ("required", v_required.clone())])], "onChange")?);
     return Ok(V::Undef);
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
-/// typed entry of WidgetColorful_WidgetColorful_lambda_17 () -> R (typed regions)
-#[allow(unused_variables, unused_mut)]
-pub fn t_WidgetColorful_WidgetColorful_lambda_17(bound: &[V]) -> R {
-    if !crate::rt::typed_stack_check() { return crate::rt::typed_on_more_stack(|| t_WidgetColorful_WidgetColorful_lambda_17(bound)); }
-    let ao_undef = V::Undef;
-    let ao_typed_args = [V::Undef, V::Undef, V::Undef, V::Undef];
-    let args: &[V] = &ao_typed_args;
-    let mut ao_h_valid = V::Undef;
-    let v_valid: &V = if bound.is_empty() { args.get(0).unwrap_or(&ao_undef) } else { bound_lent(bound, 0, &mut ao_h_valid) };
-    let mut ao_h_palette = V::Undef;
-    let v_palette: &V = if bound.is_empty() { args.get(1).unwrap_or(&ao_undef) } else { bound_lent(bound, 1, &mut ao_h_palette) };
-    let mut ao_h_pickerWidth = V::Undef;
-    let v_pickerWidth: &V = if bound.is_empty() { args.get(2).unwrap_or(&ao_undef) } else { bound_lent(bound, 2, &mut ao_h_pickerWidth) };
-    let mut ao_h_pickerHeight = V::Undef;
-    let v_pickerHeight: &V = if bound.is_empty() { args.get(3).unwrap_or(&ao_undef) } else { bound_lent(bound, 3, &mut ao_h_pickerHeight) };
-    return Ok(obj_lit(vec![("borderColor", (if (truthy(&v_valid)) { member_lit(&v_palette, "divider")? } else { member_lit(&member_lit(&v_palette, "error")?, "main")? })), ("width", (if (truthy(&v_pickerWidth)) { v_pickerWidth.clone() } else { crate::lit!("100%") })), ("height", v_pickerHeight.clone())]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
-}
 /// WidgetColorful_WidgetColorful_lambda_17 (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:79#WidgetColorful_WidgetColorful_lambda_17
 /// @p abstractTypes= {"params":{"valid":{"kind":"unknown"},"palette":{"kind":"unknown"},"pickerWidth":{"kind":"unknown"},"pickerHeight":{"kind":"unknown"}},"result":{"kind":"record","fields":{"borderColor":{"kind":"text"},"width":{"kind":"union","members":[{"kind":"text"},{"kind":"number"}]},"height":{"kind":"union","members":[{"kind":"undefined"},{"kind":"text"},{"kind":"number"}]}}}}
@@ -1802,8 +1677,6 @@ pub fn p_WidgetColorful_WidgetColorful_lambda_17(bound: &[V], args: &[V]) -> R {
     let mut ao_h_pickerHeight = V::Undef;
     let v_pickerHeight: &V = if bound.is_empty() { args.get(3).unwrap_or(&ao_undef) } else { bound_lent(bound, 3, &mut ao_h_pickerHeight) };
     return Ok(obj_lit(vec![("borderColor", (if (truthy(&v_valid)) { member_lit(&v_palette, "divider")? } else { member_lit(&member_lit(&v_palette, "error")?, "main")? })), ("width", (if (truthy(&v_pickerWidth)) { v_pickerWidth.clone() } else { crate::lit!("100%") })), ("height", v_pickerHeight.clone())]));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// getColorString (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
@@ -1863,8 +1736,6 @@ pub fn p_WidgetColorful_getColorString(bound: &[V], args: &[V]) -> R {
         }
         return Ok(V::Undef);
     }
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// typed entry of WidgetColorful_WidgetColorful_lambda_18 (&V, &V) -> R (typed regions)
@@ -1874,8 +1745,6 @@ pub fn t_WidgetColorful_WidgetColorful_lambda_18(bound: &[V], a_0: &V, a_1: &V) 
     let v_val: &V = a_0;
     let v_k: &V = a_1;
     return Ok((adapters::element(crate::lit!("span"), &[("key", (*v_k).clone())], &[(*v_k).clone(), crate::lit!(": "), (*v_val).clone(), crate::lit!(" ")], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 /// WidgetColorful_WidgetColorful_lambda_18 (packages/material-colorful/src/WidgetColorful/WidgetColorful.tsx)
 /// @origin @ui-schema/material-colorful@0.0.0/WidgetColorful/WidgetColorful.tsx:130#WidgetColorful_WidgetColorful_lambda_18
@@ -1884,7 +1753,7 @@ pub fn t_WidgetColorful_WidgetColorful_lambda_18(bound: &[V], a_0: &V, a_1: &V) 
 /// @p effects= {"writes":[],"outside":[],"unknown":["calls outside code (framework.element)"],"shared":[],"code":[],"changes":[],"reads":["val","k"],"assumed":[],"calls":[],"recursive":false,"madeOnce":false,"changesThis":false,"steps":1,"acts":false,"from":{"port_1":["*","k","val"],"@answer":["*","k","val"]},"leaves":[]}
 pub fn p_WidgetColorful_WidgetColorful_lambda_18(bound: &[V], args: &[V]) -> R {
     'typed: {
-        if !crate::rt::TRACE.with(|t| t.get()) {
+        if !crate::rt::tracing() {
             
             return t_WidgetColorful_WidgetColorful_lambda_18(bound, args.get(0).unwrap_or(&V::Undef), args.get(1).unwrap_or(&V::Undef));
         }
@@ -1892,8 +1761,6 @@ pub fn p_WidgetColorful_WidgetColorful_lambda_18(bound: &[V], args: &[V]) -> R {
     let v_val = args.get(0).unwrap_or(&V::Undef);
     let v_k = args.get(1).unwrap_or(&V::Undef);
     return Ok((adapters::element(crate::lit!("span"), &[("key", (*v_k).clone())], &[(*v_k).clone(), crate::lit!(": "), (*v_val).clone(), crate::lit!(" ")], "")?));
-    #[allow(unreachable_code)]
-    Ok(V::Undef)
 }
 
 /// every process by its model id, with its parameter names
@@ -1924,6 +1791,14 @@ pub fn react_error_handler(id: &str) -> Option<ProcFn> {
         _ => None,
     }
 }
+
+/// the keys of its one parameter a process's answer can depend on, where a key it reads never matters: (true, keys)
+/// these keys only, (false, keys) every key but these
+pub static PARAM_KEYS: &[(ProcFn, bool, &[&str])] = &[
+
+];
+/// the row of PARAM_KEYS for a process, by its code's address
+pub fn param_keys(f: usize) -> Option<(bool, &'static [&'static str])> { PARAM_KEYS.iter().find(|(p, _, _)| *p as usize == f).map(|(_, only, keys)| (*only, *keys)) }
 
 /// the library's module top levels (biz:init: a mixin onto a class's prototype, caches), run once, in module order,
 /// whether class instances and prototypes cross the bridge live
